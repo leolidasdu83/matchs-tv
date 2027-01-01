@@ -4,6 +4,10 @@ from datetime import timedelta
 from outils import lire_iso, simplifier, vers_paris
 
 AVANT, APRES = timedelta(minutes=30), timedelta(minutes=20)
+# beIN ouvre ses créneaux NBA environ 10 minutes après l'heure officielle, jamais longtemps avant.
+AVANT_NON_NOMME = {"nba": timedelta(minutes=10)}
+# Textes passe-partout du guide : les équipes qui y sont citées ne sont que des exemples.
+PASSE_PARTOUT = re.compile(r"^(diffusion d un match|retransmission d un match|a suivre|suivez les rencontres)\b")
 
 
 def diffusion(chaine, service, statut, source, services):
@@ -29,7 +33,7 @@ def creneaux(m, guide, matchs, equipes):
         d = lire_iso(g["debut_utc"])
         if g["competition"] != m["competition"] or not debut - AVANT <= d <= debut + APRES:
             continue
-        txt = g["titre"] + " " + g["description"]
+        txt = g["titre"] + ("" if PASSE_PARTOUT.match(simplifier(g["description"])) else " " + g["description"])
         j, n = re.search(r"\b(\d+) ?(?:e|eme|ere|er) journee", simplifier(txt)), re.search(r"Journée (\d+)", m["journee"] or "")
         if j and n and j.group(1) != n.group(1):
             continue
@@ -37,8 +41,11 @@ def creneaux(m, guide, matchs, equipes):
         if duo <= cites:
             surs.append(g)
         elif not cites - duo and "multiplex" not in simplifier(txt):
+            avant = AVANT_NON_NOMME.get(m["competition"], AVANT)
+            if d < debut - avant:
+                continue
             autres = [x for x in matchs if x is not m and x["competition"] == m["competition"] and x["statut"] == "prevu"
-                      and not x.get("exclusif_ailleurs") and lire_iso(x["debut_utc"]) - AVANT <= d <= lire_iso(x["debut_utc"]) + APRES]
+                      and not x.get("exclusif_ailleurs") and lire_iso(x["debut_utc"]) - avant <= d <= lire_iso(x["debut_utc"]) + APRES]
             if not autres:
                 possibles.append(g)
     return surs, possibles

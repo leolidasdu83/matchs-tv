@@ -100,6 +100,22 @@ class Diffusions(unittest.TestCase):
         self.assertEqual(par["Philadelphia 76ers"], [("Diffusion à confirmer", "inconnue")])
         self.assertEqual(par["Washington Wizards"], [("beIN SPORTS 1", "probable")])
 
+    def test_texte_passe_partout(self):
+        # Cas réel du 1er janvier 2027 : le texte générique cite des équipes qui ne jouent pas.
+        d = "Diffusion d'un match de NBA (National Basketball Association). Los Angeles Lakers, Chicago Bulls, Boston Celtics..."
+        r, _ = publier([m("nba", "Washington Wizards", "San Antonio Spurs", "2027-01-01T22:00:00Z"), m("nba", "Denver Nuggets", "Detroit Pistons", "2027-01-03T22:00:00Z"), m("nba", "Milwaukee Bucks", "Charlotte Hornets", "2027-01-03T22:30:00Z")],
+                       [g("nba", "beIN SPORTS 1", "2027-01-01T22:10:00Z", "Basket-ball : NBA", d), g("nba", "beIN SPORTS 3", "2027-01-03T22:10:00Z", "Basket-ball : NBA", d)])
+        self.assertEqual([chaines(x)[0] for x in r], [("beIN SPORTS 1", "probable"), ("beIN SPORTS 3", "probable"), ("Diffusion à confirmer", "inconnue")])
+
+    def test_autre_affiche_dans_le_titre(self):
+        d = "Diffusion d'un match de NBA"
+        r, _ = publier([m("nba", "Utah Jazz", "Miami Heat", "2027-01-06T23:00:00Z")], [g("nba", "beIN SPORTS 1", "2027-01-06T23:00:00Z", "NBA / Los Angeles Lakers / Houston Rockets", d)])
+        self.assertEqual(chaines(r[0]), [("Diffusion à confirmer", "inconnue")])
+
+    def test_ncaa_exclue(self):
+        x = '<tv><programme start="20270106204500 +0100" stop="20270106223000 +0100" channel="beINSPORTS3.fr"><title>Basket-ball : NCAA</title><desc>Antichambre de la NBA</desc></programme></tv>'
+        self.assertEqual(sources.lire_guide(io.BytesIO(x.encode()), REGLES["chaines_guide"]), [])
+
     def test_programme_non_nomme_ambigu(self):
         r, _ = publier([m("nba", "Houston Rockets", "Dallas Mavericks", "2027-01-02T01:30:00Z"), m("nba", "Utah Jazz", "Boston Celtics", "2027-01-02T01:30:00Z")], [g("nba", "beIN SPORTS 1", "2027-01-02T01:40:00Z", "Basket-ball : NBA")])
         self.assertTrue(all(chaines(x) == [("Diffusion à confirmer", "inconnue")] for x in r))

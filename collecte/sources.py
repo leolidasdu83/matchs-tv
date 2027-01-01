@@ -175,6 +175,9 @@ SPORT = {"nba": r"\bnba\b", "euroleague": r"\beuroligue\b|\beuroleague\b", "top1
 EMISSION = r"\bavant match\b|\bdebrief\b|\bmagazine\b|\bbest of\b|\bresume\b(?! de la rencontre)|ca se passe sur|canal rugby club|\bodyssee\b|\bextra\b"
 
 
+VERSION_GUIDE = 2  # à augmenter si lire_guide change, pour relire le guide même s'il n'a pas bougé
+
+
 def lire_guide(flux, chaines):
     res, noms = [], {}
     motifs = {c: re.compile(v["motif"]) for c, v in chaines.items()}
@@ -191,7 +194,7 @@ def lire_guide(flux, chaines):
                 deb, fin = (datetime.strptime(e.get(k), "%Y%m%d%H%M%S %z") for k in ("start", "stop"))
                 if fin - deb >= timedelta(minutes=75) and not re.search(EMISSION, simplifier(titre)):
                     for c in comps:
-                        if re.search(SPORT[c], s):
+                        if re.search(SPORT[c], simplifier(titre) if c in ("nba", "euroleague") else s):
                             res.append({"competition": c, "chaine": noms.get(ch, ch), "debut_utc": iso(deb), "fin_utc": iso(fin), "titre": titre, "description": desc[:400]})
             e.clear()
     return res
@@ -199,7 +202,7 @@ def lire_guide(flux, chaines):
 
 def collecter_guide(ctx):
     meta = ctx["meta"]
-    e = {"If-Modified-Since": meta["modifie"]} if meta.get("modifie") and ctx["ancien"] else {}
+    e = {"If-Modified-Since": meta["modifie"]} if meta.get("modifie") and ctx["ancien"] and meta.get("version") == VERSION_GUIDE else {}
     b, h = telecharger("https://xmltvfr.fr/xmltv/xmltv_fr.xml.gz", e, 120)
     if b is None:
         return ctx["ancien"]
@@ -208,6 +211,7 @@ def collecter_guide(ctx):
     res = lire_guide(gzip.open(io.BytesIO(b)) if b[:2] == b"\x1f\x8b" else io.BytesIO(b), ctx["chaines"])
     if not res:
         raise RuntimeError("guide TV vide")
+    meta["version"] = VERSION_GUIDE
     return res
 
 
