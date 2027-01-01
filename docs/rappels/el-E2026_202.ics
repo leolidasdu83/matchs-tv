@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//matchs-tv//FR
+BEGIN:VEVENT
+UID:el-E2026_202@matchs-tv
+DTSTAMP:20270107T180000Z
+DTSTART:20270107T180000Z
+DTEND:20270107T200000Z
+SUMMARY:Žalgiris Kaunas - Paris Basketball
+LOCATION:beIN SPORTS (chaîne à confirmer)\, EuroLeague TV (probable)
+DESCRIPTION:EuroLeague - beIN SPORTS (chaîne à confirmer)\, EuroLeague 
+ TV (probable)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Žalgiris Kaunas - Paris Basketball
+END:VALARM
+END:VEVENT
+END:VCALENDAR

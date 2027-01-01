@@ -1,7 +1,8 @@
 {
- "maj": "2027-01-01T13:09:03Z",
+ "maj": "2027-01-01T16:51:33Z",
  "meta": {
-  "modifie": "Fri, 01 Jan 2027 03:26:18 GMT"
+  "modifie": "Fri, 01 Jan 2027 03:26:18 GMT",
+  "version": 2
  },
  "donnees": [
   {
@@ -819,14 +820,6 @@
    "fin_utc": "2027-01-06T19:45:00Z",
    "titre": "Volley-ball : Alterna VOLSTAR",
    "description": "Suivez les rencontres de l'Alterna VOLSTAR, la première division masculine de volley-ball. Fondée en 1938 et organisée par la LNV (la Ligue nationale de volley-ball), l'Alterna VOLSTAR, nouveau nom de la Ligue A, est composée depuis 2019 de quatorze équipes qui luttent tout au long de la saison régulière afin de se qualifier pour les play-offs et espérer ensuite remporter le titre en fin de saison"
-  },
-  {
-   "competition": "nba",
-   "chaine": "beIN SPORTS 3",
-   "debut_utc": "2027-01-06T19:45:00Z",
-   "fin_utc": "2027-01-06T21:30:00Z",
-   "titre": "Basket-ball : NCAA",
-   "description": "Diffusion d'un match de NCAA, le championnat universitaire américain de basketball. Réunissant les universités américaines réparties en trois divisions. C'est l'anti-chambre de la NBA, où les meilleurs joueurs sont plus tard \"draftés\" par les meilleurs franchises NBA. Au terme de la saison régulière, la phase finale se déroule en mars avec le \"March Madness\", un évènement regroupant 64 équipes et "
   },
   {
    "competition": "euroleague",

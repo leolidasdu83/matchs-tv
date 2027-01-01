@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//matchs-tv//FR
+BEGIN:VEVENT
+UID:el-E2026_244@matchs-tv
+DTSTAMP:20270128T193000Z
+DTSTART:20270128T193000Z
+DTEND:20270128T213000Z
+SUMMARY:Virtus Bologne - Paris Basketball
+LOCATION:beIN SPORTS (chaîne à confirmer)\, EuroLeague TV (probable)
+DESCRIPTION:EuroLeague - beIN SPORTS (chaîne à confirmer)\, EuroLeague 
+ TV (probable)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Virtus Bologne - Paris Basketball
+END:VALARM
+END:VEVENT
+END:VCALENDAR
