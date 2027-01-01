@@ -2,6 +2,10 @@
 
 Un script rassemble les calendriers et les chaînes, puis publie `docs/matches.json`. GitHub le lance 5 fois par jour.
 
+L'application web est dans `docs/` : https://leolidasdu83.github.io/matchs-tv/
+
+Après une modification de l'application, changer le numéro de `CACHE` dans `docs/sw.js`. Ses tests s'ouvrent dans un navigateur : lancer `python -m http.server` à la racine, puis ouvrir `http://localhost:8000/tests/web.html`.
+
 ## Changer de saison (chaque été)
 1. Dans `config/regles.json`, passer `saison_debut` à la nouvelle année (2027 pour 2027-2028).
 2. Dans `config/equipes.json`, ajouter les équipes promues. Une équipe oubliée apparaît dans `alertes` de `matches.json`.

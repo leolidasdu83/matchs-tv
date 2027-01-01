@@ -5,6 +5,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from outils import UTC, Equipes, iso, lire_iso, vers_paris
+import rappels
 from rapprochement import diffuser, jour_affichage
 from sources import COLLECTEURS
 
@@ -86,9 +87,11 @@ def principal(racine=RACINE, collecteurs=COLLECTEURS, maintenant=None):
     etats = {n: etats[n] for n in collecteurs}
     cal = {c: (donnees[c], etats[c]["donnees_du"]) for c in regles["competitions"]}
     matchs, alertes = assembler(cal, donnees["guide_tv"], donnees["affiches_lnv"], lire(racine / "config/prime_video.json")["matchs"], regles, equipes, maintenant)
+    noms = {c: r["nom"] for c, r in regles["competitions"].items()}
+    rappels.publier(matchs, noms, racine / "docs/rappels", maintenant)
     ecrire(racine / "docs/matches.json", {
         "version": 1, "genere_utc": iso(maintenant), "sources": etats, "alertes": alertes,
-        "competitions": {c: r["nom"] for c, r in regles["competitions"].items()}, "services": regles["services"], "matchs": matchs})
+        "competitions": noms, "services": regles["services"], "matchs": matchs})
     for a in alertes:
         print("[ALERTE]", a)
     print(f"{len(matchs)} matchs publiés ; en panne : {[n for n, e in etats.items() if e['etat'] != 'ok'] or 'aucune'}")

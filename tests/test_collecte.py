@@ -185,6 +185,16 @@ class Pannes(unittest.TestCase):
         self.lancer(T0)
         self.assertEqual(len(self.lancer(T0, top14=lambda c: [])[1]["matchs"]), 1)
 
+    def test_rappel_calendrier(self):
+        x = self.lancer(T0)[1]["matchs"][0]
+        f = self.d / "docs" / x["rappel"]
+        t = f.read_bytes().decode()
+        for l in ("DTSTART:20270105T200000Z", "TRIGGER:-PT30M", "LOCATION:Canal+", "SUMMARY:Section Paloise - LOU Rugby"):
+            self.assertIn(l, t)
+        self.assertTrue(all(len(l.encode()) <= 75 for l in t.split("\r\n")))
+        self.lancer(T0 + timedelta(days=5))
+        self.assertFalse(f.exists())
+
     def test_champs(self):
         x = self.lancer(T0)[1]["matchs"][0]
         for k in ("id", "competition", "journee", "domicile", "exterieur", "debut_utc", "statut", "diffusions", "maj_utc"):

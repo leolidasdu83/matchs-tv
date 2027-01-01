@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<title>Matchs télé</title>
+<meta name="description" content="Les prochains matchs, leur heure et leur chaîne en France.">
+<meta name="theme-color" content="#f6f7f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101412" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Matchs télé">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="titre">
+    <h1>Matchs télé</h1>
+    <button id="ouvrir-reglages" type="button">Réglages</button>
+  </div>
+  <p id="maj" role="status"></p>
+  <div id="filtres" role="group" aria-label="Filtres"></div>
+</header>
+<main id="liste"></main>
+<dialog id="reglages" aria-labelledby="titre-reglages">
+  <form method="dialog">
+    <div class="titre"><h2 id="titre-reglages">Réglages</h2><button value="ok">Terminé</button></div>
+    <div id="contenu-reglages"></div>
+  </form>
+</dialog>
+<noscript>Cette application a besoin de JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

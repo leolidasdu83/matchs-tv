@@ -1,0 +1,34 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Tests web</title><pre id="r"></pre>
+<script type="module">
+import * as L from "../docs/logique.js";
+const T = (s) => Date.parse(s), res = [];
+const eq = (n, a, b) => { const x = JSON.stringify(a), y = JSON.stringify(b); res.push(x === y ? `ok   ${n}` : `ECHEC ${n} : ${x} au lieu de ${y}`); };
+const m = (o) => ({ id: "x", competition: "nba", domicile: "A", exterieur: "B", debut_utc: "2027-01-02T00:30:00Z", jour: "2027-01-01", nuit: true, heure_confirmee: true, statut: "prevu", diffusions: [{ chaine: "Diffusion à confirmer", statut: "inconnue", service: null, acces: null }], ...o });
+const d = (chaine, service, statut = "confirmee", acces = "payant") => ({ chaine, service, statut, acces });
+const R = { ...L.DEFAUT }, midi = T("2027-01-01T11:00:00Z");
+eq("heure d'hiver", L.heure("2027-01-07T19:00:00Z"), "20:00");
+eq("heure d'été", L.heure("2027-04-16T18:30:00Z"), "20:30");
+eq("avant et après le 28 mars", [L.heure("2027-03-28T00:59:00Z"), L.heure("2027-03-28T01:00:00Z")], ["01:59", "03:00"]);
+eq("avant et après le 31 octobre", [L.heure("2027-10-31T00:59:00Z"), L.heure("2027-10-31T01:00:00Z")], ["02:59", "02:00"]);
+eq("minuit s'écrit 00:00", L.heure("2027-01-04T23:00:00Z"), "00:00");
+eq("match de nuit", L.texteHeure(m({})), { heure: "01:30", note: "nuit de ven. à sam." });
+eq("heure inconnue", L.texteHeure(m({ heure_confirmee: false })).note, "heure à confirmer");
+eq("à 2 h du matin, encore la soirée", [L.soiree(T("2027-01-02T01:00:00Z")), L.soiree(T("2027-01-02T06:00:00Z"))], ["2027-01-01", "2027-01-02"]);
+eq("match de nuit visible à 2 h", L.programme([m({ diffusions: [d("beIN SPORTS 1", "bein")] })], R, T("2027-01-02T01:00:00Z")).jours[0].matchs.length, 1);
+eq("états", ["2027-01-02T00:00:00Z", "2027-01-02T01:00:00Z", "2027-01-02T03:01:00Z"].map((t) => L.etat(m({}), T(t))), ["prevu", "en_cours", "termine"]);
+eq("reporté", L.etat(m({ statut: "reporte" }), T("2027-01-02T01:00:00Z")), "reporte");
+eq("terminé retiré", L.programme([m({ statut: "termine" })], R, midi).jours[0].matchs.length, 0);
+const ab = { ...R, mesAbonnements: true };
+eq("mes abonnements", [d("Canal+", "canal"), d("beIN SPORTS 1", "bein"), d("France 2", "gratuit", "probable", "gratuit")].map((x) => L.retenir(m({ diffusions: [x] }), ab)), [true, false, true]);
+eq("inconnue exclue des abonnements", L.retenir(m({}), ab), false);
+eq("volley féminin désactivé", L.retenir(m({ competition: "volley_f" }), R), false);
+eq("filtre par compétition", ["nba", "top14"].map((c) => L.retenir(m({ competition: c }), { ...R, filtre: "nba" })), [true, false]);
+eq("sans chaîne replié, sauf favori", (({ matchs, caches }) => [matchs.length, caches.length])(L.programme([m({}), m({ domicile: "San Antonio Spurs" })], R, midi).jours[0]), [1, 1]);
+eq("chaîne reçue en premier", L.diffusionsTriees(m({ diffusions: [d("beIN SPORTS 1", "bein"), d("Prime Video", "prime")] }), R)[0].chaine, "Prime Video");
+eq("découpage", L.decouper(d("beIN SPORTS (chaîne à confirmer)", "bein", "probable")), { chaine: "beIN SPORTS", note: "chaîne à confirmer" });
+eq("9 jours au plus, puis le suivant", (({ jours, suivant }) => [jours.map((j) => j.jour), suivant.id])(L.programme([m({ jour: "2027-01-09", debut_utc: "2027-01-10T00:30:00Z" }), m({ id: "loin", jour: "2027-01-10", debut_utc: "2027-01-11T00:30:00Z" })], R, midi)), [["2027-01-01", "2027-01-02", "2027-01-09"], "loin"]);
+eq("données de plus de 24 h", ["2027-01-01T00:00:00Z", "2026-12-31T10:00:00Z"].map((g) => L.fraicheur({ genere_utc: g, sources: {} }, midi).ancien), [false, true]);
+eq("source en panne", L.fraicheur({ genere_utc: "2027-01-01T10:00:00Z", sources: { nba: { etat: "panne", donnees_du: "2026-12-30T10:00:00Z" }, top14: { etat: "ok", donnees_du: "2027-01-01T10:00:00Z" } } }, midi).pannes.map((p) => p.nom), ["nba"]);
+eq("réglages illisibles", [L.lireReglages("{cassé"), L.lireReglages(null), L.lireReglages('{"abonnements":"x"}')].map((x) => x.abonnements), [["canal", "prime"], ["canal", "prime"], ["canal", "prime"]]);
+document.getElementById("r").textContent = `${res.filter((x) => x.startsWith("ok")).length}/${res.length}\n` + res.join("\n");
+</script>
