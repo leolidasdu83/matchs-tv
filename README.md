@@ -6,6 +6,8 @@ L'application web est dans `docs/` : https://leolidasdu83.github.io/matchs-tv/
 
 Après une modification de l'application, changer le numéro de `CACHE` dans `docs/sw.js`. Ses tests s'ouvrent dans un navigateur : lancer `python -m http.server` à la racine, puis ouvrir `http://localhost:8000/tests/web.html`.
 
+Le widget est `docs/widget.js`, fabriqué par `python widget/fabriquer.py` à partir de `docs/logique.js` et `widget/affichage.js`.
+
 ## Changer de saison (chaque été)
 1. Dans `config/regles.json`, passer `saison_debut` à la nouvelle année (2027 pour 2027-2028).
 2. Dans `config/equipes.json`, ajouter les équipes promues. Une équipe oubliée apparaît dans `alertes` de `matches.json`.

@@ -161,6 +161,13 @@ class Statuts(unittest.TestCase):
         self.assertEqual(publier([m("top14", "Pau", "Lyon", "2027-01-01T08:00:00Z")])[0][0]["statut"], "termine")
 
 
+class Widget(unittest.TestCase):
+    def test_script_a_jour(self):
+        sys.path.insert(0, str(R / "widget"))
+        import fabriquer
+        self.assertEqual((R / "docs/widget.js").read_text("utf-8"), fabriquer.fabriquer(), "lancer : python widget/fabriquer.py")
+
+
 class Pannes(unittest.TestCase):
     def setUp(self):
         self.d = Path(tempfile.mkdtemp())
@@ -197,6 +204,7 @@ class Pannes(unittest.TestCase):
 
     def test_champs(self):
         x = self.lancer(T0)[1]["matchs"][0]
+        self.assertEqual(self.lancer(T0)[1]["noms_courts"]["top14"]["Stade Toulousain"], "Toulouse")
         for k in ("id", "competition", "journee", "domicile", "exterieur", "debut_utc", "statut", "diffusions", "maj_utc"):
             self.assertIn(k, x)
         self.assertEqual(set(x["diffusions"][0]), {"chaine", "service", "statut", "acces", "source"})

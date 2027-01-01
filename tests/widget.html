@@ -1,0 +1,40 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Simulateur de widget</title>
+<style>body{margin:0;padding:14px;background:#8b9a92;font-family:system-ui;display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start}
+.w{border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-sizing:border-box}.w *{box-sizing:border-box}.s{display:flex;min-width:0}.t{overflow:hidden;text-overflow:ellipsis;min-width:0;line-height:1.19}</style>
+<script type="module">
+// Imite l'API de Scriptable avec des éléments de page : approximation de l'affichage réel.
+const sombre = new URLSearchParams(location.search).has("sombre"), cas = new URLSearchParams(location.search).get("cas");
+class Color { constructor(h) { this.h = h; } static dynamic(a, b) { return sombre ? b : a; } }
+const F = (p) => (n) => ({ n, p }), Font = { systemFont: F(400), mediumSystemFont: F(500), semiboldSystemFont: F(600), boldSystemFont: F(700) };
+class Size { constructor(l, h) { this.l = l; this.h = h; } }
+class Zone {
+  constructor(v) { this.e = document.createElement("div"); this.e.className = "s"; this.e.style.flexDirection = v ? "column" : "row"; this.v = v; }
+  addText(x) { const e = document.createElement("div"); e.className = "t"; e.textContent = x; this.e.append(e);
+    return { set font(f) { e.style.font = `${f.p} ${f.n}px/1.19 system-ui`; }, set textColor(c) { e.style.color = c.h; }, set lineLimit(n) { e.style.cssText += n > 1 ? `;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:${n}` : ";white-space:nowrap"; }, set minimumScaleFactor(n) { e.dataset.min = n; } }; }
+  addStack() { const z = new Zone(false); if (this.v) z.e.style.alignSelf = "flex-start", z.e.style.maxWidth = "100%"; this.e.append(z.e); return z; }
+  addSpacer(n) { const e = document.createElement("div"); e.style.flex = n ? `0 0 ${n}px` : "1 1 0"; this.e.append(e); if (!n && !this.v) this.e.style.alignSelf = "stretch"; }
+  layoutVertically() { this.v = true; this.e.style.flexDirection = "column"; }
+  centerAlignContent() { this.e.style.alignItems = "center"; } bottomAlignContent() { this.e.style.alignItems = "baseline"; }
+  setPadding(...p) { this.e.style.padding = p.map((x) => x + "px").join(" "); if (!this.w) this.e.style.flexShrink = 0; }
+  set spacing(n) { this.e.style.gap = n + "px"; } set cornerRadius(n) { this.e.style.borderRadius = n + "px"; } set backgroundColor(c) { this.e.style.background = c.h; }
+  set borderWidth(n) { this.e.style.border = `${n}px solid`; } set borderColor(c) { this.e.style.borderColor = c.h; }
+  set size(s) { if (s.l) this.e.style.width = s.l + "px"; if (s.h) this.e.style.height = s.h + "px"; this.e.style.flexShrink = 0; }
+}
+class ListWidget extends Zone { constructor() { super(true); this.w = true; this.e.className = "w"; } }
+const ms = await (await fetch("../docs/matches.json")).text(), code = await (await fetch("../docs/widget.js")).text();
+const disque = {}; let pannes = cas === "horsligne";
+if (cas === "horsligne") { const o = JSON.parse(ms); o.genere_utc = new Date(Date.now() - 30 * 3600e3).toISOString(); disque["matchs-tele-donnees.json"] = JSON.stringify(o); }
+if (cas === "abonnements") disque["matchs-tele-reglages.json"] = JSON.stringify({ competitions: ["top14", "nba"], mesAbonnements: true });
+const FileManager = { local: () => ({ documentsDirectory: () => "", joinPath: (a, b) => b, fileExists: (c) => c in disque, readString: (c) => disque[c], writeString: (c, t) => { disque[c] = t; } }) };
+class Request { async loadString() { if (pannes) throw new Error("hors ligne"); return ms; } }
+window.bilan = [];
+for (const [fam, l, h] of [["small", 158, 158], ["medium", 338, 158], ["large", 338, 354]]) {
+  const Script = { complete() {}, setWidget(w) {
+    w.e.style.width = l + "px"; w.e.style.height = h + "px"; document.body.append(w.e);
+    for (const t of w.e.querySelectorAll(".t")) { let n = parseFloat(t.style.fontSize); const min = n * 0.7; while (t.scrollWidth > t.clientWidth + 1 && n > min) t.style.fontSize = (n -= 0.5) + "px"; }
+    window.bilan.push({ fam, deborde: w.e.scrollHeight > h + 1 || w.e.scrollWidth > l + 1, coupes: [...w.e.querySelectorAll(".t")].filter((t) => t.scrollWidth > t.clientWidth + 1).map((t) => t.textContent), url: w.url.slice(0, 60) });
+  } };
+  const args = { Color, Font, Size, ListWidget, FileManager, Request, Script, config: { runsInWidget: true, widgetFamily: fam }, Alert: null, Pasteboard: null };
+  await new (Object.getPrototypeOf(async function () {}).constructor)(...Object.keys(args), code)(...Object.values(args));
+}
+</script>

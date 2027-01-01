@@ -3,7 +3,7 @@
     "Stade Toulousain": ["Toulouse"], "RC Toulon": ["Toulon", "RC Toulonnais"], "Stade Rochelais": ["La Rochelle"],
     "Section Paloise": ["Pau"], "Stade Français Paris": ["Stade Français"], "Castres Olympique": ["Castres"],
     "ASM Clermont": ["Clermont", "Clermont-Auvergne"], "RC Vannes": ["Vannes"], "LOU Rugby": ["Lyon", "LOU"],
-    "Racing 92": ["Racing"], "Union Bordeaux-Bègles": ["Bordeaux-Bègles", "Bordeaux", "UBB"], "USA Perpignan": ["Perpignan"],
+    "Racing 92": ["Racing 92", "Racing"], "Union Bordeaux-Bègles": ["Bordeaux-Bègles", "Bordeaux", "UBB"], "USA Perpignan": ["Perpignan"],
     "Aviron Bayonnais": ["Bayonne"], "Montpellier Hérault Rugby": ["Montpellier"]
   },
   "euroleague": {

@@ -51,3 +51,4 @@ fieldset { border: 0; margin: 20px 0 0; padding: 0; min-width: 0; } legend { pad
 label, .equipes > summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 16px; background: var(--carte); border-bottom: 1px solid var(--trait); cursor: pointer; }
 .equipes > summary { font-weight: 600; } .equipes > summary::after { content: "▾"; color: var(--doux); }
 input[type="checkbox"] { width: 24px; height: 24px; margin: 0; accent-color: var(--top14); }
+.boutons { display: grid; gap: 8px; padding: 0 16px; } .boutons button { background: var(--carte); } .boutons button:disabled { opacity: .5; }

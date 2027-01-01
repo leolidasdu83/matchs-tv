@@ -1,5 +1,5 @@
 // Réseau d'abord ; sans réseau, dernière copie enregistrée.
-const CACHE = "matchs-tele-1";
+const CACHE = "matchs-tele-2";
 const FICHIERS = ["./", "index.html", "style.css", "app.js", "logique.js", "manifest.webmanifest", "icones/icone-180.png", "matches.json"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(caches.keys().then((n) => Promise.all(n.filter((x) => x.startsWith("matchs-tele-") && x !== CACHE).map((x) => caches.delete(x)))).then(() => self.clients.claim())));

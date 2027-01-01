@@ -89,9 +89,12 @@ def principal(racine=RACINE, collecteurs=COLLECTEURS, maintenant=None):
     matchs, alertes = assembler(cal, donnees["guide_tv"], donnees["affiches_lnv"], lire(racine / "config/prime_video.json")["matchs"], regles, equipes, maintenant)
     noms = {c: r["nom"] for c, r in regles["competitions"].items()}
     rappels.publier(matchs, noms, racine / "docs/rappels", maintenant)
+    # Nom court pour le widget : le premier alias de config/equipes.json.
+    alias = lire(racine / "config/equipes.json")
+    courts = {c: {n: a[0] for n, a in alias[c].items() if a} for c in ("top14", "nba")}
     ecrire(racine / "docs/matches.json", {
         "version": 1, "genere_utc": iso(maintenant), "sources": etats, "alertes": alertes,
-        "competitions": noms, "services": regles["services"], "matchs": matchs})
+        "competitions": noms, "noms_courts": courts, "services": regles["services"], "matchs": matchs})
     for a in alertes:
         print("[ALERTE]", a)
     print(f"{len(matchs)} matchs publiés ; en panne : {[n for n, e in etats.items() if e['etat'] != 'ok'] or 'aucune'}")

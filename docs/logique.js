@@ -99,3 +99,36 @@ export function quand(d, maintenant) {
   const j = jourParis(d);
   return (j === jourParis(maintenant) ? "aujourd’hui" : nom(j, { weekday: "short", day: "numeric", month: "short" })) + " à " + heure(d);
 }
+
+/** Lignes du widget. Comme dans l'application, un match sans chaîne connue n'apparaît que s'il est favori. */
+export function planWidget(donnees, r, maintenant, format) {
+  const auj = soiree(maintenant), demain = plusJours(auj, 1);
+  const tous = donnees.matchs.filter((m) => retenir(m, r) && m.jour >= auj && ["prevu", "en_cours"].includes(etat(m, maintenant)));
+  const connus = tous.filter((m) => !sansChaine(m) || favori(m, r)), ms = connus.length ? connus : tous;
+  const court = (m, e) => donnees.noms_courts?.[m.competition]?.[e] || e;
+  const ligne = (m) => {
+    const d = diffusionsTriees(m, r)[0], h = texteHeure(m), c = decouper(d), enCours = etat(m, maintenant) === "en_cours";
+    const jour = m.jour === auj ? "" : m.jour === demain ? "demain" : nom(m.jour, { weekday: "short", day: "numeric" });
+    return { competition: m.competition, nomCompetition: donnees.competitions[m.competition], domicile: court(m, m.domicile), exterieur: court(m, m.exterieur), heure: h.heure,
+      note: enCours ? "en cours" : h.note || jour, chaine: c.chaine, statut: d.statut, favori: favori(m, r) };
+  };
+  const f = fraicheur(donnees, maintenant);
+  const vieux = f.ancien ? donnees.genere_utc : f.pannes.filter((p) => r.competitions.includes(p.nom) && p.du && maintenant - Date.parse(p.du) > J).map((p) => p.du).sort()[0];
+  const plan = { alerte: vieux ? `Données du ${nom(jourParis(vieux), { day: "numeric", month: "short" })}` : "", sections: [] };
+  const soir = ms.filter((m) => m.jour === auj), apres = ms.filter((m) => m.jour > auj);
+  const section = (titre, liste, max, vide) => plan.sections.push({ titre, vide: liste.length ? "" : vide, lignes: liste.slice(0, max).map(ligne), reste: Math.max(0, liste.length - max) });
+  if (format !== "grand") {
+    const max = format === "petit" ? 1 : 4 - (!soir.length || plan.alerte ? 1 : 0);
+    if (soir.length) section("", ms, max, "");
+    else plan.sections.push({ titre: "", vide: "Aucun match ce soir", lignes: apres.slice(0, max).map(ligne), reste: 0 });
+    plan.sections[0].reste = 0;
+    return plan;
+  }
+  const dem = ms.filter((m) => m.jour === demain), place = 8;
+  const pourSoir = Math.min(soir.length, Math.max(place - dem.length, 4));
+  section("Ce soir", soir, pourSoir, "Aucun match ce soir");
+  section("Demain", dem, place - Math.max(pourSoir, 1), "Aucun match demain");
+  if (!soir.length && !dem.length) section("Prochain match", apres, 3, "Aucun match dans les 30 prochains jours");
+  for (const s of plan.sections) for (const l of s.lignes) if (l.note === "demain") l.note = "";
+  return plan;
+}

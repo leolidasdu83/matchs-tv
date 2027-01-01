@@ -5,6 +5,11 @@ const CLE = "matchs-tele-reglages";
 const SOURCES = { guide_tv: "guide TV", affiches_lnv: "annonces TV du volley" };
 let donnees = null, horsLigne = false, r = L.lireReglages(localStorage.getItem(CLE));
 const ouverts = new Set();
+let scriptWidget = "";
+if (location.hash.startsWith("#r=")) { // ouverture depuis le widget : mêmes filtres que lui
+  try { r = L.lireReglages(decodeURIComponent(location.hash.slice(3))); localStorage.setItem(CLE, JSON.stringify(r)); } catch { /* lien abîmé */ }
+  history.replaceState(null, "", location.pathname);
+}
 
 function el(balise, attributs = {}, ...enfants) {
   const e = document.createElement(balise);
@@ -83,7 +88,15 @@ function afficher() {
     ...(rien && !p.suivant ? [el("p", { class: "vide" }, "Aucun match dans les 30 prochains jours avec ces filtres.")] : []));
 }
 
+async function copier(bouton, texte) {
+  const avant = bouton.textContent;
+  try { await navigator.clipboard.writeText(texte); bouton.textContent = "Copié ✓"; } catch { bouton.textContent = "Copie impossible"; }
+  setTimeout(() => { bouton.textContent = avant; }, 2000);
+}
+
 function reglages() {
+  const btnScript = el("button", { type: "button", disabled: !scriptWidget, onclick: (e) => copier(e.currentTarget, scriptWidget) }, "1. Copier le script");
+  if (!scriptWidget) fetch("widget.js").then((x) => (x.ok ? x.text() : "")).then((t) => { scriptWidget = t; btnScript.disabled = !t; }).catch(() => {});
   const bascule = (liste, v) => { r[liste] = r[liste].includes(v) ? r[liste].filter((x) => x !== v) : [...r[liste], v]; enregistrer(); };
   const caseACocher = (texte, coche, action, c) => el("label", { "data-c": c }, el("span", {}, texte), el("input", { type: "checkbox", checked: coche, onchange: action }));
   const equipes = {};
@@ -94,6 +107,8 @@ function reglages() {
       el("p", { class: "origine" }, "Les chaînes gratuites sont toujours incluses.")),
     el("fieldset", {}, el("legend", {}, "Rappels"), caseACocher("Proposer un rappel 30 min avant", r.rappels, () => { r.rappels = !r.rappels; enregistrer(); }),
       el("p", { class: "origine" }, "Touche un match, puis « Me le rappeler » : l’iPhone l’ajoute à ton calendrier avec une alerte.")),
+    el("fieldset", {}, el("legend", {}, "Widget"), el("div", { class: "boutons" }, btnScript, el("button", { type: "button", onclick: (e) => copier(e.currentTarget, JSON.stringify(r)) }, "2. Copier mes réglages")),
+      el("p", { class: "origine" }, "À coller dans l’application Scriptable. Recopie tes réglages après chaque changement.")),
     el("fieldset", {}, el("legend", {}, "Équipes favorites"), ...Object.keys(donnees.competitions).filter((c) => equipes[c]).map((c) => el("details", { class: "equipes" },
       el("summary", {}, nomComp(c)), ...[...equipes[c]].sort((a, b) => a.localeCompare(b, "fr")).map((e) => caseACocher(e, r.favoris.includes(`${c}|${e}`), () => bascule("favoris", `${c}|${e}`)))))));
   $("reglages").showModal();

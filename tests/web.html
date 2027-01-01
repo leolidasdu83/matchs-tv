@@ -30,5 +30,15 @@ eq("9 jours au plus, puis le suivant", (({ jours, suivant }) => [jours.map((j) =
 eq("données de plus de 24 h", ["2027-01-01T00:00:00Z", "2026-12-31T10:00:00Z"].map((g) => L.fraicheur({ genere_utc: g, sources: {} }, midi).ancien), [false, true]);
 eq("source en panne", L.fraicheur({ genere_utc: "2027-01-01T10:00:00Z", sources: { nba: { etat: "panne", donnees_du: "2026-12-30T10:00:00Z" }, top14: { etat: "ok", donnees_du: "2027-01-01T10:00:00Z" } } }, midi).pannes.map((p) => p.nom), ["nba"]);
 eq("réglages illisibles", [L.lireReglages("{cassé"), L.lireReglages(null), L.lireReglages('{"abonnements":"x"}')].map((x) => x.abonnements), [["canal", "prime"], ["canal", "prime"], ["canal", "prime"]]);
+const W = (ms, t = midi, f = "moyen", o = {}) => L.planWidget({ genere_utc: "2027-01-01T10:00:00Z", sources: {}, competitions: { nba: "NBA" }, noms_courts: { nba: { A: "a" } }, matchs: ms, ...o }, R, t, f);
+const b = (o) => m({ diffusions: [d("beIN SPORTS 1", "bein")], ...o }), dem = { jour: "2027-01-02", nuit: false, debut_utc: "2027-01-02T20:00:00Z" };
+eq("widget petit", W([b({}), b(dem)], midi, "petit").sections[0].lignes.map((l) => [l.domicile, l.heure, l.note, l.chaine]), [["a", "01:30", "nuit de ven. à sam.", "beIN SPORTS 1"]]);
+eq("widget moyen : 4 matchs", W([b({}), b({}), b({}), b({}), b({})]).sections[0].lignes.length, 4);
+eq("widget : aucun match ce soir, puis le suivant", (({ vide, lignes }) => [vide, lignes.map((l) => l.note)])(W([b(dem)]).sections[0]), ["Aucun match ce soir", ["demain"]]);
+eq("widget : terminé et reporté retirés", W([b({ statut: "termine" }), b({ statut: "reporte" })]).sections[0].lignes.length, 0);
+eq("widget : en cours", W([b({})], T("2027-01-02T01:00:00Z")).sections[0].lignes[0].note, "en cours");
+eq("widget : plus de 24 h", [W([b({})]).alerte, W([b({})], midi, "petit", { genere_utc: "2026-12-30T10:00:00Z" }).alerte], ["", "Données du 30 déc."]);
+eq("widget grand", W([...Array(9).fill(b({})), ...Array(6).fill(b(dem))], midi, "grand").sections.map((s) => [s.titre, s.lignes.length, s.reste]), [["Ce soir", 4, 5], ["Demain", 4, 2]]);
+eq("widget grand vide", W([], midi, "grand").sections.map((s) => s.vide), ["Aucun match ce soir", "Aucun match demain", "Aucun match dans les 30 prochains jours"]);
 document.getElementById("r").textContent = `${res.filter((x) => x.startsWith("ok")).length}/${res.length}\n` + res.join("\n");
 </script>
