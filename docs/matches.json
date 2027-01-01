@@ -1,35 +1,34 @@
 {
  "version": 1,
- "genere_utc": "2027-01-01T12:49:18Z",
+ "genere_utc": "2027-01-01T13:09:03Z",
  "sources": {
   "top14": {
    "etat": "ok",
-   "donnees_du": "2027-01-01T12:49:18Z"
+   "donnees_du": "2027-01-01T13:09:03Z"
   },
   "euroleague": {
    "etat": "ok",
-   "donnees_du": "2027-01-01T12:49:18Z"
+   "donnees_du": "2027-01-01T13:09:03Z"
   },
   "nba": {
-   "etat": "panne",
-   "donnees_du": null,
-   "erreur": "RuntimeError clé balldontlie absente"
+   "etat": "ok",
+   "donnees_du": "2027-01-01T13:09:03Z"
   },
   "volley_m": {
    "etat": "ok",
-   "donnees_du": "2027-01-01T12:49:18Z"
+   "donnees_du": "2027-01-01T13:09:03Z"
   },
   "volley_f": {
    "etat": "ok",
-   "donnees_du": "2027-01-01T12:49:18Z"
+   "donnees_du": "2027-01-01T13:09:03Z"
   },
   "affiches_lnv": {
    "etat": "ok",
-   "donnees_du": "2027-01-01T12:49:18Z"
+   "donnees_du": "2027-01-01T13:09:03Z"
   },
   "guide_tv": {
    "etat": "ok",
-   "donnees_du": "2027-01-01T12:49:18Z"
+   "donnees_du": "2027-01-01T13:09:03Z"
   }
  },
  "alertes": [],
@@ -68,6 +67,336 @@
  },
  "matchs": [
   {
+   "id": "nba-21718397",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Charlotte Hornets",
+   "exterieur": "San Antonio Spurs",
+   "debut_utc": "2026-12-31T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2026-12-31",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718398",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Atlanta Hawks",
+   "exterieur": "Milwaukee Bucks",
+   "debut_utc": "2026-12-31T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2026-12-31",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718399",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Cleveland Cavaliers",
+   "exterieur": "LA Clippers",
+   "debut_utc": "2026-12-31T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2026-12-31",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718400",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Indiana Pacers",
+   "exterieur": "Orlando Magic",
+   "debut_utc": "2026-12-31T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2026-12-31",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718401",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Minnesota Timberwolves",
+   "exterieur": "Denver Nuggets",
+   "debut_utc": "2026-12-31T21:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2026-12-31",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718402",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Sacramento Kings",
+   "exterieur": "Brooklyn Nets",
+   "debut_utc": "2026-12-31T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2026-12-31",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718403",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New Orleans Pelicans",
+   "exterieur": "Los Angeles Lakers",
+   "debut_utc": "2027-01-01T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2026-12-31",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718404",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Oklahoma City Thunder",
+   "exterieur": "Miami Heat",
+   "debut_utc": "2027-01-01T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2026-12-31",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718406",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Phoenix Suns",
+   "exterieur": "New York Knicks",
+   "debut_utc": "2027-01-01T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2026-12-31",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718407",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Washington Wizards",
+   "exterieur": "San Antonio Spurs",
+   "debut_utc": "2027-01-01T22:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-01",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718408",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Detroit Pistons",
+   "exterieur": "Orlando Magic",
+   "debut_utc": "2027-01-02T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-01",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718409",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Toronto Raptors",
+   "exterieur": "LA Clippers",
+   "debut_utc": "2027-01-02T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-01",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718410",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Milwaukee Bucks",
+   "exterieur": "Philadelphia 76ers",
+   "debut_utc": "2027-01-02T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-01",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718411",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Houston Rockets",
+   "exterieur": "Dallas Mavericks",
+   "debut_utc": "2027-01-02T01:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-01",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718412",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Utah Jazz",
+   "exterieur": "Boston Celtics",
+   "debut_utc": "2027-01-02T02:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-01",
+   "nuit": true
+  },
+  {
    "id": "t14-11913",
    "competition": "top14",
    "journee": "Journée 14",
@@ -76,7 +405,7 @@
    "debut_utc": "2027-01-02T13:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ Sport",
@@ -98,7 +427,7 @@
    "debut_utc": "2027-01-02T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ Live 4",
@@ -127,7 +456,7 @@
    "debut_utc": "2027-01-02T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ Live",
@@ -156,7 +485,7 @@
    "debut_utc": "2027-01-02T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ Sport",
@@ -185,7 +514,7 @@
    "debut_utc": "2027-01-02T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ Live",
@@ -206,6 +535,28 @@
    "nuit": false
   },
   {
+   "id": "nba-21718413",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Charlotte Hornets",
+   "exterieur": "Cleveland Cavaliers",
+   "debut_utc": "2027-01-02T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": false
+  },
+  {
    "id": "t14-11910",
    "competition": "top14",
    "journee": "Journée 14",
@@ -214,7 +565,7 @@
    "debut_utc": "2027-01-02T20:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+",
@@ -228,6 +579,204 @@
    "nuit": false
   },
   {
+   "id": "nba-21718415",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Denver Nuggets",
+   "exterieur": "New York Knicks",
+   "debut_utc": "2027-01-02T22:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718416",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Indiana Pacers",
+   "exterieur": "Minnesota Timberwolves",
+   "debut_utc": "2027-01-03T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718417",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New Orleans Pelicans",
+   "exterieur": "Miami Heat",
+   "debut_utc": "2027-01-03T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718418",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Atlanta Hawks",
+   "exterieur": "Dallas Mavericks",
+   "debut_utc": "2027-01-03T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718420",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Chicago Bulls",
+   "exterieur": "Los Angeles Lakers",
+   "debut_utc": "2027-01-03T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718421",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Oklahoma City Thunder",
+   "exterieur": "Utah Jazz",
+   "debut_utc": "2027-01-03T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718422",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Golden State Warriors",
+   "exterieur": "Brooklyn Nets",
+   "debut_utc": "2027-01-03T01:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718423",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Phoenix Suns",
+   "exterieur": "Sacramento Kings",
+   "debut_utc": "2027-01-03T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718424",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Portland Trail Blazers",
+   "exterieur": "Boston Celtics",
+   "debut_utc": "2027-01-03T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": true
+  },
+  {
    "id": "t14-11916",
    "competition": "top14",
    "journee": "Journée 14",
@@ -236,7 +785,7 @@
    "debut_utc": "2027-01-03T20:05:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+",
@@ -250,6 +799,512 @@
    "nuit": false
   },
   {
+   "id": "nba-21718425",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Denver Nuggets",
+   "exterieur": "Detroit Pistons",
+   "debut_utc": "2027-01-03T22:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-03",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718426",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Milwaukee Bucks",
+   "exterieur": "Charlotte Hornets",
+   "debut_utc": "2027-01-03T22:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-03",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718427",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Orlando Magic",
+   "exterieur": "Memphis Grizzlies",
+   "debut_utc": "2027-01-03T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-03",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718428",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Toronto Raptors",
+   "exterieur": "Los Angeles Lakers",
+   "debut_utc": "2027-01-04T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-03",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718429",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Washington Wizards",
+   "exterieur": "LA Clippers",
+   "debut_utc": "2027-01-04T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-03",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718430",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Houston Rockets",
+   "exterieur": "Cleveland Cavaliers",
+   "debut_utc": "2027-01-04T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-03",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718431",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Minnesota Timberwolves",
+   "exterieur": "San Antonio Spurs",
+   "debut_utc": "2027-01-04T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-03",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718432",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Oklahoma City Thunder",
+   "exterieur": "Sacramento Kings",
+   "debut_utc": "2027-01-04T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-03",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718433",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Indiana Pacers",
+   "exterieur": "Chicago Bulls",
+   "debut_utc": "2027-01-05T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS 1",
+     "service": "bein",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "guide TV"
+    }
+   ],
+   "jour": "2027-01-04",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718434",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Philadelphia 76ers",
+   "exterieur": "Atlanta Hawks",
+   "debut_utc": "2027-01-05T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-04",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718435",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New Orleans Pelicans",
+   "exterieur": "Dallas Mavericks",
+   "debut_utc": "2027-01-05T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-04",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718436",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Phoenix Suns",
+   "exterieur": "Boston Celtics",
+   "debut_utc": "2027-01-05T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-04",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718437",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Utah Jazz",
+   "exterieur": "Brooklyn Nets",
+   "debut_utc": "2027-01-05T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-04",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718438",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Portland Trail Blazers",
+   "exterieur": "New York Knicks",
+   "debut_utc": "2027-01-05T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-04",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718439",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Charlotte Hornets",
+   "exterieur": "Atlanta Hawks",
+   "debut_utc": "2027-01-06T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-05",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718441",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Cleveland Cavaliers",
+   "exterieur": "Toronto Raptors",
+   "debut_utc": "2027-01-06T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-05",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718442",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Orlando Magic",
+   "exterieur": "LA Clippers",
+   "debut_utc": "2027-01-06T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-05",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718443",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Washington Wizards",
+   "exterieur": "Los Angeles Lakers",
+   "debut_utc": "2027-01-06T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-05",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718444",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Miami Heat",
+   "exterieur": "Memphis Grizzlies",
+   "debut_utc": "2027-01-06T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-05",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718445",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Chicago Bulls",
+   "exterieur": "Milwaukee Bucks",
+   "debut_utc": "2027-01-06T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-05",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718447",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Houston Rockets",
+   "exterieur": "Minnesota Timberwolves",
+   "debut_utc": "2027-01-06T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS 1",
+     "service": "bein",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "guide TV"
+    }
+   ],
+   "jour": "2027-01-05",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718448",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Denver Nuggets",
+   "exterieur": "Phoenix Suns",
+   "debut_utc": "2027-01-06T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS 2",
+     "service": "bein",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "guide TV"
+    }
+   ],
+   "jour": "2027-01-05",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718449",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Sacramento Kings",
+   "exterieur": "Detroit Pistons",
+   "debut_utc": "2027-01-06T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-05",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_201",
    "competition": "euroleague",
    "journee": "Journée 21",
@@ -258,7 +1313,7 @@
    "debut_utc": "2027-01-06T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -272,6 +1327,116 @@
    "nuit": false
   },
   {
+   "id": "nba-21718450",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Brooklyn Nets",
+   "exterieur": "Utah Jazz",
+   "debut_utc": "2027-01-07T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-06",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718451",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Philadelphia 76ers",
+   "exterieur": "Oklahoma City Thunder",
+   "debut_utc": "2027-01-07T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-06",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718452",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New Orleans Pelicans",
+   "exterieur": "Portland Trail Blazers",
+   "debut_utc": "2027-01-07T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-06",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718453",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "San Antonio Spurs",
+   "exterieur": "Indiana Pacers",
+   "debut_utc": "2027-01-07T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-06",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718454",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Golden State Warriors",
+   "exterieur": "New York Knicks",
+   "debut_utc": "2027-01-07T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS 2",
+     "service": "bein",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "guide TV"
+    }
+   ],
+   "jour": "2027-01-06",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_203",
    "competition": "euroleague",
    "journee": "Journée 21",
@@ -280,7 +1445,7 @@
    "debut_utc": "2027-01-07T17:20:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -302,7 +1467,7 @@
    "debut_utc": "2027-01-07T17:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -324,7 +1489,7 @@
    "debut_utc": "2027-01-07T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -353,7 +1518,7 @@
    "debut_utc": "2027-01-07T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 3",
@@ -375,7 +1540,7 @@
    "debut_utc": "2027-01-07T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -397,7 +1562,7 @@
    "debut_utc": "2027-01-07T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -419,7 +1584,7 @@
    "debut_utc": "2027-01-07T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -433,6 +1598,270 @@
    "nuit": false
   },
   {
+   "id": "nba-21718455",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Atlanta Hawks",
+   "exterieur": "Indiana Pacers",
+   "debut_utc": "2027-01-08T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718456",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Charlotte Hornets",
+   "exterieur": "Denver Nuggets",
+   "debut_utc": "2027-01-08T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718457",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Orlando Magic",
+   "exterieur": "Cleveland Cavaliers",
+   "debut_utc": "2027-01-08T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718458",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Washington Wizards",
+   "exterieur": "Oklahoma City Thunder",
+   "debut_utc": "2027-01-08T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718459",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Brooklyn Nets",
+   "exterieur": "Miami Heat",
+   "debut_utc": "2027-01-08T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718460",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Toronto Raptors",
+   "exterieur": "Minnesota Timberwolves",
+   "debut_utc": "2027-01-08T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718462",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Dallas Mavericks",
+   "exterieur": "Portland Trail Blazers",
+   "debut_utc": "2027-01-08T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718463",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Milwaukee Bucks",
+   "exterieur": "LA Clippers",
+   "debut_utc": "2027-01-08T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718464",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Houston Rockets",
+   "exterieur": "Memphis Grizzlies",
+   "debut_utc": "2027-01-08T01:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718465",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Golden State Warriors",
+   "exterieur": "Detroit Pistons",
+   "debut_utc": "2027-01-08T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718466",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Los Angeles Lakers",
+   "exterieur": "Boston Celtics",
+   "debut_utc": "2027-01-08T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718467",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Sacramento Kings",
+   "exterieur": "Chicago Bulls",
+   "debut_utc": "2027-01-08T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_208",
    "competition": "euroleague",
    "journee": "Journée 21",
@@ -441,7 +1870,7 @@
    "debut_utc": "2027-01-08T16:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -463,7 +1892,7 @@
    "debut_utc": "2027-01-08T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -485,7 +1914,7 @@
    "debut_utc": "2027-01-08T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS MAX 4",
@@ -514,7 +1943,7 @@
    "debut_utc": "2027-01-08T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -536,7 +1965,7 @@
    "debut_utc": "2027-01-08T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -550,6 +1979,182 @@
    "nuit": false
   },
   {
+   "id": "nba-21718468",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Philadelphia 76ers",
+   "exterieur": "Miami Heat",
+   "debut_utc": "2027-01-09T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS 1",
+     "service": "bein",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "guide TV"
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718470",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Washington Wizards",
+   "exterieur": "Minnesota Timberwolves",
+   "debut_utc": "2027-01-09T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718471",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Toronto Raptors",
+   "exterieur": "Utah Jazz",
+   "debut_utc": "2027-01-09T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718472",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New Orleans Pelicans",
+   "exterieur": "Orlando Magic",
+   "debut_utc": "2027-01-09T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718473",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "San Antonio Spurs",
+   "exterieur": "Memphis Grizzlies",
+   "debut_utc": "2027-01-09T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718474",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Dallas Mavericks",
+   "exterieur": "Phoenix Suns",
+   "debut_utc": "2027-01-09T02:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS 1",
+     "service": "bein",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "guide TV"
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718475",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Los Angeles Lakers",
+   "exterieur": "Detroit Pistons",
+   "debut_utc": "2027-01-09T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718476",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Sacramento Kings",
+   "exterieur": "New York Knicks",
+   "debut_utc": "2027-01-09T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": true
+  },
+  {
    "id": "volley_f-2026-D1F092",
    "competition": "volley_f",
    "journee": "Journée 16",
@@ -558,7 +2163,7 @@
    "debut_utc": "2027-01-09T14:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -580,7 +2185,7 @@
    "debut_utc": "2027-01-09T17:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -602,7 +2207,7 @@
    "debut_utc": "2027-01-09T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -624,7 +2229,7 @@
    "debut_utc": "2027-01-09T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -646,7 +2251,7 @@
    "debut_utc": "2027-01-09T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -668,7 +2273,7 @@
    "debut_utc": "2027-01-09T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -690,7 +2295,7 @@
    "debut_utc": "2027-01-09T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -712,7 +2317,7 @@
    "debut_utc": "2027-01-09T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Sport en France",
@@ -734,7 +2339,7 @@
    "debut_utc": "2027-01-09T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -756,7 +2361,7 @@
    "debut_utc": "2027-01-09T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -770,6 +2375,446 @@
    "nuit": false
   },
   {
+   "id": "nba-21718477",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Cleveland Cavaliers",
+   "exterieur": "Denver Nuggets",
+   "debut_utc": "2027-01-09T22:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718478",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Brooklyn Nets",
+   "exterieur": "Houston Rockets",
+   "debut_utc": "2027-01-09T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718479",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Indiana Pacers",
+   "exterieur": "Milwaukee Bucks",
+   "debut_utc": "2027-01-10T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718480",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Golden State Warriors",
+   "exterieur": "Chicago Bulls",
+   "debut_utc": "2027-01-10T01:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718482",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Portland Trail Blazers",
+   "exterieur": "Charlotte Hornets",
+   "debut_utc": "2027-01-10T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718483",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "LA Clippers",
+   "exterieur": "Boston Celtics",
+   "debut_utc": "2027-01-10T03:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718484",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Atlanta Hawks",
+   "exterieur": "San Antonio Spurs",
+   "debut_utc": "2027-01-10T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-10",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718485",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Detroit Pistons",
+   "exterieur": "Utah Jazz",
+   "debut_utc": "2027-01-10T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-10",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718486",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Miami Heat",
+   "exterieur": "New Orleans Pelicans",
+   "debut_utc": "2027-01-10T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-10",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718487",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Orlando Magic",
+   "exterieur": "Oklahoma City Thunder",
+   "debut_utc": "2027-01-10T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-10",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718488",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Toronto Raptors",
+   "exterieur": "Philadelphia 76ers",
+   "debut_utc": "2027-01-10T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-10",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718489",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Memphis Grizzlies",
+   "exterieur": "Dallas Mavericks",
+   "debut_utc": "2027-01-10T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-10",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718490",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Phoenix Suns",
+   "exterieur": "Chicago Bulls",
+   "debut_utc": "2027-01-11T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-10",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718491",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Sacramento Kings",
+   "exterieur": "Charlotte Hornets",
+   "debut_utc": "2027-01-11T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-10",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718492",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Indiana Pacers",
+   "exterieur": "Brooklyn Nets",
+   "debut_utc": "2027-01-12T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-11",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718493",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Washington Wizards",
+   "exterieur": "Atlanta Hawks",
+   "debut_utc": "2027-01-12T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-11",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718496",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New York Knicks",
+   "exterieur": "Denver Nuggets",
+   "debut_utc": "2027-01-12T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-11",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718495",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Boston Celtics",
+   "exterieur": "Houston Rockets",
+   "debut_utc": "2027-01-12T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-11",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718497",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Minnesota Timberwolves",
+   "exterieur": "Cleveland Cavaliers",
+   "debut_utc": "2027-01-12T02:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-11",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718498",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "LA Clippers",
+   "exterieur": "Los Angeles Lakers",
+   "debut_utc": "2027-01-12T03:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-11",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_217",
    "competition": "euroleague",
    "journee": "Journée 22",
@@ -778,7 +2823,7 @@
    "debut_utc": "2027-01-12T16:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -800,7 +2845,7 @@
    "debut_utc": "2027-01-12T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -829,7 +2874,7 @@
    "debut_utc": "2027-01-12T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -851,7 +2896,7 @@
    "debut_utc": "2027-01-12T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -873,7 +2918,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -895,7 +2940,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -924,7 +2969,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -946,7 +2991,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -968,7 +3013,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -990,7 +3035,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -1012,7 +3057,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1034,7 +3079,7 @@
    "debut_utc": "2027-01-12T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1056,7 +3101,7 @@
    "debut_utc": "2027-01-12T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1078,7 +3123,7 @@
    "debut_utc": "2027-01-12T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1100,7 +3145,7 @@
    "debut_utc": "2027-01-12T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1114,6 +3159,182 @@
    "nuit": false
   },
   {
+   "id": "nba-21718499",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Miami Heat",
+   "exterieur": "Brooklyn Nets",
+   "debut_utc": "2027-01-13T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718500",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Toronto Raptors",
+   "exterieur": "Detroit Pistons",
+   "debut_utc": "2027-01-13T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718501",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Philadelphia 76ers",
+   "exterieur": "Washington Wizards",
+   "debut_utc": "2027-01-13T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718502",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Memphis Grizzlies",
+   "exterieur": "Dallas Mavericks",
+   "debut_utc": "2027-01-13T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718503",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Milwaukee Bucks",
+   "exterieur": "Denver Nuggets",
+   "debut_utc": "2027-01-13T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718504",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Utah Jazz",
+   "exterieur": "Chicago Bulls",
+   "debut_utc": "2027-01-13T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718506",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Golden State Warriors",
+   "exterieur": "Sacramento Kings",
+   "debut_utc": "2027-01-13T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718505",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Portland Trail Blazers",
+   "exterieur": "Orlando Magic",
+   "debut_utc": "2027-01-13T04:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_219",
    "competition": "euroleague",
    "journee": "Journée 22",
@@ -1122,7 +3343,7 @@
    "debut_utc": "2027-01-13T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1144,7 +3365,7 @@
    "debut_utc": "2027-01-13T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1158,6 +3379,160 @@
    "nuit": false
   },
   {
+   "id": "nba-21718507",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Atlanta Hawks",
+   "exterieur": "Cleveland Cavaliers",
+   "debut_utc": "2027-01-14T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-13",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718508",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Boston Celtics",
+   "exterieur": "New York Knicks",
+   "debut_utc": "2027-01-14T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-13",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718509",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Indiana Pacers",
+   "exterieur": "Milwaukee Bucks",
+   "debut_utc": "2027-01-14T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-13",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718510",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Toronto Raptors",
+   "exterieur": "Phoenix Suns",
+   "debut_utc": "2027-01-14T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-13",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718511",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Oklahoma City Thunder",
+   "exterieur": "Houston Rockets",
+   "debut_utc": "2027-01-14T02:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-13",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718512",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Golden State Warriors",
+   "exterieur": "Charlotte Hornets",
+   "debut_utc": "2027-01-14T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-13",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718513",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Portland Trail Blazers",
+   "exterieur": "Los Angeles Lakers",
+   "debut_utc": "2027-01-14T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-13",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_222",
    "competition": "euroleague",
    "journee": "Journée 23",
@@ -1166,7 +3541,7 @@
    "debut_utc": "2027-01-14T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1188,7 +3563,7 @@
    "debut_utc": "2027-01-14T18:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1196,6 +3571,28 @@
      "statut": "probable",
      "acces": "payant",
      "source": "règle"
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718514",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "San Antonio Spurs",
+   "exterieur": "New Orleans Pelicans",
+   "debut_utc": "2027-01-14T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Prime Video",
+     "service": "prime",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "https://www.lemediaplus.com/prime-video-devoile-le-calendrier-et-son-equipe-de-commentateurs-pour-la-saison-nba-2026-2027/"
     }
    ],
    "jour": "2027-01-14",
@@ -1210,7 +3607,7 @@
    "debut_utc": "2027-01-14T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1232,7 +3629,7 @@
    "debut_utc": "2027-01-14T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -1261,7 +3658,7 @@
    "debut_utc": "2027-01-14T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1275,6 +3672,182 @@
    "nuit": false
   },
   {
+   "id": "nba-21718515",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Detroit Pistons",
+   "exterieur": "Dallas Mavericks",
+   "debut_utc": "2027-01-15T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718516",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Philadelphia 76ers",
+   "exterieur": "Brooklyn Nets",
+   "debut_utc": "2027-01-15T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718517",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New York Knicks",
+   "exterieur": "Miami Heat",
+   "debut_utc": "2027-01-15T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718518",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Chicago Bulls",
+   "exterieur": "Minnesota Timberwolves",
+   "debut_utc": "2027-01-15T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718519",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Denver Nuggets",
+   "exterieur": "Memphis Grizzlies",
+   "debut_utc": "2027-01-15T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718521",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Utah Jazz",
+   "exterieur": "Charlotte Hornets",
+   "debut_utc": "2027-01-15T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718522",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Los Angeles Lakers",
+   "exterieur": "Orlando Magic",
+   "debut_utc": "2027-01-15T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718523",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Sacramento Kings",
+   "exterieur": "LA Clippers",
+   "debut_utc": "2027-01-15T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_227",
    "competition": "euroleague",
    "journee": "Journée 23",
@@ -1283,7 +3856,7 @@
    "debut_utc": "2027-01-15T16:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1305,7 +3878,7 @@
    "debut_utc": "2027-01-15T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1327,7 +3900,7 @@
    "debut_utc": "2027-01-15T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1349,7 +3922,7 @@
    "debut_utc": "2027-01-15T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1371,7 +3944,7 @@
    "debut_utc": "2027-01-15T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1385,6 +3958,182 @@
    "nuit": false
   },
   {
+   "id": "nba-21718524",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Atlanta Hawks",
+   "exterieur": "Golden State Warriors",
+   "debut_utc": "2027-01-16T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718525",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Indiana Pacers",
+   "exterieur": "Phoenix Suns",
+   "debut_utc": "2027-01-16T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718527",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Toronto Raptors",
+   "exterieur": "Miami Heat",
+   "debut_utc": "2027-01-16T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718528",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Milwaukee Bucks",
+   "exterieur": "Cleveland Cavaliers",
+   "debut_utc": "2027-01-16T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718529",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Oklahoma City Thunder",
+   "exterieur": "Utah Jazz",
+   "debut_utc": "2027-01-16T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718530",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Houston Rockets",
+   "exterieur": "Washington Wizards",
+   "debut_utc": "2027-01-16T01:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718531",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Portland Trail Blazers",
+   "exterieur": "Sacramento Kings",
+   "debut_utc": "2027-01-16T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718532",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "LA Clippers",
+   "exterieur": "Orlando Magic",
+   "debut_utc": "2027-01-16T03:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": true
+  },
+  {
    "id": "volley_f-2026-D1F098",
    "competition": "volley_f",
    "journee": "Journée 17",
@@ -1393,7 +4142,7 @@
    "debut_utc": "2027-01-16T13:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1415,7 +4164,7 @@
    "debut_utc": "2027-01-16T15:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1437,7 +4186,7 @@
    "debut_utc": "2027-01-16T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1445,6 +4194,28 @@
      "statut": "probable",
      "acces": "payant",
      "source": "règle"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718533",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Philadelphia 76ers",
+   "exterieur": "Minnesota Timberwolves",
+   "debut_utc": "2027-01-16T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
     }
    ],
    "jour": "2027-01-16",
@@ -1459,7 +4230,7 @@
    "debut_utc": "2027-01-16T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1481,7 +4252,7 @@
    "debut_utc": "2027-01-16T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1503,7 +4274,7 @@
    "debut_utc": "2027-01-16T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1525,7 +4296,7 @@
    "debut_utc": "2027-01-16T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1547,7 +4318,7 @@
    "debut_utc": "2027-01-16T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1569,7 +4340,7 @@
    "debut_utc": "2027-01-16T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Sport en France",
@@ -1591,7 +4362,7 @@
    "debut_utc": "2027-01-16T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1613,7 +4384,7 @@
    "debut_utc": "2027-01-16T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1635,7 +4406,7 @@
    "debut_utc": "2027-01-16T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -1649,6 +4420,446 @@
    "nuit": false
   },
   {
+   "id": "nba-21718534",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Boston Celtics",
+   "exterieur": "Brooklyn Nets",
+   "debut_utc": "2027-01-17T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718535",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New York Knicks",
+   "exterieur": "Dallas Mavericks",
+   "debut_utc": "2027-01-17T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718536",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Memphis Grizzlies",
+   "exterieur": "Cleveland Cavaliers",
+   "debut_utc": "2027-01-17T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718537",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Houston Rockets",
+   "exterieur": "Detroit Pistons",
+   "debut_utc": "2027-01-17T01:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718538",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Denver Nuggets",
+   "exterieur": "Charlotte Hornets",
+   "debut_utc": "2027-01-17T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718539",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New Orleans Pelicans",
+   "exterieur": "San Antonio Spurs",
+   "debut_utc": "2027-01-17T15:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Prime Video",
+     "service": "prime",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "https://www.lemediaplus.com/prime-video-devoile-le-calendrier-et-son-equipe-de-commentateurs-pour-la-saison-nba-2026-2027/"
+    }
+   ],
+   "jour": "2027-01-17",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718540",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Washington Wizards",
+   "exterieur": "Indiana Pacers",
+   "debut_utc": "2027-01-17T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-17",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718541",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Chicago Bulls",
+   "exterieur": "Toronto Raptors",
+   "debut_utc": "2027-01-17T20:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-17",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718542",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Oklahoma City Thunder",
+   "exterieur": "Portland Trail Blazers",
+   "debut_utc": "2027-01-17T20:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-17",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718543",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Utah Jazz",
+   "exterieur": "Sacramento Kings",
+   "debut_utc": "2027-01-17T22:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-17",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718544",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Miami Heat",
+   "exterieur": "Golden State Warriors",
+   "debut_utc": "2027-01-17T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-17",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718545",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Denver Nuggets",
+   "exterieur": "Orlando Magic",
+   "debut_utc": "2027-01-18T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-17",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718546",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Los Angeles Lakers",
+   "exterieur": "Milwaukee Bucks",
+   "debut_utc": "2027-01-18T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-17",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718547",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Cleveland Cavaliers",
+   "exterieur": "Detroit Pistons",
+   "debut_utc": "2027-01-18T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-18",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718548",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Atlanta Hawks",
+   "exterieur": "Philadelphia 76ers",
+   "debut_utc": "2027-01-18T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-18",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718551",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Washington Wizards",
+   "exterieur": "Boston Celtics",
+   "debut_utc": "2027-01-18T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-18",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718549",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New York Knicks",
+   "exterieur": "Minnesota Timberwolves",
+   "debut_utc": "2027-01-18T22:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-18",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718550",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Memphis Grizzlies",
+   "exterieur": "Houston Rockets",
+   "debut_utc": "2027-01-19T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-18",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718552",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Dallas Mavericks",
+   "exterieur": "Oklahoma City Thunder",
+   "debut_utc": "2027-01-19T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-18",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718553",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "LA Clippers",
+   "exterieur": "Phoenix Suns",
+   "debut_utc": "2027-01-19T03:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-18",
+   "nuit": true
+  },
+  {
    "id": "volley_f-2026-D1F080",
    "competition": "volley_f",
    "journee": "Journée 14",
@@ -1657,7 +4868,7 @@
    "debut_utc": "2027-01-19T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV (à confirmer)",
@@ -1671,6 +4882,380 @@
    "nuit": false
   },
   {
+   "id": "nba-21718554",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Orlando Magic",
+   "exterieur": "Golden State Warriors",
+   "debut_utc": "2027-01-20T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-19",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718555",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Philadelphia 76ers",
+   "exterieur": "Indiana Pacers",
+   "debut_utc": "2027-01-20T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-19",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718556",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Toronto Raptors",
+   "exterieur": "Chicago Bulls",
+   "debut_utc": "2027-01-20T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-19",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718557",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Miami Heat",
+   "exterieur": "Portland Trail Blazers",
+   "debut_utc": "2027-01-20T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-19",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718558",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Dallas Mavericks",
+   "exterieur": "Charlotte Hornets",
+   "debut_utc": "2027-01-20T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-19",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718559",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Denver Nuggets",
+   "exterieur": "Utah Jazz",
+   "debut_utc": "2027-01-20T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-19",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718560",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Sacramento Kings",
+   "exterieur": "Los Angeles Lakers",
+   "debut_utc": "2027-01-20T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-19",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718561",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Atlanta Hawks",
+   "exterieur": "Portland Trail Blazers",
+   "debut_utc": "2027-01-21T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-20",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718562",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Brooklyn Nets",
+   "exterieur": "Chicago Bulls",
+   "debut_utc": "2027-01-21T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-20",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718563",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Boston Celtics",
+   "exterieur": "Indiana Pacers",
+   "debut_utc": "2027-01-21T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-20",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718564",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New York Knicks",
+   "exterieur": "Toronto Raptors",
+   "debut_utc": "2027-01-21T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-20",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718565",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Minnesota Timberwolves",
+   "exterieur": "Houston Rockets",
+   "debut_utc": "2027-01-21T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-20",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718566",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New Orleans Pelicans",
+   "exterieur": "Oklahoma City Thunder",
+   "debut_utc": "2027-01-21T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-20",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718567",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Phoenix Suns",
+   "exterieur": "Memphis Grizzlies",
+   "debut_utc": "2027-01-21T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-20",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718568",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Utah Jazz",
+   "exterieur": "LA Clippers",
+   "debut_utc": "2027-01-21T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-20",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718569",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "San Antonio Spurs",
+   "exterieur": "Miami Heat",
+   "debut_utc": "2027-01-21T02:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-20",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718570",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Sacramento Kings",
+   "exterieur": "Milwaukee Bucks",
+   "debut_utc": "2027-01-21T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-20",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_231",
    "competition": "euroleague",
    "journee": "Journée 24",
@@ -1679,7 +5264,7 @@
    "debut_utc": "2027-01-21T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1701,7 +5286,7 @@
    "debut_utc": "2027-01-21T17:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1723,7 +5308,7 @@
    "debut_utc": "2027-01-21T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1745,7 +5330,7 @@
    "debut_utc": "2027-01-21T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -1774,7 +5359,7 @@
    "debut_utc": "2027-01-21T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -1803,7 +5388,7 @@
    "debut_utc": "2027-01-21T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1825,7 +5410,7 @@
    "debut_utc": "2027-01-21T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1839,6 +5424,94 @@
    "nuit": false
   },
   {
+   "id": "nba-21718571",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Boston Celtics",
+   "exterieur": "Philadelphia 76ers",
+   "debut_utc": "2027-01-22T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-21",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718572",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Brooklyn Nets",
+   "exterieur": "Cleveland Cavaliers",
+   "debut_utc": "2027-01-22T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-21",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718573",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Denver Nuggets",
+   "exterieur": "Washington Wizards",
+   "debut_utc": "2027-01-22T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-21",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718575",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Golden State Warriors",
+   "exterieur": "Los Angeles Lakers",
+   "debut_utc": "2027-01-22T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-21",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_239",
    "competition": "euroleague",
    "journee": "Journée 24",
@@ -1847,7 +5520,7 @@
    "debut_utc": "2027-01-22T17:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1869,7 +5542,7 @@
    "debut_utc": "2027-01-22T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1891,7 +5564,7 @@
    "debut_utc": "2027-01-22T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1913,7 +5586,7 @@
    "debut_utc": "2027-01-22T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1935,7 +5608,7 @@
    "debut_utc": "2027-01-22T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1957,7 +5630,7 @@
    "debut_utc": "2027-01-22T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1971,6 +5644,248 @@
    "nuit": false
   },
   {
+   "id": "nba-21718576",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Atlanta Hawks",
+   "exterieur": "New York Knicks",
+   "debut_utc": "2027-01-23T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718577",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Charlotte Hornets",
+   "exterieur": "Houston Rockets",
+   "debut_utc": "2027-01-23T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718578",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Orlando Magic",
+   "exterieur": "Portland Trail Blazers",
+   "debut_utc": "2027-01-23T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718579",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Detroit Pistons",
+   "exterieur": "Indiana Pacers",
+   "debut_utc": "2027-01-23T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718580",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New Orleans Pelicans",
+   "exterieur": "Dallas Mavericks",
+   "debut_utc": "2027-01-23T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718581",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Oklahoma City Thunder",
+   "exterieur": "Memphis Grizzlies",
+   "debut_utc": "2027-01-23T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718582",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Phoenix Suns",
+   "exterieur": "Utah Jazz",
+   "debut_utc": "2027-01-23T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718584",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "San Antonio Spurs",
+   "exterieur": "Minnesota Timberwolves",
+   "debut_utc": "2027-01-23T02:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718585",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Golden State Warriors",
+   "exterieur": "Milwaukee Bucks",
+   "debut_utc": "2027-01-23T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718586",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Los Angeles Lakers",
+   "exterieur": "Sacramento Kings",
+   "debut_utc": "2027-01-23T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718587",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "LA Clippers",
+   "exterieur": "Washington Wizards",
+   "debut_utc": "2027-01-23T03:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": true
+  },
+  {
    "id": "t14-11917",
    "competition": "top14",
    "journee": "Journée 15",
@@ -1979,7 +5894,7 @@
    "debut_utc": "2027-01-23T13:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ Sport",
@@ -2001,7 +5916,7 @@
    "debut_utc": "2027-01-23T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ Sport",
@@ -2030,7 +5945,7 @@
    "debut_utc": "2027-01-23T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ Live",
@@ -2059,7 +5974,7 @@
    "debut_utc": "2027-01-23T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ Live",
@@ -2088,7 +6003,7 @@
    "debut_utc": "2027-01-23T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ Live",
@@ -2117,7 +6032,7 @@
    "debut_utc": "2027-01-23T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2139,7 +6054,7 @@
    "debut_utc": "2027-01-23T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2161,7 +6076,7 @@
    "debut_utc": "2027-01-23T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2183,7 +6098,7 @@
    "debut_utc": "2027-01-23T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2205,7 +6120,7 @@
    "debut_utc": "2027-01-23T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2227,7 +6142,7 @@
    "debut_utc": "2027-01-23T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2249,7 +6164,7 @@
    "debut_utc": "2027-01-23T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -2271,7 +6186,7 @@
    "debut_utc": "2027-01-23T20:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+",
@@ -2285,6 +6200,138 @@
    "nuit": false
   },
   {
+   "id": "nba-21718588",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Chicago Bulls",
+   "exterieur": "Philadelphia 76ers",
+   "debut_utc": "2027-01-23T22:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718589",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Brooklyn Nets",
+   "exterieur": "Toronto Raptors",
+   "debut_utc": "2027-01-23T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718590",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Boston Celtics",
+   "exterieur": "Charlotte Hornets",
+   "debut_utc": "2027-01-24T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718591",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Miami Heat",
+   "exterieur": "Atlanta Hawks",
+   "debut_utc": "2027-01-24T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718592",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Dallas Mavericks",
+   "exterieur": "Cleveland Cavaliers",
+   "debut_utc": "2027-01-24T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718593",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Denver Nuggets",
+   "exterieur": "Milwaukee Bucks",
+   "debut_utc": "2027-01-24T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": true
+  },
+  {
    "id": "volley_f-2026-D1F105",
    "competition": "volley_f",
    "journee": "Journée 18",
@@ -2293,7 +6340,7 @@
    "debut_utc": "2027-01-24T16:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Sport en France",
@@ -2315,7 +6362,7 @@
    "debut_utc": "2027-01-24T16:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2337,7 +6384,7 @@
    "debut_utc": "2027-01-24T20:05:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+",
@@ -2351,6 +6398,336 @@
    "nuit": false
   },
   {
+   "id": "nba-21718594",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "San Antonio Spurs",
+   "exterieur": "Portland Trail Blazers",
+   "debut_utc": "2027-01-24T20:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-24",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718595",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Phoenix Suns",
+   "exterieur": "Utah Jazz",
+   "debut_utc": "2027-01-24T21:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-24",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718596",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Los Angeles Lakers",
+   "exterieur": "Washington Wizards",
+   "debut_utc": "2027-01-24T21:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-24",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718597",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Detroit Pistons",
+   "exterieur": "Minnesota Timberwolves",
+   "debut_utc": "2027-01-24T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-24",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718598",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Orlando Magic",
+   "exterieur": "Houston Rockets",
+   "debut_utc": "2027-01-24T23:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-24",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718599",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New York Knicks",
+   "exterieur": "LA Clippers",
+   "debut_utc": "2027-01-25T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-24",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718600",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Golden State Warriors",
+   "exterieur": "Oklahoma City Thunder",
+   "debut_utc": "2027-01-25T01:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-24",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718601",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Boston Celtics",
+   "exterieur": "Toronto Raptors",
+   "debut_utc": "2027-01-26T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-25",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718602",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Charlotte Hornets",
+   "exterieur": "Orlando Magic",
+   "debut_utc": "2027-01-26T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-25",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718603",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Philadelphia 76ers",
+   "exterieur": "LA Clippers",
+   "debut_utc": "2027-01-26T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-25",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718604",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Brooklyn Nets",
+   "exterieur": "Miami Heat",
+   "debut_utc": "2027-01-26T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-25",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718606",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Chicago Bulls",
+   "exterieur": "Dallas Mavericks",
+   "debut_utc": "2027-01-26T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-25",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718607",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Memphis Grizzlies",
+   "exterieur": "Minnesota Timberwolves",
+   "debut_utc": "2027-01-26T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-25",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718608",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New Orleans Pelicans",
+   "exterieur": "Cleveland Cavaliers",
+   "debut_utc": "2027-01-26T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-25",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718609",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Denver Nuggets",
+   "exterieur": "Sacramento Kings",
+   "debut_utc": "2027-01-26T02:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-25",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_230",
    "competition": "euroleague",
    "journee": "Journée 23",
@@ -2359,7 +6736,7 @@
    "debut_utc": "2027-01-26T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -2380,6 +6757,358 @@
    "nuit": false
   },
   {
+   "id": "nba-21718610",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Detroit Pistons",
+   "exterieur": "Atlanta Hawks",
+   "debut_utc": "2027-01-27T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-26",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718611",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Indiana Pacers",
+   "exterieur": "Chicago Bulls",
+   "debut_utc": "2027-01-27T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-26",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718613",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New York Knicks",
+   "exterieur": "Phoenix Suns",
+   "debut_utc": "2027-01-27T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-26",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718614",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "San Antonio Spurs",
+   "exterieur": "Houston Rockets",
+   "debut_utc": "2027-01-27T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-26",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718616",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Utah Jazz",
+   "exterieur": "Milwaukee Bucks",
+   "debut_utc": "2027-01-27T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-26",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718617",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Portland Trail Blazers",
+   "exterieur": "Washington Wizards",
+   "debut_utc": "2027-01-27T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-26",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718618",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Los Angeles Lakers",
+   "exterieur": "Oklahoma City Thunder",
+   "debut_utc": "2027-01-27T04:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-26",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718619",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Cleveland Cavaliers",
+   "exterieur": "Detroit Pistons",
+   "debut_utc": "2027-01-28T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-27",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718620",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Philadelphia 76ers",
+   "exterieur": "Sacramento Kings",
+   "debut_utc": "2027-01-28T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-27",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718621",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Boston Celtics",
+   "exterieur": "LA Clippers",
+   "debut_utc": "2027-01-28T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-27",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718622",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Brooklyn Nets",
+   "exterieur": "Phoenix Suns",
+   "debut_utc": "2027-01-28T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-27",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718623",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Toronto Raptors",
+   "exterieur": "Dallas Mavericks",
+   "debut_utc": "2027-01-28T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-27",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718625",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "San Antonio Spurs",
+   "exterieur": "Charlotte Hornets",
+   "debut_utc": "2027-01-28T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-27",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718627",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Houston Rockets",
+   "exterieur": "New Orleans Pelicans",
+   "debut_utc": "2027-01-28T01:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-27",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718628",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Minnesota Timberwolves",
+   "exterieur": "Denver Nuggets",
+   "debut_utc": "2027-01-28T02:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-27",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718629",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Portland Trail Blazers",
+   "exterieur": "Golden State Warriors",
+   "debut_utc": "2027-01-28T03:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-27",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_241",
    "competition": "euroleague",
    "journee": "Journée 25",
@@ -2388,7 +7117,7 @@
    "debut_utc": "2027-01-28T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -2410,7 +7139,7 @@
    "debut_utc": "2027-01-28T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -2432,7 +7161,7 @@
    "debut_utc": "2027-01-28T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -2454,7 +7183,7 @@
    "debut_utc": "2027-01-28T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -2476,7 +7205,7 @@
    "debut_utc": "2027-01-28T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -2497,6 +7226,182 @@
    "nuit": false
   },
   {
+   "id": "nba-21718630",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Indiana Pacers",
+   "exterieur": "Los Angeles Lakers",
+   "debut_utc": "2027-01-29T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718631",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New York Knicks",
+   "exterieur": "Atlanta Hawks",
+   "debut_utc": "2027-01-29T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718633",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Orlando Magic",
+   "exterieur": "Chicago Bulls",
+   "debut_utc": "2027-01-29T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718634",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Washington Wizards",
+   "exterieur": "Sacramento Kings",
+   "debut_utc": "2027-01-29T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718636",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New Orleans Pelicans",
+   "exterieur": "Philadelphia 76ers",
+   "debut_utc": "2027-01-29T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718637",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Oklahoma City Thunder",
+   "exterieur": "Memphis Grizzlies",
+   "debut_utc": "2027-01-29T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718638",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Utah Jazz",
+   "exterieur": "Golden State Warriors",
+   "debut_utc": "2027-01-29T02:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718639",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Milwaukee Bucks",
+   "exterieur": "Miami Heat",
+   "debut_utc": "2027-01-29T02:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": true
+  },
+  {
    "id": "el-E2026_249",
    "competition": "euroleague",
    "journee": "Journée 25",
@@ -2505,7 +7410,7 @@
    "debut_utc": "2027-01-29T17:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -2527,7 +7432,7 @@
    "debut_utc": "2027-01-29T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2549,7 +7454,7 @@
    "debut_utc": "2027-01-29T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -2578,7 +7483,7 @@
    "debut_utc": "2027-01-29T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2600,7 +7505,7 @@
    "debut_utc": "2027-01-29T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -2622,7 +7527,7 @@
    "debut_utc": "2027-01-29T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -2644,7 +7549,7 @@
    "debut_utc": "2027-01-29T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -2658,6 +7563,138 @@
    "nuit": false
   },
   {
+   "id": "nba-21718640",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Toronto Raptors",
+   "exterieur": "Cleveland Cavaliers",
+   "debut_utc": "2027-01-30T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718642",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Boston Celtics",
+   "exterieur": "Phoenix Suns",
+   "debut_utc": "2027-01-30T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718643",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Brooklyn Nets",
+   "exterieur": "LA Clippers",
+   "debut_utc": "2027-01-30T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718644",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Dallas Mavericks",
+   "exterieur": "Detroit Pistons",
+   "debut_utc": "2027-01-30T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718645",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Houston Rockets",
+   "exterieur": "Orlando Magic",
+   "debut_utc": "2027-01-30T01:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718646",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Minnesota Timberwolves",
+   "exterieur": "Charlotte Hornets",
+   "debut_utc": "2027-01-30T02:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": true
+  },
+  {
    "id": "t14-11924",
    "competition": "top14",
    "journee": "Journée 16",
@@ -2666,7 +7703,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -2688,7 +7725,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -2710,7 +7747,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -2732,7 +7769,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -2754,7 +7791,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -2776,7 +7813,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -2798,7 +7835,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -2820,7 +7857,7 @@
    "debut_utc": "2027-01-30T13:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2842,7 +7879,7 @@
    "debut_utc": "2027-01-30T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2850,6 +7887,28 @@
      "statut": "probable",
      "acces": "payant",
      "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718647",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Miami Heat",
+   "exterieur": "Philadelphia 76ers",
+   "debut_utc": "2027-01-30T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
     }
    ],
    "jour": "2027-01-30",
@@ -2864,7 +7923,7 @@
    "debut_utc": "2027-01-30T17:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2886,7 +7945,7 @@
    "debut_utc": "2027-01-30T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2908,7 +7967,7 @@
    "debut_utc": "2027-01-30T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2930,7 +7989,7 @@
    "debut_utc": "2027-01-30T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2952,7 +8011,7 @@
    "debut_utc": "2027-01-30T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2974,7 +8033,7 @@
    "debut_utc": "2027-01-30T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2996,7 +8055,7 @@
    "debut_utc": "2027-01-30T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "Sport en France",
@@ -3018,7 +8077,7 @@
    "debut_utc": "2027-01-30T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -3040,7 +8099,7 @@
    "debut_utc": "2027-01-30T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-01T12:49:18Z",
+   "maj_utc": "2027-01-01T13:09:03Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -3052,6 +8111,160 @@
    ],
    "jour": "2027-01-30",
    "nuit": false
+  },
+  {
+   "id": "nba-21718648",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Oklahoma City Thunder",
+   "exterieur": "Denver Nuggets",
+   "debut_utc": "2027-01-30T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718649",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Golden State Warriors",
+   "exterieur": "San Antonio Spurs",
+   "debut_utc": "2027-01-30T22:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "nba-21718650",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Indiana Pacers",
+   "exterieur": "Washington Wizards",
+   "debut_utc": "2027-01-31T00:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718651",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Cleveland Cavaliers",
+   "exterieur": "New Orleans Pelicans",
+   "debut_utc": "2027-01-31T00:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718652",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Milwaukee Bucks",
+   "exterieur": "Atlanta Hawks",
+   "debut_utc": "2027-01-31T01:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718653",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "New York Knicks",
+   "exterieur": "Los Angeles Lakers",
+   "debut_utc": "2027-01-31T01:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": true
+  },
+  {
+   "id": "nba-21718654",
+   "competition": "nba",
+   "journee": "Saison régulière",
+   "domicile": "Utah Jazz",
+   "exterieur": "Memphis Grizzlies",
+   "debut_utc": "2027-01-31T02:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T13:09:03Z",
+   "diffusions": [
+    {
+     "chaine": "Diffusion à confirmer",
+     "service": null,
+     "statut": "inconnue",
+     "acces": null,
+     "source": null
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": true
   }
  ]
 }
