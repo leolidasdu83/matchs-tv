@@ -1,0 +1,427 @@
+{
+ "maj": "2027-01-01T12:49:18Z",
+ "meta": {},
+ "donnees": [
+  {
+   "id": "t14-11913",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "Stade Rochelais",
+   "exterieur": "Section Paloise",
+   "debut_utc": "2027-01-02T13:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal + Sport"
+   ]
+  },
+  {
+   "id": "t14-11911",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "Union Bordeaux-Bègles",
+   "exterieur": "USA Perpignan",
+   "debut_utc": "2027-01-02T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +",
+    "Canal + Live"
+   ]
+  },
+  {
+   "id": "t14-11912",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "ASM Clermont",
+   "exterieur": "RC Vannes",
+   "debut_utc": "2027-01-02T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +",
+    "Canal + Live"
+   ]
+  },
+  {
+   "id": "t14-11914",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "LOU Rugby",
+   "exterieur": "Racing 92",
+   "debut_utc": "2027-01-02T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +",
+    "Canal + Sport"
+   ]
+  },
+  {
+   "id": "t14-11915",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "Stade Français Paris",
+   "exterieur": "Castres Olympique",
+   "debut_utc": "2027-01-02T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +",
+    "Canal + Live"
+   ]
+  },
+  {
+   "id": "t14-11910",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "Aviron Bayonnais",
+   "exterieur": "Stade Toulousain",
+   "debut_utc": "2027-01-02T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +"
+   ]
+  },
+  {
+   "id": "t14-11916",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "RC Toulon",
+   "exterieur": "Montpellier Hérault Rugby",
+   "debut_utc": "2027-01-03T20:05:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +"
+   ]
+  },
+  {
+   "id": "t14-11917",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "RC Vannes",
+   "exterieur": "USA Perpignan",
+   "debut_utc": "2027-01-23T13:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal + Sport"
+   ]
+  },
+  {
+   "id": "t14-11918",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "Castres Olympique",
+   "exterieur": "ASM Clermont",
+   "debut_utc": "2027-01-23T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +",
+    "Canal + Sport"
+   ]
+  },
+  {
+   "id": "t14-11919",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "Montpellier Hérault Rugby",
+   "exterieur": "Stade Français Paris",
+   "debut_utc": "2027-01-23T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +",
+    "Canal + Live"
+   ]
+  },
+  {
+   "id": "t14-11921",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "Racing 92",
+   "exterieur": "Union Bordeaux-Bègles",
+   "debut_utc": "2027-01-23T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +",
+    "Canal + Live"
+   ]
+  },
+  {
+   "id": "t14-11922",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "RC Toulon",
+   "exterieur": "Aviron Bayonnais",
+   "debut_utc": "2027-01-23T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +",
+    "Canal + Live"
+   ]
+  },
+  {
+   "id": "t14-11920",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "Section Paloise",
+   "exterieur": "LOU Rugby",
+   "debut_utc": "2027-01-23T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +"
+   ]
+  },
+  {
+   "id": "t14-11923",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "Stade Toulousain",
+   "exterieur": "Stade Rochelais",
+   "debut_utc": "2027-01-24T20:05:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": [
+    "Canal +"
+   ]
+  },
+  {
+   "id": "t14-11924",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "USA Perpignan",
+   "exterieur": "Stade Français Paris",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11925",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "Union Bordeaux-Bègles",
+   "exterieur": "RC Vannes",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11926",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "ASM Clermont",
+   "exterieur": "Stade Toulousain",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11927",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "Stade Rochelais",
+   "exterieur": "RC Toulon",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11928",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "LOU Rugby",
+   "exterieur": "Aviron Bayonnais",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11929",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "Section Paloise",
+   "exterieur": "Montpellier Hérault Rugby",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11930",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "Racing 92",
+   "exterieur": "Castres Olympique",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11931",
+   "competition": "top14",
+   "journee": "Journée 17",
+   "domicile": "Aviron Bayonnais",
+   "exterieur": "Stade Rochelais",
+   "debut_utc": "2027-02-20T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11932",
+   "competition": "top14",
+   "journee": "Journée 17",
+   "domicile": "USA Perpignan",
+   "exterieur": "Section Paloise",
+   "debut_utc": "2027-02-20T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11933",
+   "competition": "top14",
+   "journee": "Journée 17",
+   "domicile": "RC Vannes",
+   "exterieur": "Castres Olympique",
+   "debut_utc": "2027-02-20T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11934",
+   "competition": "top14",
+   "journee": "Journée 17",
+   "domicile": "Montpellier Hérault Rugby",
+   "exterieur": "Racing 92",
+   "debut_utc": "2027-02-20T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11935",
+   "competition": "top14",
+   "journee": "Journée 17",
+   "domicile": "Stade Français Paris",
+   "exterieur": "Union Bordeaux-Bègles",
+   "debut_utc": "2027-02-20T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11936",
+   "competition": "top14",
+   "journee": "Journée 17",
+   "domicile": "RC Toulon",
+   "exterieur": "ASM Clermont",
+   "debut_utc": "2027-02-20T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11937",
+   "competition": "top14",
+   "journee": "Journée 17",
+   "domicile": "Stade Toulousain",
+   "exterieur": "LOU Rugby",
+   "debut_utc": "2027-02-20T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11938",
+   "competition": "top14",
+   "journee": "Journée 18",
+   "domicile": "Union Bordeaux-Bègles",
+   "exterieur": "RC Toulon",
+   "debut_utc": "2027-02-27T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11939",
+   "competition": "top14",
+   "journee": "Journée 18",
+   "domicile": "Castres Olympique",
+   "exterieur": "USA Perpignan",
+   "debut_utc": "2027-02-27T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11940",
+   "competition": "top14",
+   "journee": "Journée 18",
+   "domicile": "ASM Clermont",
+   "exterieur": "Aviron Bayonnais",
+   "debut_utc": "2027-02-27T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11941",
+   "competition": "top14",
+   "journee": "Journée 18",
+   "domicile": "Stade Rochelais",
+   "exterieur": "Stade Français Paris",
+   "debut_utc": "2027-02-27T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11942",
+   "competition": "top14",
+   "journee": "Journée 18",
+   "domicile": "LOU Rugby",
+   "exterieur": "Montpellier Hérault Rugby",
+   "debut_utc": "2027-02-27T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11943",
+   "competition": "top14",
+   "journee": "Journée 18",
+   "domicile": "Section Paloise",
+   "exterieur": "RC Vannes",
+   "debut_utc": "2027-02-27T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "annonces": []
+  },
+  {
+   "id": "t14-11944",
+   "competition": "top14",
+   "journee": "Journée 18",
+   "domicile": "Racing 92",
+   "exterieur": "Stade Toulousain",
+   "debut_utc": "2027-02-27T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "annonces": []
+  }
+ ]
+}

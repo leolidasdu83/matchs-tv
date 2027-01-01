@@ -1,0 +1,3057 @@
+{
+ "version": 1,
+ "genere_utc": "2027-01-01T12:49:18Z",
+ "sources": {
+  "top14": {
+   "etat": "ok",
+   "donnees_du": "2027-01-01T12:49:18Z"
+  },
+  "euroleague": {
+   "etat": "ok",
+   "donnees_du": "2027-01-01T12:49:18Z"
+  },
+  "nba": {
+   "etat": "panne",
+   "donnees_du": null,
+   "erreur": "RuntimeError clé balldontlie absente"
+  },
+  "volley_m": {
+   "etat": "ok",
+   "donnees_du": "2027-01-01T12:49:18Z"
+  },
+  "volley_f": {
+   "etat": "ok",
+   "donnees_du": "2027-01-01T12:49:18Z"
+  },
+  "affiches_lnv": {
+   "etat": "ok",
+   "donnees_du": "2027-01-01T12:49:18Z"
+  },
+  "guide_tv": {
+   "etat": "ok",
+   "donnees_du": "2027-01-01T12:49:18Z"
+  }
+ },
+ "alertes": [],
+ "competitions": {
+  "top14": "Top 14",
+  "euroleague": "EuroLeague",
+  "nba": "NBA",
+  "volley_m": "Alterna VOLSTAR",
+  "volley_f": "Saforelle VOLSTAR"
+ },
+ "services": {
+  "canal": {
+   "nom": "Canal+",
+   "acces": "payant"
+  },
+  "bein": {
+   "nom": "beIN SPORTS",
+   "acces": "payant"
+  },
+  "prime": {
+   "nom": "Prime Video",
+   "acces": "payant"
+  },
+  "euroleague_tv": {
+   "nom": "EuroLeague TV",
+   "acces": "payant"
+  },
+  "lnv_tv": {
+   "nom": "LNV TV",
+   "acces": "payant"
+  },
+  "gratuit": {
+   "nom": "Chaînes gratuites",
+   "acces": "gratuit"
+  }
+ },
+ "matchs": [
+  {
+   "id": "t14-11913",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "Stade Rochelais",
+   "exterieur": "Section Paloise",
+   "debut_utc": "2027-01-02T13:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ Sport",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": false
+  },
+  {
+   "id": "t14-11911",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "Union Bordeaux-Bègles",
+   "exterieur": "USA Perpignan",
+   "debut_utc": "2027-01-02T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ Live 4",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR + guide TV"
+    },
+    {
+     "chaine": "Canal+ (multiplex)",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": false
+  },
+  {
+   "id": "t14-11912",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "ASM Clermont",
+   "exterieur": "RC Vannes",
+   "debut_utc": "2027-01-02T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ Live",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    },
+    {
+     "chaine": "Canal+ (multiplex)",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": false
+  },
+  {
+   "id": "t14-11914",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "LOU Rugby",
+   "exterieur": "Racing 92",
+   "debut_utc": "2027-01-02T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ Sport",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    },
+    {
+     "chaine": "Canal+ (multiplex)",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": false
+  },
+  {
+   "id": "t14-11915",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "Stade Français Paris",
+   "exterieur": "Castres Olympique",
+   "debut_utc": "2027-01-02T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ Live",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    },
+    {
+     "chaine": "Canal+ (multiplex)",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": false
+  },
+  {
+   "id": "t14-11910",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "Aviron Bayonnais",
+   "exterieur": "Stade Toulousain",
+   "debut_utc": "2027-01-02T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-02",
+   "nuit": false
+  },
+  {
+   "id": "t14-11916",
+   "competition": "top14",
+   "journee": "Journée 14",
+   "domicile": "RC Toulon",
+   "exterieur": "Montpellier Hérault Rugby",
+   "debut_utc": "2027-01-03T20:05:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-03",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_201",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Barcelone",
+   "exterieur": "Besiktas",
+   "debut_utc": "2027-01-06T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-06",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_203",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Maccabi Tel-Aviv",
+   "exterieur": "Panathinaïkos",
+   "debut_utc": "2027-01-07T17:20:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_204",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Anadolu Efes",
+   "exterieur": "Fenerbahçe",
+   "debut_utc": "2027-01-07T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_202",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Žalgiris Kaunas",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-01-07T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    },
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M092",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "Sète",
+   "exterieur": "Cannes",
+   "debut_utc": "2027-01-07T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS 3",
+     "service": "bein",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNV + guide TV"
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_205",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Olimpia Milan",
+   "exterieur": "Hapoël Tel-Aviv",
+   "debut_utc": "2027-01-07T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_206",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Valence",
+   "exterieur": "Partizan",
+   "debut_utc": "2027-01-07T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_210",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Real Madrid",
+   "exterieur": "Olympiakos",
+   "debut_utc": "2027-01-07T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-07",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_208",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Dubai",
+   "exterieur": "Bayern Munich",
+   "debut_utc": "2027-01-08T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M094",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "Nice",
+   "exterieur": "Tours",
+   "debut_utc": "2027-01-08T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_207",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Étoile Rouge",
+   "exterieur": "ASVEL",
+   "debut_utc": "2027-01-08T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS MAX 4",
+     "service": "bein",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "guide TV"
+    },
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M093",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "Montpellier",
+   "exterieur": "Saint-Nazaire",
+   "debut_utc": "2027-01-08T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_209",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Baskonia",
+   "exterieur": "Virtus Bologne",
+   "debut_utc": "2027-01-08T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-08",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F092",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "Chamalières",
+   "exterieur": "France Avenir",
+   "debut_utc": "2027-01-09T14:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M095",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "Poitiers",
+   "exterieur": "Toulouse",
+   "debut_utc": "2027-01-09T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F093",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "Évreux",
+   "exterieur": "Vandœuvre-Nancy",
+   "debut_utc": "2027-01-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F094",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "Levallois",
+   "exterieur": "Béziers",
+   "debut_utc": "2027-01-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F096",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "Le Cannet",
+   "exterieur": "Terville-Florange",
+   "debut_utc": "2027-01-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M096",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "Le Plessis-Robinson",
+   "exterieur": "Paris Volley",
+   "debut_utc": "2027-01-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M098",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "Tourcoing",
+   "exterieur": "Chaumont",
+   "debut_utc": "2027-01-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F091",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "Bordeaux-Mérignac",
+   "exterieur": "Mulhouse",
+   "debut_utc": "2027-01-09T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Sport en France",
+     "service": "gratuit",
+     "statut": "confirmee",
+     "acces": "gratuit",
+     "source": "LNV + guide TV"
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F095",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "Nantes",
+   "exterieur": "Saint-Dié",
+   "debut_utc": "2027-01-09T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M097",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "Royan",
+   "exterieur": "Narbonne",
+   "debut_utc": "2027-01-09T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-09",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_217",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Dubai",
+   "exterieur": "Fenerbahçe",
+   "debut_utc": "2027-01-12T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_212",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Hapoël Tel-Aviv",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-01-12T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    },
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M101",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "Narbonne",
+   "exterieur": "Tourcoing",
+   "debut_utc": "2027-01-12T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M099",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "Sète",
+   "exterieur": "Poitiers",
+   "debut_utc": "2027-01-12T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_211",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Étoile Rouge",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_213",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "ASVEL",
+   "exterieur": "Žalgiris Kaunas",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    },
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M100",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "Le Plessis-Robinson",
+   "exterieur": "Montpellier",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M102",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "Paris Volley",
+   "exterieur": "Cannes",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M103",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "Saint-Nazaire",
+   "exterieur": "Nice",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M104",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "Toulouse",
+   "exterieur": "Chaumont",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "https://www.lnv.fr/actualites/2026-12-15/programmation-tv-alterna-volstar-x-bein-sports-j14-j19"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M105",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "Tours",
+   "exterieur": "Royan",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_214",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Maccabi Tel-Aviv",
+   "exterieur": "Bayern Munich",
+   "debut_utc": "2027-01-12T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_218",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Panathinaïkos",
+   "exterieur": "Valence",
+   "debut_utc": "2027-01-12T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_215",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Barcelone",
+   "exterieur": "Olimpia Milan",
+   "debut_utc": "2027-01-12T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_216",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Virtus Bologne",
+   "exterieur": "Anadolu Efes",
+   "debut_utc": "2027-01-12T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-12",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_219",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Besiktas",
+   "exterieur": "Partizan",
+   "debut_utc": "2027-01-13T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-13",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_220",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Olympiakos",
+   "exterieur": "Baskonia",
+   "debut_utc": "2027-01-13T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-13",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_222",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Žalgiris Kaunas",
+   "exterieur": "Étoile Rouge",
+   "debut_utc": "2027-01-14T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_221",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Hapoël Tel-Aviv",
+   "exterieur": "Valence",
+   "debut_utc": "2027-01-14T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_225",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Panathinaïkos",
+   "exterieur": "Bayern Munich",
+   "debut_utc": "2027-01-14T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_223",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Olimpia Milan",
+   "exterieur": "ASVEL",
+   "debut_utc": "2027-01-14T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    },
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_224",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Real Madrid",
+   "exterieur": "Anadolu Efes",
+   "debut_utc": "2027-01-14T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-14",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_227",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Dubai",
+   "exterieur": "Maccabi Tel-Aviv",
+   "debut_utc": "2027-01-15T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_226",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Besiktas",
+   "exterieur": "Baskonia",
+   "debut_utc": "2027-01-15T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M107",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "Nice",
+   "exterieur": "Narbonne",
+   "debut_utc": "2027-01-15T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_228",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Virtus Bologne",
+   "exterieur": "Barcelone",
+   "debut_utc": "2027-01-15T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_229",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Partizan",
+   "exterieur": "Fenerbahçe",
+   "debut_utc": "2027-01-15T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-15",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F098",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "France Avenir",
+   "exterieur": "Levallois",
+   "debut_utc": "2027-01-16T13:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F101",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "RC Cannes",
+   "exterieur": "Évreux",
+   "debut_utc": "2027-01-16T15:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M111",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "Toulouse",
+   "exterieur": "Saint-Nazaire",
+   "debut_utc": "2027-01-16T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M108",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "Poitiers",
+   "exterieur": "Tours",
+   "debut_utc": "2027-01-16T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M112",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "Tourcoing",
+   "exterieur": "Paris Volley",
+   "debut_utc": "2027-01-16T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F097",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "Béziers",
+   "exterieur": "Bordeaux-Mérignac",
+   "debut_utc": "2027-01-16T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F099",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "Saint-Dié",
+   "exterieur": "Chamalières",
+   "debut_utc": "2027-01-16T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F100",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "Mulhouse",
+   "exterieur": "Nantes",
+   "debut_utc": "2027-01-16T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F102",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "Vandœuvre-Nancy",
+   "exterieur": "Le Cannet",
+   "debut_utc": "2027-01-16T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Sport en France",
+     "service": "gratuit",
+     "statut": "confirmee",
+     "acces": "gratuit",
+     "source": "https://www.lnv.fr/actualites/2026-12-11/programmation-tv-saforelle-volstar-x-sport-en-france-j16-j20"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M109",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "Chaumont",
+   "exterieur": "Le Plessis-Robinson",
+   "debut_utc": "2027-01-16T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M110",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "Royan",
+   "exterieur": "Sète",
+   "debut_utc": "2027-01-16T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M106",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "Cannes",
+   "exterieur": "Montpellier",
+   "debut_utc": "2027-01-16T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "https://www.lnv.fr/actualites/2026-12-15/programmation-tv-alterna-volstar-x-bein-sports-j14-j19"
+    }
+   ],
+   "jour": "2027-01-16",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F080",
+   "competition": "volley_f",
+   "journee": "Journée 14",
+   "domicile": "Chamalières",
+   "exterieur": "Terville-Florange",
+   "debut_utc": "2027-01-19T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV (à confirmer)",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-19",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_231",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Hapoël Tel-Aviv",
+   "exterieur": "Panathinaïkos",
+   "debut_utc": "2027-01-21T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-21",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_233",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Fenerbahçe",
+   "exterieur": "Besiktas",
+   "debut_utc": "2027-01-21T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-21",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_232",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Bayern Munich",
+   "exterieur": "Olimpia Milan",
+   "debut_utc": "2027-01-21T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-21",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_240",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Valence",
+   "exterieur": "ASVEL",
+   "debut_utc": "2027-01-21T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    },
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-21",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_234",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Paris Basketball",
+   "exterieur": "Baskonia",
+   "debut_utc": "2027-01-21T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    },
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-21",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_235",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Partizan",
+   "exterieur": "Olympiakos",
+   "debut_utc": "2027-01-21T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-21",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_236",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Real Madrid",
+   "exterieur": "Maccabi Tel-Aviv",
+   "debut_utc": "2027-01-21T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-21",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_239",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Anadolu Efes",
+   "exterieur": "Dubai",
+   "debut_utc": "2027-01-22T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_238",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Žalgiris Kaunas",
+   "exterieur": "Virtus Bologne",
+   "debut_utc": "2027-01-22T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F103",
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "domicile": "Chamalières",
+   "exterieur": "Béziers",
+   "debut_utc": "2027-01-22T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F107",
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "domicile": "Vandœuvre-Nancy",
+   "exterieur": "Saint-Dié",
+   "debut_utc": "2027-01-22T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M113",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "Sète",
+   "exterieur": "Tourcoing",
+   "debut_utc": "2027-01-22T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_237",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Étoile Rouge",
+   "exterieur": "Barcelone",
+   "debut_utc": "2027-01-22T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-22",
+   "nuit": false
+  },
+  {
+   "id": "t14-11917",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "RC Vannes",
+   "exterieur": "USA Perpignan",
+   "debut_utc": "2027-01-23T13:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ Sport",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "t14-11918",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "Castres Olympique",
+   "exterieur": "ASM Clermont",
+   "debut_utc": "2027-01-23T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ Sport",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    },
+    {
+     "chaine": "Canal+ (multiplex)",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "t14-11919",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "Montpellier Hérault Rugby",
+   "exterieur": "Stade Français Paris",
+   "debut_utc": "2027-01-23T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ Live",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    },
+    {
+     "chaine": "Canal+ (multiplex)",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "t14-11921",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "Racing 92",
+   "exterieur": "Union Bordeaux-Bègles",
+   "debut_utc": "2027-01-23T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ Live",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    },
+    {
+     "chaine": "Canal+ (multiplex)",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "t14-11922",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "RC Toulon",
+   "exterieur": "Aviron Bayonnais",
+   "debut_utc": "2027-01-23T15:35:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ Live",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    },
+    {
+     "chaine": "Canal+ (multiplex)",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F108",
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "domicile": "Le Cannet",
+   "exterieur": "Bordeaux-Mérignac",
+   "debut_utc": "2027-01-23T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M115",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "Le Plessis-Robinson",
+   "exterieur": "Cannes",
+   "debut_utc": "2027-01-23T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M116",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "Narbonne",
+   "exterieur": "Chaumont",
+   "debut_utc": "2027-01-23T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F106",
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "domicile": "Terville-Florange",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2027-01-23T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M118",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "Saint-Nazaire",
+   "exterieur": "Poitiers",
+   "debut_utc": "2027-01-23T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M119",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "Tours",
+   "exterieur": "Toulouse",
+   "debut_utc": "2027-01-23T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M117",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "Paris Volley",
+   "exterieur": "Nice",
+   "debut_utc": "2027-01-23T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "https://www.lnv.fr/actualites/2026-12-15/programmation-tv-alterna-volstar-x-bein-sports-j14-j19"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "t14-11920",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "Section Paloise",
+   "exterieur": "LOU Rugby",
+   "debut_utc": "2027-01-23T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-23",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F105",
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "domicile": "Levallois",
+   "exterieur": "Mulhouse",
+   "debut_utc": "2027-01-24T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Sport en France",
+     "service": "gratuit",
+     "statut": "confirmee",
+     "acces": "gratuit",
+     "source": "https://www.lnv.fr/actualites/2026-12-11/programmation-tv-saforelle-volstar-x-sport-en-france-j16-j20"
+    }
+   ],
+   "jour": "2027-01-24",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M114",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "Montpellier",
+   "exterieur": "Royan",
+   "debut_utc": "2027-01-24T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-24",
+   "nuit": false
+  },
+  {
+   "id": "t14-11923",
+   "competition": "top14",
+   "journee": "Journée 15",
+   "domicile": "Stade Toulousain",
+   "exterieur": "Stade Rochelais",
+   "debut_utc": "2027-01-24T20:05:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+",
+     "service": "canal",
+     "statut": "confirmee",
+     "acces": "payant",
+     "source": "LNR"
+    }
+   ],
+   "jour": "2027-01-24",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_230",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Olympiakos",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-01-26T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    },
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-26",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_241",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Besiktas",
+   "exterieur": "Étoile Rouge",
+   "debut_utc": "2027-01-28T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_243",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Bayern Munich",
+   "exterieur": "Valence",
+   "debut_utc": "2027-01-28T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_245",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Olympiakos",
+   "exterieur": "Maccabi Tel-Aviv",
+   "debut_utc": "2027-01-28T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_242",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Baskonia",
+   "exterieur": "Žalgiris Kaunas",
+   "debut_utc": "2027-01-28T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_244",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Virtus Bologne",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-01-28T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    },
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-28",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_249",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Fenerbahçe",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2027-01-29T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M121",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "Nice",
+   "exterieur": "Tourcoing",
+   "debut_utc": "2027-01-29T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_246",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "ASVEL",
+   "exterieur": "Hapoël Tel-Aviv",
+   "debut_utc": "2027-01-29T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    },
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M120",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "Cannes",
+   "exterieur": "Saint-Nazaire",
+   "debut_utc": "2027-01-29T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_250",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Panathinaïkos",
+   "exterieur": "Anadolu Efes",
+   "debut_utc": "2027-01-29T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_247",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Olimpia Milan",
+   "exterieur": "Partizan",
+   "debut_utc": "2027-01-29T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": false
+  },
+  {
+   "id": "el-E2026_248",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Barcelone",
+   "exterieur": "Dubai",
+   "debut_utc": "2027-01-29T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "EuroLeague TV",
+     "service": "euroleague_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-29",
+   "nuit": false
+  },
+  {
+   "id": "t14-11924",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "USA Perpignan",
+   "exterieur": "Stade Français Paris",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ (chaîne à confirmer)",
+     "service": "canal",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "t14-11925",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "Union Bordeaux-Bègles",
+   "exterieur": "RC Vannes",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ (chaîne à confirmer)",
+     "service": "canal",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "t14-11926",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "ASM Clermont",
+   "exterieur": "Stade Toulousain",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ (chaîne à confirmer)",
+     "service": "canal",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "t14-11927",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "Stade Rochelais",
+   "exterieur": "RC Toulon",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ (chaîne à confirmer)",
+     "service": "canal",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "t14-11928",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "LOU Rugby",
+   "exterieur": "Aviron Bayonnais",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ (chaîne à confirmer)",
+     "service": "canal",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "t14-11929",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "Section Paloise",
+   "exterieur": "Montpellier Hérault Rugby",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ (chaîne à confirmer)",
+     "service": "canal",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "t14-11930",
+   "competition": "top14",
+   "journee": "Journée 16",
+   "domicile": "Racing 92",
+   "exterieur": "Castres Olympique",
+   "debut_utc": "2027-01-30T11:00:00Z",
+   "heure_confirmee": false,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Canal+ (chaîne à confirmer)",
+     "service": "canal",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F111",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "France Avenir",
+   "exterieur": "Le Cannet",
+   "debut_utc": "2027-01-30T13:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M126",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "Toulouse",
+   "exterieur": "Montpellier",
+   "debut_utc": "2027-01-30T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M122",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "Poitiers",
+   "exterieur": "Le Plessis-Robinson",
+   "debut_utc": "2027-01-30T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F110",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "Bordeaux-Mérignac",
+   "exterieur": "Chamalières",
+   "debut_utc": "2027-01-30T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M124",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "Narbonne",
+   "exterieur": "Sète",
+   "debut_utc": "2027-01-30T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F109",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "Béziers",
+   "exterieur": "Terville-Florange",
+   "debut_utc": "2027-01-30T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F112",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "Mulhouse",
+   "exterieur": "Évreux",
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F113",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "Nantes",
+   "exterieur": "Levallois",
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "volley_f-2026-D1F114",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "RC Cannes",
+   "exterieur": "Vandœuvre-Nancy",
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "Sport en France",
+     "service": "gratuit",
+     "statut": "confirmee",
+     "acces": "gratuit",
+     "source": "https://www.lnv.fr/actualites/2026-12-11/programmation-tv-saforelle-volstar-x-sport-en-france-j16-j20"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M123",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "Chaumont",
+   "exterieur": "Tours",
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "beIN SPORTS (chaîne à confirmer)",
+     "service": "bein",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "https://www.lnv.fr/actualites/2026-12-15/programmation-tv-alterna-volstar-x-bein-sports-j14-j19"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  },
+  {
+   "id": "volley_m-2026-D1M125",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "Royan",
+   "exterieur": "Paris Volley",
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu",
+   "maj_utc": "2027-01-01T12:49:18Z",
+   "diffusions": [
+    {
+     "chaine": "LNV TV",
+     "service": "lnv_tv",
+     "statut": "probable",
+     "acces": "payant",
+     "source": "règle"
+    }
+   ],
+   "jour": "2027-01-30",
+   "nuit": false
+  }
+ ]
+}

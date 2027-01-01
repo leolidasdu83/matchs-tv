@@ -1,0 +1,1566 @@
+{
+ "maj": "2027-01-01T12:49:18Z",
+ "meta": {},
+ "donnees": [
+  {
+   "id": "volley_f-2026-D1F002",
+   "competition": "volley_f",
+   "journee": "Journée 1",
+   "domicile": "France Avenir",
+   "exterieur": "Evreux",
+   "debut_utc": "2026-10-03T12:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F005",
+   "competition": "volley_f",
+   "journee": "Journée 1",
+   "domicile": "TFOC",
+   "exterieur": "VLC",
+   "debut_utc": "2026-10-03T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F006",
+   "competition": "volley_f",
+   "journee": "Journée 1",
+   "domicile": "VNVB",
+   "exterieur": "BMV",
+   "debut_utc": "2026-10-03T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F001",
+   "competition": "volley_f",
+   "journee": "Journée 1",
+   "domicile": "Chamalières",
+   "exterieur": "St-Dié",
+   "debut_utc": "2026-10-03T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F003",
+   "competition": "volley_f",
+   "journee": "Journée 1",
+   "domicile": "LPSC",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2026-10-03T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F004",
+   "competition": "volley_f",
+   "journee": "Journée 1",
+   "domicile": "Nantes",
+   "exterieur": "VMA",
+   "debut_utc": "2026-10-03T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F011",
+   "competition": "volley_f",
+   "journee": "Journée 2",
+   "domicile": "VMA",
+   "exterieur": "TFOC",
+   "debut_utc": "2026-10-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F008",
+   "competition": "volley_f",
+   "journee": "Journée 2",
+   "domicile": "BMV",
+   "exterieur": "Nantes",
+   "debut_utc": "2026-10-10T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F007",
+   "competition": "volley_f",
+   "journee": "Journée 2",
+   "domicile": "Béziers",
+   "exterieur": "France Avenir",
+   "debut_utc": "2026-10-10T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F010",
+   "competition": "volley_f",
+   "journee": "Journée 2",
+   "domicile": "St-Dié",
+   "exterieur": "VNVB",
+   "debut_utc": "2026-10-10T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F009",
+   "competition": "volley_f",
+   "journee": "Journée 2",
+   "domicile": "Evreux",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2026-10-10T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F012",
+   "competition": "volley_f",
+   "journee": "Journée 2",
+   "domicile": "VLC",
+   "exterieur": "Chamalières",
+   "debut_utc": "2026-10-28T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F016",
+   "competition": "volley_f",
+   "journee": "Journée 3",
+   "domicile": "RC Cannes",
+   "exterieur": "VLC",
+   "debut_utc": "2026-10-13T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F014",
+   "competition": "volley_f",
+   "journee": "Journée 3",
+   "domicile": "St-Dié",
+   "exterieur": "VMA",
+   "debut_utc": "2026-10-13T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F017",
+   "competition": "volley_f",
+   "journee": "Journée 3",
+   "domicile": "TFOC",
+   "exterieur": "LPSC",
+   "debut_utc": "2026-10-13T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F018",
+   "competition": "volley_f",
+   "journee": "Journée 3",
+   "domicile": "VNVB",
+   "exterieur": "Evreux",
+   "debut_utc": "2026-10-13T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F013",
+   "competition": "volley_f",
+   "journee": "Journée 3",
+   "domicile": "Chamalières",
+   "exterieur": "BMV",
+   "debut_utc": "2026-10-13T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F015",
+   "competition": "volley_f",
+   "journee": "Journée 3",
+   "domicile": "Nantes",
+   "exterieur": "Béziers",
+   "debut_utc": "2026-10-13T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F024",
+   "competition": "volley_f",
+   "journee": "Journée 4",
+   "domicile": "VLC",
+   "exterieur": "Nantes",
+   "debut_utc": "2026-10-17T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F023",
+   "competition": "volley_f",
+   "journee": "Journée 4",
+   "domicile": "TFOC",
+   "exterieur": "VNVB",
+   "debut_utc": "2026-10-17T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F019",
+   "competition": "volley_f",
+   "journee": "Journée 4",
+   "domicile": "Béziers",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2026-10-17T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F022",
+   "competition": "volley_f",
+   "journee": "Journée 4",
+   "domicile": "VMA",
+   "exterieur": "Chamalières",
+   "debut_utc": "2026-10-17T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F021",
+   "competition": "volley_f",
+   "journee": "Journée 4",
+   "domicile": "LPSC",
+   "exterieur": "France Avenir",
+   "debut_utc": "2026-10-18T12:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F020",
+   "competition": "volley_f",
+   "journee": "Journée 4",
+   "domicile": "BMV",
+   "exterieur": "St-Dié",
+   "debut_utc": "2026-11-25T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F027",
+   "competition": "volley_f",
+   "journee": "Journée 5",
+   "domicile": "France Avenir",
+   "exterieur": "BMV",
+   "debut_utc": "2026-10-24T12:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F026",
+   "competition": "volley_f",
+   "journee": "Journée 5",
+   "domicile": "Evreux",
+   "exterieur": "VMA",
+   "debut_utc": "2026-10-24T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F025",
+   "competition": "volley_f",
+   "journee": "Journée 5",
+   "domicile": "Béziers",
+   "exterieur": "VLC",
+   "debut_utc": "2026-10-24T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F028",
+   "competition": "volley_f",
+   "journee": "Journée 5",
+   "domicile": "St-Dié",
+   "exterieur": "LPSC",
+   "debut_utc": "2026-10-24T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F029",
+   "competition": "volley_f",
+   "journee": "Journée 5",
+   "domicile": "Nantes",
+   "exterieur": "TFOC",
+   "debut_utc": "2026-10-24T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F030",
+   "competition": "volley_f",
+   "journee": "Journée 5",
+   "domicile": "VNVB",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2026-10-24T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F036",
+   "competition": "volley_f",
+   "journee": "Journée 6",
+   "domicile": "VLC",
+   "exterieur": "France Avenir",
+   "debut_utc": "2026-10-31T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F034",
+   "competition": "volley_f",
+   "journee": "Journée 6",
+   "domicile": "RC Cannes",
+   "exterieur": "St-Dié",
+   "debut_utc": "2026-10-31T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F035",
+   "competition": "volley_f",
+   "journee": "Journée 6",
+   "domicile": "TFOC",
+   "exterieur": "Béziers",
+   "debut_utc": "2026-10-31T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F032",
+   "competition": "volley_f",
+   "journee": "Journée 6",
+   "domicile": "Chamalières",
+   "exterieur": "Nantes",
+   "debut_utc": "2026-10-31T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F033",
+   "competition": "volley_f",
+   "journee": "Journée 6",
+   "domicile": "VMA",
+   "exterieur": "LPSC",
+   "debut_utc": "2026-10-31T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F031",
+   "competition": "volley_f",
+   "journee": "Journée 6",
+   "domicile": "BMV",
+   "exterieur": "Evreux",
+   "debut_utc": "2026-11-01T14:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F039",
+   "competition": "volley_f",
+   "journee": "Journée 7",
+   "domicile": "France Avenir",
+   "exterieur": "VMA",
+   "debut_utc": "2026-11-07T13:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F037",
+   "competition": "volley_f",
+   "journee": "Journée 7",
+   "domicile": "BMV",
+   "exterieur": "VLC",
+   "debut_utc": "2026-11-07T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F038",
+   "competition": "volley_f",
+   "journee": "Journée 7",
+   "domicile": "Evreux",
+   "exterieur": "Béziers",
+   "debut_utc": "2026-11-07T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F040",
+   "competition": "volley_f",
+   "journee": "Journée 7",
+   "domicile": "St-Dié",
+   "exterieur": "TFOC",
+   "debut_utc": "2026-11-07T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F042",
+   "competition": "volley_f",
+   "journee": "Journée 7",
+   "domicile": "VNVB",
+   "exterieur": "Chamalières",
+   "debut_utc": "2026-11-07T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F041",
+   "competition": "volley_f",
+   "journee": "Journée 7",
+   "domicile": "LPSC",
+   "exterieur": "Nantes",
+   "debut_utc": "2026-11-08T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F043",
+   "competition": "volley_f",
+   "journee": "Journée 8",
+   "domicile": "Béziers",
+   "exterieur": "LPSC",
+   "debut_utc": "2026-11-13T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F048",
+   "competition": "volley_f",
+   "journee": "Journée 8",
+   "domicile": "St-Dié",
+   "exterieur": "VLC",
+   "debut_utc": "2026-11-14T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F047",
+   "competition": "volley_f",
+   "journee": "Journée 8",
+   "domicile": "TFOC",
+   "exterieur": "France Avenir",
+   "debut_utc": "2026-11-14T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F044",
+   "competition": "volley_f",
+   "journee": "Journée 8",
+   "domicile": "Chamalières",
+   "exterieur": "Evreux",
+   "debut_utc": "2026-11-14T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F045",
+   "competition": "volley_f",
+   "journee": "Journée 8",
+   "domicile": "VMA",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2026-11-14T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F046",
+   "competition": "volley_f",
+   "journee": "Journée 8",
+   "domicile": "Nantes",
+   "exterieur": "VNVB",
+   "debut_utc": "2026-11-14T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F050",
+   "competition": "volley_f",
+   "journee": "Journée 9",
+   "domicile": "France Avenir",
+   "exterieur": "Chamalières",
+   "debut_utc": "2026-11-21T13:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F049",
+   "competition": "volley_f",
+   "journee": "Journée 9",
+   "domicile": "Evreux",
+   "exterieur": "VLC",
+   "debut_utc": "2026-11-21T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F052",
+   "competition": "volley_f",
+   "journee": "Journée 9",
+   "domicile": "LPSC",
+   "exterieur": "BMV",
+   "debut_utc": "2026-11-21T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F053",
+   "competition": "volley_f",
+   "journee": "Journée 9",
+   "domicile": "RC Cannes",
+   "exterieur": "TFOC",
+   "debut_utc": "2026-11-21T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F051",
+   "competition": "volley_f",
+   "journee": "Journée 9",
+   "domicile": "St-Dié",
+   "exterieur": "Nantes",
+   "debut_utc": "2026-11-21T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F054",
+   "competition": "volley_f",
+   "journee": "Journée 9",
+   "domicile": "VNVB",
+   "exterieur": "Béziers",
+   "debut_utc": "2026-11-21T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F059",
+   "competition": "volley_f",
+   "journee": "Journée 10",
+   "domicile": "Nantes",
+   "exterieur": "Evreux",
+   "debut_utc": "2026-11-27T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F058",
+   "competition": "volley_f",
+   "journee": "Journée 10",
+   "domicile": "France Avenir",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2026-11-28T13:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F060",
+   "competition": "volley_f",
+   "journee": "Journée 10",
+   "domicile": "VLC",
+   "exterieur": "VNVB",
+   "debut_utc": "2026-11-28T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F055",
+   "competition": "volley_f",
+   "journee": "Journée 10",
+   "domicile": "Béziers",
+   "exterieur": "VMA",
+   "debut_utc": "2026-11-28T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F056",
+   "competition": "volley_f",
+   "journee": "Journée 10",
+   "domicile": "BMV",
+   "exterieur": "TFOC",
+   "debut_utc": "2026-11-28T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F057",
+   "competition": "volley_f",
+   "journee": "Journée 10",
+   "domicile": "Chamalières",
+   "exterieur": "LPSC",
+   "debut_utc": "2026-11-28T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F063",
+   "competition": "volley_f",
+   "journee": "Journée 11",
+   "domicile": "France Avenir",
+   "exterieur": "Nantes",
+   "debut_utc": "2026-12-05T13:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F062",
+   "competition": "volley_f",
+   "journee": "Journée 11",
+   "domicile": "Evreux",
+   "exterieur": "St-Dié",
+   "debut_utc": "2026-12-05T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F064",
+   "competition": "volley_f",
+   "journee": "Journée 11",
+   "domicile": "LPSC",
+   "exterieur": "VLC",
+   "debut_utc": "2026-12-05T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F066",
+   "competition": "volley_f",
+   "journee": "Journée 11",
+   "domicile": "RC Cannes",
+   "exterieur": "BMV",
+   "debut_utc": "2026-12-05T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F061",
+   "competition": "volley_f",
+   "journee": "Journée 11",
+   "domicile": "Béziers",
+   "exterieur": "Chamalières",
+   "debut_utc": "2026-12-05T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F065",
+   "competition": "volley_f",
+   "journee": "Journée 11",
+   "domicile": "VMA",
+   "exterieur": "VNVB",
+   "debut_utc": "2026-12-05T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F072",
+   "competition": "volley_f",
+   "journee": "Journée 12",
+   "domicile": "VLC",
+   "exterieur": "VMA",
+   "debut_utc": "2026-12-12T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F070",
+   "competition": "volley_f",
+   "journee": "Journée 12",
+   "domicile": "St-Dié",
+   "exterieur": "France Avenir",
+   "debut_utc": "2026-12-12T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F071",
+   "competition": "volley_f",
+   "journee": "Journée 12",
+   "domicile": "VNVB",
+   "exterieur": "LPSC",
+   "debut_utc": "2026-12-12T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F068",
+   "competition": "volley_f",
+   "journee": "Journée 12",
+   "domicile": "Chamalières",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2026-12-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F067",
+   "competition": "volley_f",
+   "journee": "Journée 12",
+   "domicile": "BMV",
+   "exterieur": "Béziers",
+   "debut_utc": "2026-12-12T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F069",
+   "competition": "volley_f",
+   "journee": "Journée 12",
+   "domicile": "Evreux",
+   "exterieur": "TFOC",
+   "debut_utc": "2026-12-13T14:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F074",
+   "competition": "volley_f",
+   "journee": "Journée 13",
+   "domicile": "France Avenir",
+   "exterieur": "VNVB",
+   "debut_utc": "2026-12-19T12:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F077",
+   "competition": "volley_f",
+   "journee": "Journée 13",
+   "domicile": "RC Cannes",
+   "exterieur": "Nantes",
+   "debut_utc": "2026-12-19T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F073",
+   "competition": "volley_f",
+   "journee": "Journée 13",
+   "domicile": "Béziers",
+   "exterieur": "St-Dié",
+   "debut_utc": "2026-12-19T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F078",
+   "competition": "volley_f",
+   "journee": "Journée 13",
+   "domicile": "TFOC",
+   "exterieur": "Chamalières",
+   "debut_utc": "2026-12-19T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F075",
+   "competition": "volley_f",
+   "journee": "Journée 13",
+   "domicile": "LPSC",
+   "exterieur": "Evreux",
+   "debut_utc": "2026-12-19T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F076",
+   "competition": "volley_f",
+   "journee": "Journée 13",
+   "domicile": "VMA",
+   "exterieur": "BMV",
+   "debut_utc": "2026-12-19T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F083",
+   "competition": "volley_f",
+   "journee": "Journée 14",
+   "domicile": "VMA",
+   "exterieur": "Béziers",
+   "debut_utc": "2026-12-22T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F082",
+   "competition": "volley_f",
+   "journee": "Journée 14",
+   "domicile": "St-Dié",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2026-12-22T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F079",
+   "competition": "volley_f",
+   "journee": "Journée 14",
+   "domicile": "BMV",
+   "exterieur": "France Avenir",
+   "debut_utc": "2026-12-22T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F081",
+   "competition": "volley_f",
+   "journee": "Journée 14",
+   "domicile": "Evreux",
+   "exterieur": "LPSC",
+   "debut_utc": "2026-12-22T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F084",
+   "competition": "volley_f",
+   "journee": "Journée 14",
+   "domicile": "Nantes",
+   "exterieur": "VLC",
+   "debut_utc": "2026-12-22T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F080",
+   "competition": "volley_f",
+   "journee": "Journée 14",
+   "domicile": "Chamalières",
+   "exterieur": "TFOC",
+   "debut_utc": "2027-01-19T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F090",
+   "competition": "volley_f",
+   "journee": "Journée 15",
+   "domicile": "VLC",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2026-12-29T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F085",
+   "competition": "volley_f",
+   "journee": "Journée 15",
+   "domicile": "Béziers",
+   "exterieur": "Nantes",
+   "debut_utc": "2026-12-29T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F086",
+   "competition": "volley_f",
+   "journee": "Journée 15",
+   "domicile": "St-Dié",
+   "exterieur": "Evreux",
+   "debut_utc": "2026-12-29T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F088",
+   "competition": "volley_f",
+   "journee": "Journée 15",
+   "domicile": "TFOC",
+   "exterieur": "BMV",
+   "debut_utc": "2026-12-29T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F087",
+   "competition": "volley_f",
+   "journee": "Journée 15",
+   "domicile": "LPSC",
+   "exterieur": "Chamalières",
+   "debut_utc": "2026-12-29T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F089",
+   "competition": "volley_f",
+   "journee": "Journée 15",
+   "domicile": "VNVB",
+   "exterieur": "VMA",
+   "debut_utc": "2026-12-30T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_f-2026-D1F092",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "Chamalières",
+   "exterieur": "France Avenir",
+   "debut_utc": "2027-01-09T14:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F093",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "Evreux",
+   "exterieur": "VNVB",
+   "debut_utc": "2027-01-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F094",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "LPSC",
+   "exterieur": "Béziers",
+   "debut_utc": "2027-01-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F096",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "VLC",
+   "exterieur": "TFOC",
+   "debut_utc": "2027-01-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F091",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "BMV",
+   "exterieur": "VMA",
+   "debut_utc": "2027-01-09T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F095",
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "domicile": "Nantes",
+   "exterieur": "St-Dié",
+   "debut_utc": "2027-01-09T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F098",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "France Avenir",
+   "exterieur": "LPSC",
+   "debut_utc": "2027-01-16T13:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F101",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "RC Cannes",
+   "exterieur": "Evreux",
+   "debut_utc": "2027-01-16T15:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F097",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "Béziers",
+   "exterieur": "BMV",
+   "debut_utc": "2027-01-16T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F099",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "St-Dié",
+   "exterieur": "Chamalières",
+   "debut_utc": "2027-01-16T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F100",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "VMA",
+   "exterieur": "Nantes",
+   "debut_utc": "2027-01-16T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F102",
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "domicile": "VNVB",
+   "exterieur": "VLC",
+   "debut_utc": "2027-01-16T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F103",
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "domicile": "Chamalières",
+   "exterieur": "Béziers",
+   "debut_utc": "2027-01-22T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F107",
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "domicile": "VNVB",
+   "exterieur": "St-Dié",
+   "debut_utc": "2027-01-22T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F108",
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "domicile": "VLC",
+   "exterieur": "BMV",
+   "debut_utc": "2027-01-23T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F106",
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "domicile": "TFOC",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2027-01-23T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F105",
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "domicile": "LPSC",
+   "exterieur": "VMA",
+   "debut_utc": "2027-01-24T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F104",
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "domicile": "Evreux",
+   "exterieur": "France Avenir",
+   "debut_utc": "2027-02-16T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F111",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "France Avenir",
+   "exterieur": "VLC",
+   "debut_utc": "2027-01-30T13:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F110",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "BMV",
+   "exterieur": "Chamalières",
+   "debut_utc": "2027-01-30T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F109",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "Béziers",
+   "exterieur": "TFOC",
+   "debut_utc": "2027-01-30T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F112",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "VMA",
+   "exterieur": "Evreux",
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F113",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "Nantes",
+   "exterieur": "LPSC",
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F114",
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "domicile": "RC Cannes",
+   "exterieur": "VNVB",
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F116",
+   "competition": "volley_f",
+   "journee": "Journée 20",
+   "domicile": "France Avenir",
+   "exterieur": "St-Dié",
+   "debut_utc": "2027-02-06T13:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F118",
+   "competition": "volley_f",
+   "journee": "Journée 20",
+   "domicile": "RC Cannes",
+   "exterieur": "Béziers",
+   "debut_utc": "2027-02-06T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F120",
+   "competition": "volley_f",
+   "journee": "Journée 20",
+   "domicile": "VLC",
+   "exterieur": "Evreux",
+   "debut_utc": "2027-02-06T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F119",
+   "competition": "volley_f",
+   "journee": "Journée 20",
+   "domicile": "TFOC",
+   "exterieur": "Nantes",
+   "debut_utc": "2027-02-06T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F115",
+   "competition": "volley_f",
+   "journee": "Journée 20",
+   "domicile": "Chamalières",
+   "exterieur": "VMA",
+   "debut_utc": "2027-02-06T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F117",
+   "competition": "volley_f",
+   "journee": "Journée 20",
+   "domicile": "LPSC",
+   "exterieur": "VNVB",
+   "debut_utc": "2027-02-06T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F121",
+   "competition": "volley_f",
+   "journee": "Journée 21",
+   "domicile": "Evreux",
+   "exterieur": "Chamalières",
+   "debut_utc": "2027-02-13T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F125",
+   "competition": "volley_f",
+   "journee": "Journée 21",
+   "domicile": "RC Cannes",
+   "exterieur": "LPSC",
+   "debut_utc": "2027-02-13T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F122",
+   "competition": "volley_f",
+   "journee": "Journée 21",
+   "domicile": "VLC",
+   "exterieur": "St-Dié",
+   "debut_utc": "2027-02-13T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F126",
+   "competition": "volley_f",
+   "journee": "Journée 21",
+   "domicile": "VNVB",
+   "exterieur": "TFOC",
+   "debut_utc": "2027-02-13T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F123",
+   "competition": "volley_f",
+   "journee": "Journée 21",
+   "domicile": "VMA",
+   "exterieur": "France Avenir",
+   "debut_utc": "2027-02-13T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F124",
+   "competition": "volley_f",
+   "journee": "Journée 21",
+   "domicile": "Nantes",
+   "exterieur": "BMV",
+   "debut_utc": "2027-02-13T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F128",
+   "competition": "volley_f",
+   "journee": "Journée 22",
+   "domicile": "BMV",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2027-02-20T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F130",
+   "competition": "volley_f",
+   "journee": "Journée 22",
+   "domicile": "LPSC",
+   "exterieur": "St-Dié",
+   "debut_utc": "2027-02-20T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F127",
+   "competition": "volley_f",
+   "journee": "Journée 22",
+   "domicile": "Béziers",
+   "exterieur": "Evreux",
+   "debut_utc": "2027-02-20T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F132",
+   "competition": "volley_f",
+   "journee": "Journée 22",
+   "domicile": "TFOC",
+   "exterieur": "VMA",
+   "debut_utc": "2027-02-20T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F129",
+   "competition": "volley_f",
+   "journee": "Journée 22",
+   "domicile": "Chamalières",
+   "exterieur": "VNVB",
+   "debut_utc": "2027-02-20T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F131",
+   "competition": "volley_f",
+   "journee": "Journée 22",
+   "domicile": "Nantes",
+   "exterieur": "France Avenir",
+   "debut_utc": "2027-02-20T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F134",
+   "competition": "volley_f",
+   "journee": "Journée 23",
+   "domicile": "France Avenir",
+   "exterieur": "TFOC",
+   "debut_utc": "2027-02-27T13:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F133",
+   "competition": "volley_f",
+   "journee": "Journée 23",
+   "domicile": "Evreux",
+   "exterieur": "BMV",
+   "debut_utc": "2027-02-27T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F137",
+   "competition": "volley_f",
+   "journee": "Journée 23",
+   "domicile": "RC Cannes",
+   "exterieur": "Chamalières",
+   "debut_utc": "2027-02-27T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F135",
+   "competition": "volley_f",
+   "journee": "Journée 23",
+   "domicile": "St-Dié",
+   "exterieur": "Béziers",
+   "debut_utc": "2027-02-27T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F136",
+   "competition": "volley_f",
+   "journee": "Journée 23",
+   "domicile": "VMA",
+   "exterieur": "VLC",
+   "debut_utc": "2027-02-27T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F138",
+   "competition": "volley_f",
+   "journee": "Journée 23",
+   "domicile": "VNVB",
+   "exterieur": "Nantes",
+   "debut_utc": "2027-02-28T15:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F140",
+   "competition": "volley_f",
+   "journee": "Journée 24",
+   "domicile": "VMA",
+   "exterieur": "St-Dié",
+   "debut_utc": "2027-03-02T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F143",
+   "competition": "volley_f",
+   "journee": "Journée 24",
+   "domicile": "VNVB",
+   "exterieur": "France Avenir",
+   "debut_utc": "2027-03-02T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F142",
+   "competition": "volley_f",
+   "journee": "Journée 24",
+   "domicile": "TFOC",
+   "exterieur": "Evreux",
+   "debut_utc": "2027-03-02T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F144",
+   "competition": "volley_f",
+   "journee": "Journée 24",
+   "domicile": "VLC",
+   "exterieur": "Béziers",
+   "debut_utc": "2027-03-02T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F139",
+   "competition": "volley_f",
+   "journee": "Journée 24",
+   "domicile": "BMV",
+   "exterieur": "LPSC",
+   "debut_utc": "2027-03-02T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F141",
+   "competition": "volley_f",
+   "journee": "Journée 24",
+   "domicile": "Nantes",
+   "exterieur": "RC Cannes",
+   "debut_utc": "2027-03-02T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F149",
+   "competition": "volley_f",
+   "journee": "Journée 25",
+   "domicile": "LPSC",
+   "exterieur": "TFOC",
+   "debut_utc": "2027-03-06T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F150",
+   "competition": "volley_f",
+   "journee": "Journée 25",
+   "domicile": "RC Cannes",
+   "exterieur": "France Avenir",
+   "debut_utc": "2027-03-06T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F145",
+   "competition": "volley_f",
+   "journee": "Journée 25",
+   "domicile": "Béziers",
+   "exterieur": "VNVB",
+   "debut_utc": "2027-03-06T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F148",
+   "competition": "volley_f",
+   "journee": "Journée 25",
+   "domicile": "St-Dié",
+   "exterieur": "BMV",
+   "debut_utc": "2027-03-06T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F146",
+   "competition": "volley_f",
+   "journee": "Journée 25",
+   "domicile": "Chamalières",
+   "exterieur": "VLC",
+   "debut_utc": "2027-03-06T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F147",
+   "competition": "volley_f",
+   "journee": "Journée 25",
+   "domicile": "Evreux",
+   "exterieur": "Nantes",
+   "debut_utc": "2027-03-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F151",
+   "competition": "volley_f",
+   "journee": "Journée 26",
+   "domicile": "BMV",
+   "exterieur": "VNVB",
+   "debut_utc": "2027-03-13T15:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F152",
+   "competition": "volley_f",
+   "journee": "Journée 26",
+   "domicile": "France Avenir",
+   "exterieur": "Béziers",
+   "debut_utc": "2027-03-13T15:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F153",
+   "competition": "volley_f",
+   "journee": "Journée 26",
+   "domicile": "Nantes",
+   "exterieur": "Chamalières",
+   "debut_utc": "2027-03-13T15:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F154",
+   "competition": "volley_f",
+   "journee": "Journée 26",
+   "domicile": "RC Cannes",
+   "exterieur": "VMA",
+   "debut_utc": "2027-03-13T15:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F155",
+   "competition": "volley_f",
+   "journee": "Journée 26",
+   "domicile": "TFOC",
+   "exterieur": "St-Dié",
+   "debut_utc": "2027-03-13T15:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_f-2026-D1F156",
+   "competition": "volley_f",
+   "journee": "Journée 26",
+   "domicile": "VLC",
+   "exterieur": "LPSC",
+   "debut_utc": "2027-03-13T15:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  }
+ ]
+}

@@ -1,0 +1,1826 @@
+{
+ "maj": "2027-01-01T12:49:18Z",
+ "meta": {},
+ "donnees": [
+  {
+   "id": "volley_m-2026-D1M001",
+   "competition": "volley_m",
+   "journee": "Journée 1",
+   "domicile": "Toulouse",
+   "exterieur": "Sète",
+   "debut_utc": "2026-10-17T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M002",
+   "competition": "volley_m",
+   "journee": "Journée 1",
+   "domicile": "Alterna SPVB",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2026-10-17T16:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M003",
+   "competition": "volley_m",
+   "journee": "Journée 1",
+   "domicile": "PRVB",
+   "exterieur": "CVB 52",
+   "debut_utc": "2026-10-17T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M004",
+   "competition": "volley_m",
+   "journee": "Journée 1",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2026-10-17T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M006",
+   "competition": "volley_m",
+   "journee": "Journée 1",
+   "domicile": "TLM",
+   "exterieur": "Narbonne",
+   "debut_utc": "2026-10-17T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M007",
+   "competition": "volley_m",
+   "journee": "Journée 1",
+   "domicile": "T.V.B.",
+   "exterieur": "Nice",
+   "debut_utc": "2026-10-17T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M005",
+   "competition": "volley_m",
+   "journee": "Journée 1",
+   "domicile": "RAVB",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2026-10-17T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M008",
+   "competition": "volley_m",
+   "journee": "Journée 2",
+   "domicile": "AS Cannes",
+   "exterieur": "Sète",
+   "debut_utc": "2026-10-20T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M011",
+   "competition": "volley_m",
+   "journee": "Journée 2",
+   "domicile": "Narbonne",
+   "exterieur": "RAVB",
+   "debut_utc": "2026-10-20T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M009",
+   "competition": "volley_m",
+   "journee": "Journée 2",
+   "domicile": "CVB 52",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2026-10-20T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M010",
+   "competition": "volley_m",
+   "journee": "Journée 2",
+   "domicile": "MHSC Volley",
+   "exterieur": "PRVB",
+   "debut_utc": "2026-10-20T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M012",
+   "competition": "volley_m",
+   "journee": "Journée 2",
+   "domicile": "Nice",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2026-10-20T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M013",
+   "competition": "volley_m",
+   "journee": "Journée 2",
+   "domicile": "St-Nazaire",
+   "exterieur": "Toulouse",
+   "debut_utc": "2026-10-20T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M014",
+   "competition": "volley_m",
+   "journee": "Journée 2",
+   "domicile": "T.V.B.",
+   "exterieur": "TLM",
+   "debut_utc": "2026-10-20T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M015",
+   "competition": "volley_m",
+   "journee": "Journée 3",
+   "domicile": "Sète",
+   "exterieur": "CVB 52",
+   "debut_utc": "2026-10-22T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M020",
+   "competition": "volley_m",
+   "journee": "Journée 3",
+   "domicile": "Toulouse",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2026-10-24T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M017",
+   "competition": "volley_m",
+   "journee": "Journée 3",
+   "domicile": "PRVB",
+   "exterieur": "Narbonne",
+   "debut_utc": "2026-10-24T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M018",
+   "competition": "volley_m",
+   "journee": "Journée 3",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2026-10-24T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M019",
+   "competition": "volley_m",
+   "journee": "Journée 3",
+   "domicile": "RAVB",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2026-10-24T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M021",
+   "competition": "volley_m",
+   "journee": "Journée 3",
+   "domicile": "TLM",
+   "exterieur": "Nice",
+   "debut_utc": "2026-10-25T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M016",
+   "competition": "volley_m",
+   "journee": "Journée 3",
+   "domicile": "Alterna SPVB",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2026-10-25T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M026",
+   "competition": "volley_m",
+   "journee": "Journée 4",
+   "domicile": "Narbonne",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2026-10-29T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M024",
+   "competition": "volley_m",
+   "journee": "Journée 4",
+   "domicile": "Nice",
+   "exterieur": "Sète",
+   "debut_utc": "2026-10-30T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M022",
+   "competition": "volley_m",
+   "journee": "Journée 4",
+   "domicile": "AS Cannes",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2026-10-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M023",
+   "competition": "volley_m",
+   "journee": "Journée 4",
+   "domicile": "MHSC Volley",
+   "exterieur": "Toulouse",
+   "debut_utc": "2026-10-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M027",
+   "competition": "volley_m",
+   "journee": "Journée 4",
+   "domicile": "St-Nazaire",
+   "exterieur": "TLM",
+   "debut_utc": "2026-10-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M028",
+   "competition": "volley_m",
+   "journee": "Journée 4",
+   "domicile": "T.V.B.",
+   "exterieur": "PRVB",
+   "debut_utc": "2026-10-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M025",
+   "competition": "volley_m",
+   "journee": "Journée 4",
+   "domicile": "CVB 52",
+   "exterieur": "RAVB",
+   "debut_utc": "2026-10-31T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M035",
+   "competition": "volley_m",
+   "journee": "Journée 5",
+   "domicile": "TLM",
+   "exterieur": "Sète",
+   "debut_utc": "2026-11-05T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M029",
+   "competition": "volley_m",
+   "journee": "Journée 5",
+   "domicile": "Nice",
+   "exterieur": "CVB 52",
+   "debut_utc": "2026-11-06T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M030",
+   "competition": "volley_m",
+   "journee": "Journée 5",
+   "domicile": "Alterna SPVB",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2026-11-06T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M034",
+   "competition": "volley_m",
+   "journee": "Journée 5",
+   "domicile": "Toulouse",
+   "exterieur": "PRVB",
+   "debut_utc": "2026-11-07T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M031",
+   "competition": "volley_m",
+   "journee": "Journée 5",
+   "domicile": "Narbonne",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2026-11-07T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M032",
+   "competition": "volley_m",
+   "journee": "Journée 5",
+   "domicile": "RAVB",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2026-11-07T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M033",
+   "competition": "volley_m",
+   "journee": "Journée 5",
+   "domicile": "St-Nazaire",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2026-11-07T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M038",
+   "competition": "volley_m",
+   "journee": "Journée 6",
+   "domicile": "CVB 52",
+   "exterieur": "Toulouse",
+   "debut_utc": "2026-11-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M036",
+   "competition": "volley_m",
+   "journee": "Journée 6",
+   "domicile": "Sète",
+   "exterieur": "RAVB",
+   "debut_utc": "2026-11-13T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M042",
+   "competition": "volley_m",
+   "journee": "Journée 6",
+   "domicile": "T.V.B.",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2026-11-13T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M039",
+   "competition": "volley_m",
+   "journee": "Journée 6",
+   "domicile": "PRVB",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2026-11-14T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M040",
+   "competition": "volley_m",
+   "journee": "Journée 6",
+   "domicile": "Narbonne",
+   "exterieur": "Nice",
+   "debut_utc": "2026-11-14T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M041",
+   "competition": "volley_m",
+   "journee": "Journée 6",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "TLM",
+   "debut_utc": "2026-11-14T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M037",
+   "competition": "volley_m",
+   "journee": "Journée 6",
+   "domicile": "MHSC Volley",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2026-11-15T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M044",
+   "competition": "volley_m",
+   "journee": "Journée 7",
+   "domicile": "MHSC Volley",
+   "exterieur": "CVB 52",
+   "debut_utc": "2026-11-19T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M045",
+   "competition": "volley_m",
+   "journee": "Journée 7",
+   "domicile": "Nice",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2026-11-20T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M046",
+   "competition": "volley_m",
+   "journee": "Journée 7",
+   "domicile": "Alterna SPVB",
+   "exterieur": "Sète",
+   "debut_utc": "2026-11-20T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M043",
+   "competition": "volley_m",
+   "journee": "Journée 7",
+   "domicile": "AS Cannes",
+   "exterieur": "PRVB",
+   "debut_utc": "2026-11-20T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M049",
+   "competition": "volley_m",
+   "journee": "Journée 7",
+   "domicile": "Toulouse",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2026-11-21T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M047",
+   "competition": "volley_m",
+   "journee": "Journée 7",
+   "domicile": "RAVB",
+   "exterieur": "TLM",
+   "debut_utc": "2026-11-21T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M048",
+   "competition": "volley_m",
+   "journee": "Journée 7",
+   "domicile": "St-Nazaire",
+   "exterieur": "Narbonne",
+   "debut_utc": "2026-11-21T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M056",
+   "competition": "volley_m",
+   "journee": "Journée 8",
+   "domicile": "T.V.B.",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2026-11-26T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M054",
+   "competition": "volley_m",
+   "journee": "Journée 8",
+   "domicile": "Toulouse",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2026-11-28T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M052",
+   "competition": "volley_m",
+   "journee": "Journée 8",
+   "domicile": "PRVB",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2026-11-28T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M055",
+   "competition": "volley_m",
+   "journee": "Journée 8",
+   "domicile": "TLM",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2026-11-28T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M050",
+   "competition": "volley_m",
+   "journee": "Journée 8",
+   "domicile": "Sète",
+   "exterieur": "Narbonne",
+   "debut_utc": "2026-11-28T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M051",
+   "competition": "volley_m",
+   "journee": "Journée 8",
+   "domicile": "CVB 52",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2026-11-28T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M053",
+   "competition": "volley_m",
+   "journee": "Journée 8",
+   "domicile": "RAVB",
+   "exterieur": "Nice",
+   "debut_utc": "2026-11-28T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M059",
+   "competition": "volley_m",
+   "journee": "Journée 9",
+   "domicile": "Alterna SPVB",
+   "exterieur": "RAVB",
+   "debut_utc": "2026-12-03T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M061",
+   "competition": "volley_m",
+   "journee": "Journée 9",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2026-12-03T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M057",
+   "competition": "volley_m",
+   "journee": "Journée 9",
+   "domicile": "AS Cannes",
+   "exterieur": "TLM",
+   "debut_utc": "2026-12-04T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M058",
+   "competition": "volley_m",
+   "journee": "Journée 9",
+   "domicile": "MHSC Volley",
+   "exterieur": "Narbonne",
+   "debut_utc": "2026-12-04T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M063",
+   "competition": "volley_m",
+   "journee": "Journée 9",
+   "domicile": "Toulouse",
+   "exterieur": "Nice",
+   "debut_utc": "2026-12-05T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M060",
+   "competition": "volley_m",
+   "journee": "Journée 9",
+   "domicile": "PRVB",
+   "exterieur": "Sète",
+   "debut_utc": "2026-12-05T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M062",
+   "competition": "volley_m",
+   "journee": "Journée 9",
+   "domicile": "St-Nazaire",
+   "exterieur": "CVB 52",
+   "debut_utc": "2026-12-05T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M065",
+   "competition": "volley_m",
+   "journee": "Journée 10",
+   "domicile": "Nice",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2026-12-10T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M064",
+   "competition": "volley_m",
+   "journee": "Journée 10",
+   "domicile": "Sète",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2026-12-11T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M066",
+   "competition": "volley_m",
+   "journee": "Journée 10",
+   "domicile": "Alterna SPVB",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2026-12-12T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M067",
+   "competition": "volley_m",
+   "journee": "Journée 10",
+   "domicile": "Narbonne",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2026-12-12T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M069",
+   "competition": "volley_m",
+   "journee": "Journée 10",
+   "domicile": "TLM",
+   "exterieur": "PRVB",
+   "debut_utc": "2026-12-12T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M068",
+   "competition": "volley_m",
+   "journee": "Journée 10",
+   "domicile": "RAVB",
+   "exterieur": "Toulouse",
+   "debut_utc": "2026-12-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M070",
+   "competition": "volley_m",
+   "journee": "Journée 10",
+   "domicile": "T.V.B.",
+   "exterieur": "CVB 52",
+   "debut_utc": "2026-12-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M077",
+   "competition": "volley_m",
+   "journee": "Journée 11",
+   "domicile": "Toulouse",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2026-12-17T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M071",
+   "competition": "volley_m",
+   "journee": "Journée 11",
+   "domicile": "AS Cannes",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2026-12-18T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M072",
+   "competition": "volley_m",
+   "journee": "Journée 11",
+   "domicile": "MHSC Volley",
+   "exterieur": "TLM",
+   "debut_utc": "2026-12-18T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M076",
+   "competition": "volley_m",
+   "journee": "Journée 11",
+   "domicile": "St-Nazaire",
+   "exterieur": "Sète",
+   "debut_utc": "2026-12-18T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M074",
+   "competition": "volley_m",
+   "journee": "Journée 11",
+   "domicile": "PRVB",
+   "exterieur": "Nice",
+   "debut_utc": "2026-12-19T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M075",
+   "competition": "volley_m",
+   "journee": "Journée 11",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "RAVB",
+   "debut_utc": "2026-12-19T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M073",
+   "competition": "volley_m",
+   "journee": "Journée 11",
+   "domicile": "CVB 52",
+   "exterieur": "Narbonne",
+   "debut_utc": "2026-12-19T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M079",
+   "competition": "volley_m",
+   "journee": "Journée 12",
+   "domicile": "Sète",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2026-12-21T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M080",
+   "competition": "volley_m",
+   "journee": "Journée 12",
+   "domicile": "Narbonne",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2026-12-22T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M078",
+   "competition": "volley_m",
+   "journee": "Journée 12",
+   "domicile": "Alterna SPVB",
+   "exterieur": "CVB 52",
+   "debut_utc": "2026-12-22T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M081",
+   "competition": "volley_m",
+   "journee": "Journée 12",
+   "domicile": "Nice",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2026-12-22T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M082",
+   "competition": "volley_m",
+   "journee": "Journée 12",
+   "domicile": "RAVB",
+   "exterieur": "PRVB",
+   "debut_utc": "2026-12-22T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M083",
+   "competition": "volley_m",
+   "journee": "Journée 12",
+   "domicile": "St-Nazaire",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2026-12-22T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M084",
+   "competition": "volley_m",
+   "journee": "Journée 12",
+   "domicile": "TLM",
+   "exterieur": "Toulouse",
+   "debut_utc": "2026-12-22T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M087",
+   "competition": "volley_m",
+   "journee": "Journée 13",
+   "domicile": "MHSC Volley",
+   "exterieur": "Sète",
+   "debut_utc": "2026-12-30T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M091",
+   "competition": "volley_m",
+   "journee": "Journée 13",
+   "domicile": "T.V.B.",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2026-12-30T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M085",
+   "competition": "volley_m",
+   "journee": "Journée 13",
+   "domicile": "AS Cannes",
+   "exterieur": "Nice",
+   "debut_utc": "2026-12-30T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M088",
+   "competition": "volley_m",
+   "journee": "Journée 13",
+   "domicile": "Narbonne",
+   "exterieur": "Toulouse",
+   "debut_utc": "2026-12-30T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M086",
+   "competition": "volley_m",
+   "journee": "Journée 13",
+   "domicile": "CVB 52",
+   "exterieur": "TLM",
+   "debut_utc": "2026-12-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M089",
+   "competition": "volley_m",
+   "journee": "Journée 13",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "PRVB",
+   "debut_utc": "2026-12-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M090",
+   "competition": "volley_m",
+   "journee": "Journée 13",
+   "domicile": "St-Nazaire",
+   "exterieur": "RAVB",
+   "debut_utc": "2026-12-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "volley_m-2026-D1M092",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "Sète",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2027-01-07T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M094",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "Nice",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2027-01-08T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M093",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "MHSC Volley",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2027-01-08T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M095",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "Alterna SPVB",
+   "exterieur": "Toulouse",
+   "debut_utc": "2027-01-09T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M096",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "PRVB",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2027-01-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M098",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "TLM",
+   "exterieur": "CVB 52",
+   "debut_utc": "2027-01-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M097",
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "domicile": "RAVB",
+   "exterieur": "Narbonne",
+   "debut_utc": "2027-01-09T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M101",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "Narbonne",
+   "exterieur": "TLM",
+   "debut_utc": "2027-01-12T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M099",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "Sète",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2027-01-12T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M100",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "PRVB",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M102",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M103",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "St-Nazaire",
+   "exterieur": "Nice",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M104",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "Toulouse",
+   "exterieur": "CVB 52",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M105",
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "domicile": "T.V.B.",
+   "exterieur": "RAVB",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M107",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "Nice",
+   "exterieur": "Narbonne",
+   "debut_utc": "2027-01-15T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M111",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "Toulouse",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2027-01-16T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M108",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "Alterna SPVB",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2027-01-16T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M112",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "TLM",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2027-01-16T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M109",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "CVB 52",
+   "exterieur": "PRVB",
+   "debut_utc": "2027-01-16T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M110",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "RAVB",
+   "exterieur": "Sète",
+   "debut_utc": "2027-01-16T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M106",
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "domicile": "AS Cannes",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2027-01-16T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M113",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "Sète",
+   "exterieur": "TLM",
+   "debut_utc": "2027-01-22T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M115",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "PRVB",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2027-01-23T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M116",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "Narbonne",
+   "exterieur": "CVB 52",
+   "debut_utc": "2027-01-23T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M118",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "St-Nazaire",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2027-01-23T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M119",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "T.V.B.",
+   "exterieur": "Toulouse",
+   "debut_utc": "2027-01-23T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M117",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "Nice",
+   "debut_utc": "2027-01-23T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M114",
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "domicile": "MHSC Volley",
+   "exterieur": "RAVB",
+   "debut_utc": "2027-01-24T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M121",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "Nice",
+   "exterieur": "TLM",
+   "debut_utc": "2027-01-29T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M120",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "AS Cannes",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2027-01-29T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M126",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "Toulouse",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2027-01-30T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M122",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "Alterna SPVB",
+   "exterieur": "PRVB",
+   "debut_utc": "2027-01-30T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M124",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "Narbonne",
+   "exterieur": "Sète",
+   "debut_utc": "2027-01-30T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M123",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "CVB 52",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M125",
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "domicile": "RAVB",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M132",
+   "competition": "volley_m",
+   "journee": "Journée 19",
+   "domicile": "Sète",
+   "exterieur": "Toulouse",
+   "debut_utc": "2027-02-02T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M127",
+   "competition": "volley_m",
+   "journee": "Journée 19",
+   "domicile": "CVB 52",
+   "exterieur": "Nice",
+   "debut_utc": "2027-02-02T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M128",
+   "competition": "volley_m",
+   "journee": "Journée 19",
+   "domicile": "PRVB",
+   "exterieur": "RAVB",
+   "debut_utc": "2027-02-02T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M129",
+   "competition": "volley_m",
+   "journee": "Journée 19",
+   "domicile": "MHSC Volley",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2027-02-02T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M130",
+   "competition": "volley_m",
+   "journee": "Journée 19",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "Narbonne",
+   "debut_utc": "2027-02-02T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M133",
+   "competition": "volley_m",
+   "journee": "Journée 19",
+   "domicile": "TLM",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2027-02-02T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M131",
+   "competition": "volley_m",
+   "journee": "Journée 19",
+   "domicile": "St-Nazaire",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2027-02-02T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M136",
+   "competition": "volley_m",
+   "journee": "Journée 20",
+   "domicile": "Nice",
+   "exterieur": "PRVB",
+   "debut_utc": "2027-02-05T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M135",
+   "competition": "volley_m",
+   "journee": "Journée 20",
+   "domicile": "AS Cannes",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2027-02-05T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M139",
+   "competition": "volley_m",
+   "journee": "Journée 20",
+   "domicile": "Toulouse",
+   "exterieur": "TLM",
+   "debut_utc": "2027-02-06T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M137",
+   "competition": "volley_m",
+   "journee": "Journée 20",
+   "domicile": "Narbonne",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2027-02-06T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M134",
+   "competition": "volley_m",
+   "journee": "Journée 20",
+   "domicile": "Sète",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2027-02-06T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M138",
+   "competition": "volley_m",
+   "journee": "Journée 20",
+   "domicile": "RAVB",
+   "exterieur": "CVB 52",
+   "debut_utc": "2027-02-06T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M140",
+   "competition": "volley_m",
+   "journee": "Journée 20",
+   "domicile": "T.V.B.",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2027-02-06T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M141",
+   "competition": "volley_m",
+   "journee": "Journée 21",
+   "domicile": "AS Cannes",
+   "exterieur": "RAVB",
+   "debut_utc": "2027-02-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M143",
+   "competition": "volley_m",
+   "journee": "Journée 21",
+   "domicile": "Alterna SPVB",
+   "exterieur": "Narbonne",
+   "debut_utc": "2027-02-13T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M145",
+   "competition": "volley_m",
+   "journee": "Journée 21",
+   "domicile": "PRVB",
+   "exterieur": "Toulouse",
+   "debut_utc": "2027-02-13T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M146",
+   "competition": "volley_m",
+   "journee": "Journée 21",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "Sète",
+   "debut_utc": "2027-02-13T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M147",
+   "competition": "volley_m",
+   "journee": "Journée 21",
+   "domicile": "TLM",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2027-02-13T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M142",
+   "competition": "volley_m",
+   "journee": "Journée 21",
+   "domicile": "MHSC Volley",
+   "exterieur": "Nice",
+   "debut_utc": "2027-02-13T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M144",
+   "competition": "volley_m",
+   "journee": "Journée 21",
+   "domicile": "CVB 52",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2027-02-13T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M148",
+   "competition": "volley_m",
+   "journee": "Journée 22",
+   "domicile": "Sète",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2027-02-19T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M149",
+   "competition": "volley_m",
+   "journee": "Journée 22",
+   "domicile": "Nice",
+   "exterieur": "Toulouse",
+   "debut_utc": "2027-02-19T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M150",
+   "competition": "volley_m",
+   "journee": "Journée 22",
+   "domicile": "Narbonne",
+   "exterieur": "PRVB",
+   "debut_utc": "2027-02-20T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M151",
+   "competition": "volley_m",
+   "journee": "Journée 22",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "CVB 52",
+   "debut_utc": "2027-02-20T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M153",
+   "competition": "volley_m",
+   "journee": "Journée 22",
+   "domicile": "TLM",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2027-02-20T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M152",
+   "competition": "volley_m",
+   "journee": "Journée 22",
+   "domicile": "RAVB",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2027-02-20T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M154",
+   "competition": "volley_m",
+   "journee": "Journée 22",
+   "domicile": "T.V.B.",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2027-02-20T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M155",
+   "competition": "volley_m",
+   "journee": "Journée 23",
+   "domicile": "AS Cannes",
+   "exterieur": "Narbonne",
+   "debut_utc": "2027-02-26T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M156",
+   "competition": "volley_m",
+   "journee": "Journée 23",
+   "domicile": "MHSC Volley",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2027-02-26T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M161",
+   "competition": "volley_m",
+   "journee": "Journée 23",
+   "domicile": "Toulouse",
+   "exterieur": "RAVB",
+   "debut_utc": "2027-02-27T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M157",
+   "competition": "volley_m",
+   "journee": "Journée 23",
+   "domicile": "Alterna SPVB",
+   "exterieur": "Nice",
+   "debut_utc": "2027-02-27T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M159",
+   "competition": "volley_m",
+   "journee": "Journée 23",
+   "domicile": "PRVB",
+   "exterieur": "TLM",
+   "debut_utc": "2027-02-27T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M158",
+   "competition": "volley_m",
+   "journee": "Journée 23",
+   "domicile": "CVB 52",
+   "exterieur": "Sète",
+   "debut_utc": "2027-02-27T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M160",
+   "competition": "volley_m",
+   "journee": "Journée 23",
+   "domicile": "St-Nazaire",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2027-02-27T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M162",
+   "competition": "volley_m",
+   "journee": "Journée 24",
+   "domicile": "Sète",
+   "exterieur": "PRVB",
+   "debut_utc": "2027-03-05T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M164",
+   "competition": "volley_m",
+   "journee": "Journée 24",
+   "domicile": "Nice",
+   "exterieur": "RAVB",
+   "debut_utc": "2027-03-05T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M163",
+   "competition": "volley_m",
+   "journee": "Journée 24",
+   "domicile": "AS Cannes",
+   "exterieur": "Toulouse",
+   "debut_utc": "2027-03-05T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M166",
+   "competition": "volley_m",
+   "journee": "Journée 24",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2027-03-06T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M167",
+   "competition": "volley_m",
+   "journee": "Journée 24",
+   "domicile": "TLM",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2027-03-06T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M165",
+   "competition": "volley_m",
+   "journee": "Journée 24",
+   "domicile": "CVB 52",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2027-03-06T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M168",
+   "competition": "volley_m",
+   "journee": "Journée 24",
+   "domicile": "T.V.B.",
+   "exterieur": "Narbonne",
+   "debut_utc": "2027-03-06T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M169",
+   "competition": "volley_m",
+   "journee": "Journée 25",
+   "domicile": "Sète",
+   "exterieur": "Nice",
+   "debut_utc": "2027-03-12T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M170",
+   "competition": "volley_m",
+   "journee": "Journée 25",
+   "domicile": "AS Cannes",
+   "exterieur": "CVB 52",
+   "debut_utc": "2027-03-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M171",
+   "competition": "volley_m",
+   "journee": "Journée 25",
+   "domicile": "MHSC Volley",
+   "exterieur": "PARIS VOLLEY",
+   "debut_utc": "2027-03-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M172",
+   "competition": "volley_m",
+   "journee": "Journée 25",
+   "domicile": "Alterna SPVB",
+   "exterieur": "TLM",
+   "debut_utc": "2027-03-13T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M173",
+   "competition": "volley_m",
+   "journee": "Journée 25",
+   "domicile": "PRVB",
+   "exterieur": "T.V.B.",
+   "debut_utc": "2027-03-13T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M175",
+   "competition": "volley_m",
+   "journee": "Journée 25",
+   "domicile": "Toulouse",
+   "exterieur": "Narbonne",
+   "debut_utc": "2027-03-13T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M174",
+   "competition": "volley_m",
+   "journee": "Journée 25",
+   "domicile": "RAVB",
+   "exterieur": "St-Nazaire",
+   "debut_utc": "2027-03-13T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M176",
+   "competition": "volley_m",
+   "journee": "Journée 26",
+   "domicile": "Nice",
+   "exterieur": "AS Cannes",
+   "debut_utc": "2027-03-20T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M177",
+   "competition": "volley_m",
+   "journee": "Journée 26",
+   "domicile": "CVB 52",
+   "exterieur": "Alterna SPVB",
+   "debut_utc": "2027-03-20T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M178",
+   "competition": "volley_m",
+   "journee": "Journée 26",
+   "domicile": "Narbonne",
+   "exterieur": "MHSC Volley",
+   "debut_utc": "2027-03-20T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M179",
+   "competition": "volley_m",
+   "journee": "Journée 26",
+   "domicile": "PARIS VOLLEY",
+   "exterieur": "Toulouse",
+   "debut_utc": "2027-03-20T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M180",
+   "competition": "volley_m",
+   "journee": "Journée 26",
+   "domicile": "St-Nazaire",
+   "exterieur": "PRVB",
+   "debut_utc": "2027-03-20T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M181",
+   "competition": "volley_m",
+   "journee": "Journée 26",
+   "domicile": "TLM",
+   "exterieur": "RAVB",
+   "debut_utc": "2027-03-20T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "volley_m-2026-D1M182",
+   "competition": "volley_m",
+   "journee": "Journée 26",
+   "domicile": "T.V.B.",
+   "exterieur": "Sète",
+   "debut_utc": "2027-03-20T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  }
+ ]
+}

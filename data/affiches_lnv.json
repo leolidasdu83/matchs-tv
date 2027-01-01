@@ -1,0 +1,126 @@
+{
+ "maj": "2027-01-01T12:49:18Z",
+ "meta": {},
+ "donnees": [
+  {
+   "competition": "volley_f",
+   "journee": "Journée 15",
+   "equipes": [
+    "Vandoeuvre Nancy",
+    "Volley Mulhouse Alsace"
+   ],
+   "debut_utc": "2026-12-30T18:30:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-11-16/programmation-tv-saforelle-volstar-x-sport-en-france-j12-j15"
+  },
+  {
+   "competition": "volley_f",
+   "journee": "Journée 16",
+   "equipes": [
+    "Bordeaux",
+    "Volley Mulhouse Alsace"
+   ],
+   "debut_utc": "2027-01-09T19:00:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-12-11/programmation-tv-saforelle-volstar-x-sport-en-france-j16-j20"
+  },
+  {
+   "competition": "volley_f",
+   "journee": "Journée 17",
+   "equipes": [
+    "Vandoeuvre Nancy",
+    "Virtus Le Cannet"
+   ],
+   "debut_utc": "2027-01-16T19:00:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-12-11/programmation-tv-saforelle-volstar-x-sport-en-france-j16-j20"
+  },
+  {
+   "competition": "volley_f",
+   "journee": "Journée 18",
+   "equipes": [
+    "Mariannes 92 Levallois",
+    "Volley Mulhouse Alsace"
+   ],
+   "debut_utc": "2027-01-24T16:00:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-12-11/programmation-tv-saforelle-volstar-x-sport-en-france-j16-j20"
+  },
+  {
+   "competition": "volley_f",
+   "journee": "Journée 19",
+   "equipes": [
+    "Cannes",
+    "Vandoeuvre Nancy"
+   ],
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-12-11/programmation-tv-saforelle-volstar-x-sport-en-france-j16-j20"
+  },
+  {
+   "competition": "volley_f",
+   "journee": "Journée 20",
+   "equipes": [
+    "Mariannes 92 Levallois",
+    "Vandoeuvre Nancy"
+   ],
+   "debut_utc": "2027-02-06T19:00:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-12-11/programmation-tv-saforelle-volstar-x-sport-en-france-j16-j20"
+  },
+  {
+   "competition": "volley_m",
+   "journee": "Journée 14",
+   "equipes": [
+    "Sète",
+    "Cannes"
+   ],
+   "debut_utc": "2027-01-07T19:00:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-12-15/programmation-tv-alterna-volstar-x-bein-sports-j14-j19"
+  },
+  {
+   "competition": "volley_m",
+   "journee": "Journée 15",
+   "equipes": [
+    "Spacer's Toulouse",
+    "Chaumont"
+   ],
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-12-15/programmation-tv-alterna-volstar-x-bein-sports-j14-j19"
+  },
+  {
+   "competition": "volley_m",
+   "journee": "Journée 16",
+   "equipes": [
+    "Cannes",
+    "Montpellier"
+   ],
+   "debut_utc": "2027-01-16T19:30:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-12-15/programmation-tv-alterna-volstar-x-bein-sports-j14-j19"
+  },
+  {
+   "competition": "volley_m",
+   "journee": "Journée 17",
+   "equipes": [
+    "Paris Volley",
+    "Nice"
+   ],
+   "debut_utc": "2027-01-23T19:30:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-12-15/programmation-tv-alterna-volstar-x-bein-sports-j14-j19"
+  },
+  {
+   "competition": "volley_m",
+   "journee": "Journée 18",
+   "equipes": [
+    "Chaumont",
+    "Tours VB"
+   ],
+   "debut_utc": "2027-01-30T19:00:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-12-15/programmation-tv-alterna-volstar-x-bein-sports-j14-j19"
+  },
+  {
+   "competition": "volley_m",
+   "journee": "Journée 19",
+   "equipes": [
+    "St Nazaire",
+    "Tours VB"
+   ],
+   "debut_utc": "2027-02-02T19:30:00Z",
+   "source": "https://www.lnv.fr/actualites/2026-12-15/programmation-tv-alterna-volstar-x-bein-sports-j14-j19"
+  }
+ ]
+}

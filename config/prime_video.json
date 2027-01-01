@@ -1,0 +1,7 @@
+{
+  "_aide": "Matchs NBA annonces sur Prime Video en France. Ajouter une ligne par match. date = jour du coup d'envoi a l'heure de Paris (apres minuit : le jour qui commence). statut = confirmee seulement si Prime Video l'a annonce lui-meme, sinon probable.",
+  "matchs": [
+    {"date": "2027-01-14", "equipes": ["Spurs", "Pelicans"], "statut": "probable", "exclusif": true, "source": "https://www.lemediaplus.com/prime-video-devoile-le-calendrier-et-son-equipe-de-commentateurs-pour-la-saison-nba-2026-2027/"},
+    {"date": "2027-01-17", "equipes": ["Spurs", "Pelicans"], "statut": "probable", "exclusif": true, "source": "https://www.lemediaplus.com/prime-video-devoile-le-calendrier-et-son-equipe-de-commentateurs-pour-la-saison-nba-2026-2027/"}
+  ]
+}

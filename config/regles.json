@@ -1,0 +1,44 @@
+{
+  "_aide": "Saison et regles de diffusion. A relire chaque ete. Apres une modification, lancer les tests.",
+  "saison_debut": 2026,
+  "jours_passes": 1,
+  "jours_futurs": 30,
+  "competitions": {
+    "top14": {
+      "nom": "Top 14", "alias": ["top 14"],
+      "par_defaut": {"chaine": "Canal+ (chaîne à confirmer)", "service": "canal"},
+      "finale_en_plus": {"chaine": "France 2", "service": "gratuit", "statut": "probable"}
+    },
+    "euroleague": {
+      "nom": "EuroLeague", "alias": ["euroligue", "euroleague"],
+      "toujours": {"chaine": "EuroLeague TV", "service": "euroleague_tv"},
+      "equipes_bein": ["Paris Basketball", "ASVEL"]
+    },
+    "nba": {"nom": "NBA", "alias": ["nba"], "soiree_precedente_avant_heure": 9},
+    "volley_m": {
+      "nom": "Alterna VOLSTAR", "alias": ["alterna volstar", "spikeligue", "marmara spikeligue", "ligue a masculine", "ligue am"],
+      "ligue": {"chaine": "LNV TV", "service": "lnv_tv"},
+      "affiche": {"chaine": "beIN SPORTS (chaîne à confirmer)", "service": "bein", "exacte": false}
+    },
+    "volley_f": {
+      "nom": "Saforelle VOLSTAR", "alias": ["saforelle volstar", "ligue a feminine", "ligue af"],
+      "ligue": {"chaine": "LNV TV", "service": "lnv_tv"},
+      "affiche": {"chaine": "Sport en France", "service": "gratuit", "exacte": true}
+    }
+  },
+  "services": {
+    "canal": {"nom": "Canal+", "acces": "payant"},
+    "bein": {"nom": "beIN SPORTS", "acces": "payant"},
+    "prime": {"nom": "Prime Video", "acces": "payant"},
+    "euroleague_tv": {"nom": "EuroLeague TV", "acces": "payant"},
+    "lnv_tv": {"nom": "LNV TV", "acces": "payant"},
+    "gratuit": {"nom": "Chaînes gratuites", "acces": "gratuit"}
+  },
+  "chaines_guide": {
+    "top14": {"motif": "^CanalPlus(Sport|Sport360|Foot|Live\\d+)?\\.fr$|^France2\\.fr$"},
+    "euroleague": {"motif": "^beINSPORTS"},
+    "nba": {"motif": "^beINSPORTS"},
+    "volley_m": {"motif": "^beINSPORTS"},
+    "volley_f": {"motif": "^SportEnFrance"}
+  }
+}

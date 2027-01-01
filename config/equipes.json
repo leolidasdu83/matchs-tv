@@ -1,0 +1,45 @@
+{
+  "top14": {
+    "Stade Toulousain": ["Toulouse"], "RC Toulon": ["Toulon", "RC Toulonnais"], "Stade Rochelais": ["La Rochelle"],
+    "Section Paloise": ["Pau"], "Stade Français Paris": ["Stade Français"], "Castres Olympique": ["Castres"],
+    "ASM Clermont": ["Clermont", "Clermont-Auvergne"], "RC Vannes": ["Vannes"], "LOU Rugby": ["Lyon", "LOU"],
+    "Racing 92": ["Racing"], "Union Bordeaux-Bègles": ["Bordeaux-Bègles", "Bordeaux", "UBB"], "USA Perpignan": ["Perpignan"],
+    "Aviron Bayonnais": ["Bayonne"], "Montpellier Hérault Rugby": ["Montpellier"]
+  },
+  "euroleague": {
+    "Anadolu Efes": ["Anadolu Efes Istanbul", "Efes"], "Olimpia Milan": ["Armani Olimpia Milan", "Milan", "Milano"],
+    "Besiktas": ["Besiktas Fuzul Istanbul"], "Étoile Rouge": ["Crvena Zvezda Meridianbet Belgrade", "Crvena Zvezda", "Etoile Rouge Belgrade"],
+    "Dubai": ["Dubai Basketball", "Dubaï"], "Barcelone": ["FC Barcelona", "FC Barcelone", "Barcelona", "Barça"],
+    "Bayern Munich": ["FC Bayern Munich", "Bayern"], "Fenerbahçe": ["Fenerbahce Tarfin Istanbul"],
+    "Hapoël Tel-Aviv": ["Hapoel IBI Tel Aviv", "Hapoel Tel Aviv", "Hapoel"], "Baskonia": ["Kosner Baskonia Vitoria-Gasteiz", "Vitoria"],
+    "ASVEL": ["LDLC ASVEL Villeurbanne", "ASVEL Lyon-Villeurbanne", "Lyon-Villeurbanne", "Villeurbanne"],
+    "Maccabi Tel-Aviv": ["Maccabi Rapyd Tel Aviv", "Maccabi Tel Aviv", "Maccabi"], "Olympiakos": ["Olympiacos Piraeus", "Olympiacos", "Olympiakos Le Pirée"],
+    "Panathinaïkos": ["Panathinaikos AKTOR Athens", "Panathinaikos"], "Paris Basketball": ["Paris"],
+    "Partizan": ["Partizan Mozzart Bet Belgrade", "Partizan Belgrade"], "Real Madrid": ["Real"],
+    "Valence": ["Valencia Basket", "Valencia"], "Virtus Bologne": ["Virtus Bologna", "Bologne"], "Žalgiris Kaunas": ["Zalgiris Kaunas", "Kaunas", "Zalgiris"]
+  },
+  "nba": {
+    "Atlanta Hawks": ["Hawks", "Atlanta"], "Boston Celtics": ["Celtics", "Boston"], "Brooklyn Nets": ["Nets", "Brooklyn"],
+    "Charlotte Hornets": ["Hornets", "Charlotte"], "Chicago Bulls": ["Bulls", "Chicago"], "Cleveland Cavaliers": ["Cavaliers", "Cavs", "Cleveland"],
+    "Dallas Mavericks": ["Mavericks", "Mavs", "Dallas"], "Denver Nuggets": ["Nuggets", "Denver"], "Detroit Pistons": ["Pistons", "Detroit"],
+    "Golden State Warriors": ["Warriors", "Golden State"], "Houston Rockets": ["Rockets", "Houston"], "Indiana Pacers": ["Pacers", "Indiana"],
+    "LA Clippers": ["Clippers", "Los Angeles Clippers"], "Los Angeles Lakers": ["Lakers", "LA Lakers"], "Memphis Grizzlies": ["Grizzlies", "Memphis"],
+    "Miami Heat": ["Heat", "Miami"], "Milwaukee Bucks": ["Bucks", "Milwaukee"], "Minnesota Timberwolves": ["Timberwolves", "Wolves", "Minnesota"],
+    "New Orleans Pelicans": ["Pelicans", "New Orleans", "Nouvelle-Orléans"], "New York Knicks": ["Knicks", "New York"],
+    "Oklahoma City Thunder": ["Thunder", "Oklahoma City"], "Orlando Magic": ["Magic", "Orlando"], "Philadelphia 76ers": ["76ers", "Sixers", "Philadelphia", "Philadelphie"],
+    "Phoenix Suns": ["Suns", "Phoenix"], "Portland Trail Blazers": ["Trail Blazers", "Blazers", "Portland"], "Sacramento Kings": ["Kings", "Sacramento"],
+    "San Antonio Spurs": ["Spurs", "San Antonio"], "Toronto Raptors": ["Raptors", "Toronto"], "Utah Jazz": ["Jazz", "Utah"], "Washington Wizards": ["Wizards", "Washington"]
+  },
+  "volley_m": {
+    "Cannes": ["AS Cannes"], "Poitiers": ["Alterna SPVB", "Alterna Stade Poitevin", "Stade Poitevin", "SPVB"], "Chaumont": ["CVB 52", "Chaumont VB 52"],
+    "Montpellier": ["MHSC Volley", "MHSC"], "Narbonne": ["Narbonne Volley"], "Nice": ["Nice VB"], "Paris Volley": ["Paris"],
+    "Le Plessis-Robinson": ["PRVB", "Plessis-Robinson"], "Royan": ["RAVB", "Royan Atlantique"], "Saint-Nazaire": ["St-Nazaire", "St Nazaire"],
+    "Sète": ["Arago de Sète"], "Tours": ["T.V.B.", "TVB", "Tours VB"], "Tourcoing": ["TLM", "Tourcoing Lille Métropole"], "Toulouse": ["Spacer's Toulouse", "Spacer's"]
+  },
+  "volley_f": {
+    "Bordeaux-Mérignac": ["BMV", "Bordeaux"], "Béziers": ["Béziers Angels"], "Chamalières": [], "Évreux": ["Evreux"], "France Avenir": ["France Avenir 2024"],
+    "Levallois": ["LPSC", "Mariannes 92 Levallois", "Mariannes 92", "Levallois Paris"], "Nantes": ["Neptunes de Nantes"], "RC Cannes": ["Cannes"],
+    "Saint-Dié": ["St-Dié"], "Terville-Florange": ["TFOC", "Terville"], "Le Cannet": ["VLC", "Virtus Le Cannet"], "Mulhouse": ["VMA", "Volley Mulhouse Alsace"],
+    "Vandœuvre-Nancy": ["VNVB", "Vandoeuvre Nancy", "Vandœuvre"]
+  }
+}

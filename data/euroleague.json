@@ -1,0 +1,3806 @@
+{
+ "maj": "2027-01-01T12:49:18Z",
+ "meta": {},
+ "donnees": [
+  {
+   "id": "el-E2026_379",
+   "competition": "euroleague",
+   "journee": "Journée 38",
+   "domicile": "FC Barcelona",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2027-04-16T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_380",
+   "competition": "euroleague",
+   "journee": "Journée 38",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2027-04-16T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_377",
+   "competition": "euroleague",
+   "journee": "Journée 38",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2027-04-16T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_378",
+   "competition": "euroleague",
+   "journee": "Journée 38",
+   "domicile": "Dubai Basketball",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2027-04-16T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_375",
+   "competition": "euroleague",
+   "journee": "Journée 38",
+   "domicile": "Paris Basketball",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2027-04-15T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_376",
+   "competition": "euroleague",
+   "journee": "Journée 38",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2027-04-15T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_373",
+   "competition": "euroleague",
+   "journee": "Journée 38",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2027-04-15T18:05:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_372",
+   "competition": "euroleague",
+   "journee": "Journée 38",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2027-04-15T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_374",
+   "competition": "euroleague",
+   "journee": "Journée 38",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2027-04-15T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_371",
+   "competition": "euroleague",
+   "journee": "Journée 38",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2027-04-15T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_369",
+   "competition": "euroleague",
+   "journee": "Journée 37",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2027-04-09T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_370",
+   "competition": "euroleague",
+   "journee": "Journée 37",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2027-04-09T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_368",
+   "competition": "euroleague",
+   "journee": "Journée 37",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2027-04-09T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_366",
+   "competition": "euroleague",
+   "journee": "Journée 37",
+   "domicile": "Paris Basketball",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2027-04-08T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_365",
+   "competition": "euroleague",
+   "journee": "Journée 37",
+   "domicile": "Valencia Basket",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2027-04-08T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_363",
+   "competition": "euroleague",
+   "journee": "Journée 37",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2027-04-08T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_367",
+   "competition": "euroleague",
+   "journee": "Journée 37",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2027-04-08T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_364",
+   "competition": "euroleague",
+   "journee": "Journée 37",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2027-04-08T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_362",
+   "competition": "euroleague",
+   "journee": "Journée 37",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2027-04-08T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_361",
+   "competition": "euroleague",
+   "journee": "Journée 37",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2027-04-08T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_360",
+   "competition": "euroleague",
+   "journee": "Journée 36",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2027-04-07T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_359",
+   "competition": "euroleague",
+   "journee": "Journée 36",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2027-04-07T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_357",
+   "competition": "euroleague",
+   "journee": "Journée 36",
+   "domicile": "Paris Basketball",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2027-04-06T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_358",
+   "competition": "euroleague",
+   "journee": "Journée 36",
+   "domicile": "Real Madrid",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2027-04-06T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_354",
+   "competition": "euroleague",
+   "journee": "Journée 36",
+   "domicile": "FC Barcelona",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2027-04-06T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_355",
+   "competition": "euroleague",
+   "journee": "Journée 36",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2027-04-06T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_353",
+   "competition": "euroleague",
+   "journee": "Journée 36",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2027-04-06T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_352",
+   "competition": "euroleague",
+   "journee": "Journée 36",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2027-04-06T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_356",
+   "competition": "euroleague",
+   "journee": "Journée 36",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2027-04-06T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_351",
+   "competition": "euroleague",
+   "journee": "Journée 36",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2027-04-06T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_350",
+   "competition": "euroleague",
+   "journee": "Journée 35",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2027-04-02T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_349",
+   "competition": "euroleague",
+   "journee": "Journée 35",
+   "domicile": "FC Barcelona",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2027-04-02T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_348",
+   "competition": "euroleague",
+   "journee": "Journée 35",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2027-04-02T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_347",
+   "competition": "euroleague",
+   "journee": "Journée 35",
+   "domicile": "Paris Basketball",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2027-04-01T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_346",
+   "competition": "euroleague",
+   "journee": "Journée 35",
+   "domicile": "Valencia Basket",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2027-04-01T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_345",
+   "competition": "euroleague",
+   "journee": "Journée 35",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2027-04-01T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_344",
+   "competition": "euroleague",
+   "journee": "Journée 35",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2027-04-01T18:05:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_342",
+   "competition": "euroleague",
+   "journee": "Journée 35",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2027-03-31T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_341",
+   "competition": "euroleague",
+   "journee": "Journée 35",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2027-03-31T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_343",
+   "competition": "euroleague",
+   "journee": "Journée 35",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2027-03-31T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_339",
+   "competition": "euroleague",
+   "journee": "Journée 34",
+   "domicile": "Real Madrid",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2027-03-26T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_336",
+   "competition": "euroleague",
+   "journee": "Journée 34",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2027-03-26T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_340",
+   "competition": "euroleague",
+   "journee": "Journée 34",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2027-03-26T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_337",
+   "competition": "euroleague",
+   "journee": "Journée 34",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2027-03-26T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_335",
+   "competition": "euroleague",
+   "journee": "Journée 34",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2027-03-26T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_338",
+   "competition": "euroleague",
+   "journee": "Journée 34",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2027-03-26T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_334",
+   "competition": "euroleague",
+   "journee": "Journée 34",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2027-03-25T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_332",
+   "competition": "euroleague",
+   "journee": "Journée 34",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-03-25T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_331",
+   "competition": "euroleague",
+   "journee": "Journée 34",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2027-03-25T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_333",
+   "competition": "euroleague",
+   "journee": "Journée 34",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2027-03-25T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_329",
+   "competition": "euroleague",
+   "journee": "Journée 33",
+   "domicile": "Valencia Basket",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2027-03-24T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_330",
+   "competition": "euroleague",
+   "journee": "Journée 33",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2027-03-24T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_328",
+   "competition": "euroleague",
+   "journee": "Journée 33",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2027-03-24T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_327",
+   "competition": "euroleague",
+   "journee": "Journée 33",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2027-03-24T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_326",
+   "competition": "euroleague",
+   "journee": "Journée 33",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2027-03-23T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_325",
+   "competition": "euroleague",
+   "journee": "Journée 33",
+   "domicile": "Paris Basketball",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2027-03-23T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_323",
+   "competition": "euroleague",
+   "journee": "Journée 33",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2027-03-23T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_322",
+   "competition": "euroleague",
+   "journee": "Journée 33",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2027-03-23T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_324",
+   "competition": "euroleague",
+   "journee": "Journée 33",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2027-03-23T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_321",
+   "competition": "euroleague",
+   "journee": "Journée 33",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2027-03-23T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_320",
+   "competition": "euroleague",
+   "journee": "Journée 32",
+   "domicile": "FC Barcelona",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2027-03-19T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_319",
+   "competition": "euroleague",
+   "journee": "Journée 32",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2027-03-19T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_317",
+   "competition": "euroleague",
+   "journee": "Journée 32",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2027-03-19T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_316",
+   "competition": "euroleague",
+   "journee": "Journée 32",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2027-03-19T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_318",
+   "competition": "euroleague",
+   "journee": "Journée 32",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2027-03-19T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_314",
+   "competition": "euroleague",
+   "journee": "Journée 32",
+   "domicile": "Real Madrid",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2027-03-18T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_312",
+   "competition": "euroleague",
+   "journee": "Journée 32",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2027-03-18T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_315",
+   "competition": "euroleague",
+   "journee": "Journée 32",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2027-03-18T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_311",
+   "competition": "euroleague",
+   "journee": "Journée 32",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2027-03-18T19:05:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_313",
+   "competition": "euroleague",
+   "journee": "Journée 32",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-03-18T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_308",
+   "competition": "euroleague",
+   "journee": "Journée 31",
+   "domicile": "FC Barcelona",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2027-03-12T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_310",
+   "competition": "euroleague",
+   "journee": "Journée 31",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2027-03-12T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_306",
+   "competition": "euroleague",
+   "journee": "Journée 31",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2027-03-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_307",
+   "competition": "euroleague",
+   "journee": "Journée 31",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2027-03-12T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_309",
+   "competition": "euroleague",
+   "journee": "Journée 31",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2027-03-12T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_305",
+   "competition": "euroleague",
+   "journee": "Journée 31",
+   "domicile": "Real Madrid",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2027-03-11T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_304",
+   "competition": "euroleague",
+   "journee": "Journée 31",
+   "domicile": "Paris Basketball",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2027-03-11T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_302",
+   "competition": "euroleague",
+   "journee": "Journée 31",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2027-03-11T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_301",
+   "competition": "euroleague",
+   "journee": "Journée 31",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2027-03-11T19:05:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_303",
+   "competition": "euroleague",
+   "journee": "Journée 31",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2027-03-11T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_300",
+   "competition": "euroleague",
+   "journee": "Journée 30",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2027-03-10T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_299",
+   "competition": "euroleague",
+   "journee": "Journée 30",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2027-03-10T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_298",
+   "competition": "euroleague",
+   "journee": "Journée 30",
+   "domicile": "Real Madrid",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2027-03-09T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_297",
+   "competition": "euroleague",
+   "journee": "Journée 30",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-03-09T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_296",
+   "competition": "euroleague",
+   "journee": "Journée 30",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2027-03-09T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_294",
+   "competition": "euroleague",
+   "journee": "Journée 30",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2027-03-09T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_293",
+   "competition": "euroleague",
+   "journee": "Journée 30",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2027-03-09T19:05:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_295",
+   "competition": "euroleague",
+   "journee": "Journée 30",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2027-03-09T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_292",
+   "competition": "euroleague",
+   "journee": "Journée 30",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2027-03-09T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_291",
+   "competition": "euroleague",
+   "journee": "Journée 30",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2027-03-09T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_289",
+   "competition": "euroleague",
+   "journee": "Journée 29",
+   "domicile": "FC Barcelona",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2027-03-05T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_288",
+   "competition": "euroleague",
+   "journee": "Journée 29",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2027-03-05T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_290",
+   "competition": "euroleague",
+   "journee": "Journée 29",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2027-03-05T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_286",
+   "competition": "euroleague",
+   "journee": "Journée 29",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2027-03-05T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_287",
+   "competition": "euroleague",
+   "journee": "Journée 29",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2027-03-05T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_284",
+   "competition": "euroleague",
+   "journee": "Journée 29",
+   "domicile": "Paris Basketball",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2027-03-04T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_281",
+   "competition": "euroleague",
+   "journee": "Journée 29",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2027-03-04T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_283",
+   "competition": "euroleague",
+   "journee": "Journée 29",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2027-03-04T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_282",
+   "competition": "euroleague",
+   "journee": "Journée 29",
+   "domicile": "Valencia Basket",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2027-03-04T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_285",
+   "competition": "euroleague",
+   "journee": "Journée 29",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2027-03-04T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_280",
+   "competition": "euroleague",
+   "journee": "Journée 28",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2027-02-12T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_278",
+   "competition": "euroleague",
+   "journee": "Journée 28",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2027-02-12T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_279",
+   "competition": "euroleague",
+   "journee": "Journée 28",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2027-02-12T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_277",
+   "competition": "euroleague",
+   "journee": "Journée 28",
+   "domicile": "Virtus Bologna",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2027-02-11T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_276",
+   "competition": "euroleague",
+   "journee": "Journée 28",
+   "domicile": "Valencia Basket",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-02-11T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_275",
+   "competition": "euroleague",
+   "journee": "Journée 28",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2027-02-11T19:05:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_274",
+   "competition": "euroleague",
+   "journee": "Journée 28",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2027-02-11T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_273",
+   "competition": "euroleague",
+   "journee": "Journée 28",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2027-02-11T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_272",
+   "competition": "euroleague",
+   "journee": "Journée 28",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2027-02-10T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_271",
+   "competition": "euroleague",
+   "journee": "Journée 28",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2027-02-10T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_269",
+   "competition": "euroleague",
+   "journee": "Journée 27",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2027-02-05T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_268",
+   "competition": "euroleague",
+   "journee": "Journée 27",
+   "domicile": "Valencia Basket",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2027-02-05T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_267",
+   "competition": "euroleague",
+   "journee": "Journée 27",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2027-02-05T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_266",
+   "competition": "euroleague",
+   "journee": "Journée 27",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2027-02-05T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_265",
+   "competition": "euroleague",
+   "journee": "Journée 27",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2027-02-05T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_270",
+   "competition": "euroleague",
+   "journee": "Journée 27",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2027-02-05T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_264",
+   "competition": "euroleague",
+   "journee": "Journée 27",
+   "domicile": "Real Madrid",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-02-04T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_262",
+   "competition": "euroleague",
+   "journee": "Journée 27",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2027-02-04T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_263",
+   "competition": "euroleague",
+   "journee": "Journée 27",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2027-02-04T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_261",
+   "competition": "euroleague",
+   "journee": "Journée 27",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2027-02-04T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_260",
+   "competition": "euroleague",
+   "journee": "Journée 26",
+   "domicile": "Valencia Basket",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2027-02-03T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_258",
+   "competition": "euroleague",
+   "journee": "Journée 26",
+   "domicile": "FC Barcelona",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2027-02-03T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_259",
+   "competition": "euroleague",
+   "journee": "Journée 26",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2027-02-03T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_257",
+   "competition": "euroleague",
+   "journee": "Journée 26",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2027-02-03T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_255",
+   "competition": "euroleague",
+   "journee": "Journée 26",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2027-02-02T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_254",
+   "competition": "euroleague",
+   "journee": "Journée 26",
+   "domicile": "Paris Basketball",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2027-02-02T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_253",
+   "competition": "euroleague",
+   "journee": "Journée 26",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2027-02-02T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_256",
+   "competition": "euroleague",
+   "journee": "Journée 26",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2027-02-02T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_251",
+   "competition": "euroleague",
+   "journee": "Journée 26",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2027-02-02T19:05:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_252",
+   "competition": "euroleague",
+   "journee": "Journée 26",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2027-02-02T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_248",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "FC Barcelona",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2027-01-29T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_247",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2027-01-29T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_250",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2027-01-29T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_246",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2027-01-29T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_249",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2027-01-29T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_244",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-01-28T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_242",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2027-01-28T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_245",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2027-01-28T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_243",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2027-01-28T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_241",
+   "competition": "euroleague",
+   "journee": "Journée 25",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2027-01-28T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_230",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-01-26T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_237",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2027-01-22T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_238",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2027-01-22T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_239",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2027-01-22T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_236",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Real Madrid",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2027-01-21T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_235",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2027-01-21T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_234",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Paris Basketball",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2027-01-21T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_240",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Valencia Basket",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2027-01-21T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_232",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2027-01-21T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_233",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2027-01-21T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_231",
+   "competition": "euroleague",
+   "journee": "Journée 24",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2027-01-21T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_229",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2027-01-15T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_228",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Virtus Bologna",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2027-01-15T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_226",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2027-01-15T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_227",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2027-01-15T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_224",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Real Madrid",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2027-01-14T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_223",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2027-01-14T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_225",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2027-01-14T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_221",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2027-01-14T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_222",
+   "competition": "euroleague",
+   "journee": "Journée 23",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2027-01-14T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_220",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2027-01-13T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_219",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2027-01-13T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_216",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2027-01-12T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_215",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "FC Barcelona",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2027-01-12T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_218",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2027-01-12T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_214",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2027-01-12T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_213",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_211",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2027-01-12T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_212",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-01-12T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_217",
+   "competition": "euroleague",
+   "journee": "Journée 22",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2027-01-12T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_209",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2027-01-08T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_207",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2027-01-08T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_208",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Dubai Basketball",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2027-01-08T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_210",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Real Madrid",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2027-01-07T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_206",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Valencia Basket",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2027-01-07T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_205",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2027-01-07T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_202",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2027-01-07T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_204",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2027-01-07T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_203",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2027-01-07T17:20:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_201",
+   "competition": "euroleague",
+   "journee": "Journée 21",
+   "domicile": "FC Barcelona",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2027-01-06T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "prevu"
+  },
+  {
+   "id": "el-E2026_200",
+   "competition": "euroleague",
+   "journee": "Journée 20",
+   "domicile": "Paris Basketball",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2026-12-30T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_199",
+   "competition": "euroleague",
+   "journee": "Journée 20",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2026-12-30T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_198",
+   "competition": "euroleague",
+   "journee": "Journée 20",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2026-12-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_196",
+   "competition": "euroleague",
+   "journee": "Journée 20",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2026-12-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_197",
+   "competition": "euroleague",
+   "journee": "Journée 20",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2026-12-30T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_195",
+   "competition": "euroleague",
+   "journee": "Journée 20",
+   "domicile": "Real Madrid",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2026-12-29T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_194",
+   "competition": "euroleague",
+   "journee": "Journée 20",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2026-12-29T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_192",
+   "competition": "euroleague",
+   "journee": "Journée 20",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2026-12-29T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_191",
+   "competition": "euroleague",
+   "journee": "Journée 20",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2026-12-29T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_193",
+   "competition": "euroleague",
+   "journee": "Journée 20",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2026-12-29T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_190",
+   "competition": "euroleague",
+   "journee": "Journée 19",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2026-12-23T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_189",
+   "competition": "euroleague",
+   "journee": "Journée 19",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2026-12-23T19:05:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_186",
+   "competition": "euroleague",
+   "journee": "Journée 19",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2026-12-23T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_188",
+   "competition": "euroleague",
+   "journee": "Journée 19",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2026-12-23T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_187",
+   "competition": "euroleague",
+   "journee": "Journée 19",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2026-12-23T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_185",
+   "competition": "euroleague",
+   "journee": "Journée 19",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2026-12-22T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_184",
+   "competition": "euroleague",
+   "journee": "Journée 19",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2026-12-22T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_183",
+   "competition": "euroleague",
+   "journee": "Journée 19",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2026-12-22T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_182",
+   "competition": "euroleague",
+   "journee": "Journée 19",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2026-12-22T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_181",
+   "competition": "euroleague",
+   "journee": "Journée 19",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2026-12-22T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_178",
+   "competition": "euroleague",
+   "journee": "Journée 18",
+   "domicile": "FC Barcelona",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2026-12-18T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_177",
+   "competition": "euroleague",
+   "journee": "Journée 18",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2026-12-18T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_175",
+   "competition": "euroleague",
+   "journee": "Journée 18",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2026-12-18T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_179",
+   "competition": "euroleague",
+   "journee": "Journée 18",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2026-12-18T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_180",
+   "competition": "euroleague",
+   "journee": "Journée 18",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2026-12-18T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_176",
+   "competition": "euroleague",
+   "journee": "Journée 18",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2026-12-18T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_174",
+   "competition": "euroleague",
+   "journee": "Journée 18",
+   "domicile": "Real Madrid",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2026-12-17T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_173",
+   "competition": "euroleague",
+   "journee": "Journée 18",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2026-12-17T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_172",
+   "competition": "euroleague",
+   "journee": "Journée 18",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2026-12-17T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_171",
+   "competition": "euroleague",
+   "journee": "Journée 18",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2026-12-17T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_168",
+   "competition": "euroleague",
+   "journee": "Journée 17",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2026-12-16T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_170",
+   "competition": "euroleague",
+   "journee": "Journée 17",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2026-12-16T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_167",
+   "competition": "euroleague",
+   "journee": "Journée 17",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2026-12-16T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_166",
+   "competition": "euroleague",
+   "journee": "Journée 17",
+   "domicile": "Real Madrid",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2026-12-15T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_165",
+   "competition": "euroleague",
+   "journee": "Journée 17",
+   "domicile": "Paris Basketball",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2026-12-15T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_163",
+   "competition": "euroleague",
+   "journee": "Journée 17",
+   "domicile": "Virtus Bologna",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2026-12-15T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_162",
+   "competition": "euroleague",
+   "journee": "Journée 17",
+   "domicile": "Valencia Basket",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2026-12-15T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_164",
+   "competition": "euroleague",
+   "journee": "Journée 17",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2026-12-15T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_169",
+   "competition": "euroleague",
+   "journee": "Journée 17",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2026-12-15T17:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_161",
+   "competition": "euroleague",
+   "journee": "Journée 17",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2026-12-15T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_159",
+   "competition": "euroleague",
+   "journee": "Journée 16",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2026-12-11T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_158",
+   "competition": "euroleague",
+   "journee": "Journée 16",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2026-12-11T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_160",
+   "competition": "euroleague",
+   "journee": "Journée 16",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2026-12-11T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_156",
+   "competition": "euroleague",
+   "journee": "Journée 16",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2026-12-11T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_154",
+   "competition": "euroleague",
+   "journee": "Journée 16",
+   "domicile": "Paris Basketball",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2026-12-10T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_157",
+   "competition": "euroleague",
+   "journee": "Journée 16",
+   "domicile": "Valencia Basket",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2026-12-10T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_153",
+   "competition": "euroleague",
+   "journee": "Journée 16",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2026-12-10T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_151",
+   "competition": "euroleague",
+   "journee": "Journée 16",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2026-12-10T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_152",
+   "competition": "euroleague",
+   "journee": "Journée 16",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2026-12-10T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_155",
+   "competition": "euroleague",
+   "journee": "Journée 16",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2026-12-10T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_150",
+   "competition": "euroleague",
+   "journee": "Journée 15",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2026-12-04T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_147",
+   "competition": "euroleague",
+   "journee": "Journée 15",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2026-12-04T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_146",
+   "competition": "euroleague",
+   "journee": "Journée 15",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2026-12-04T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_149",
+   "competition": "euroleague",
+   "journee": "Journée 15",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2026-12-03T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_148",
+   "competition": "euroleague",
+   "journee": "Journée 15",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2026-12-03T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_145",
+   "competition": "euroleague",
+   "journee": "Journée 15",
+   "domicile": "Real Madrid",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2026-12-03T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_143",
+   "competition": "euroleague",
+   "journee": "Journée 15",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2026-12-03T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_141",
+   "competition": "euroleague",
+   "journee": "Journée 15",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2026-12-03T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_144",
+   "competition": "euroleague",
+   "journee": "Journée 15",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2026-12-03T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_142",
+   "competition": "euroleague",
+   "journee": "Journée 15",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2026-12-03T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_139",
+   "competition": "euroleague",
+   "journee": "Journée 14",
+   "domicile": "Real Madrid",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2026-11-25T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_138",
+   "competition": "euroleague",
+   "journee": "Journée 14",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2026-11-25T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_140",
+   "competition": "euroleague",
+   "journee": "Journée 14",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2026-11-25T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_137",
+   "competition": "euroleague",
+   "journee": "Journée 14",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2026-11-25T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_133",
+   "competition": "euroleague",
+   "journee": "Journée 14",
+   "domicile": "FC Barcelona",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2026-11-24T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_136",
+   "competition": "euroleague",
+   "journee": "Journée 14",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2026-11-24T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_135",
+   "competition": "euroleague",
+   "journee": "Journée 14",
+   "domicile": "Valencia Basket",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2026-11-24T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_134",
+   "competition": "euroleague",
+   "journee": "Journée 14",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2026-11-24T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_131",
+   "competition": "euroleague",
+   "journee": "Journée 14",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2026-11-24T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_132",
+   "competition": "euroleague",
+   "journee": "Journée 14",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2026-11-24T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_129",
+   "competition": "euroleague",
+   "journee": "Journée 13",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2026-11-20T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_128",
+   "competition": "euroleague",
+   "journee": "Journée 13",
+   "domicile": "FC Barcelona",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2026-11-20T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_130",
+   "competition": "euroleague",
+   "journee": "Journée 13",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2026-11-20T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_127",
+   "competition": "euroleague",
+   "journee": "Journée 13",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2026-11-20T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_125",
+   "competition": "euroleague",
+   "journee": "Journée 13",
+   "domicile": "Valencia Basket",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2026-11-19T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_126",
+   "competition": "euroleague",
+   "journee": "Journée 13",
+   "domicile": "Paris Basketball",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2026-11-19T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_123",
+   "competition": "euroleague",
+   "journee": "Journée 13",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2026-11-19T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_124",
+   "competition": "euroleague",
+   "journee": "Journée 13",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2026-11-19T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_121",
+   "competition": "euroleague",
+   "journee": "Journée 13",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2026-11-19T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_122",
+   "competition": "euroleague",
+   "journee": "Journée 13",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2026-11-19T17:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_120",
+   "competition": "euroleague",
+   "journee": "Journée 12",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2026-11-18T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_119",
+   "competition": "euroleague",
+   "journee": "Journée 12",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2026-11-17T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_118",
+   "competition": "euroleague",
+   "journee": "Journée 12",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2026-11-17T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_116",
+   "competition": "euroleague",
+   "journee": "Journée 12",
+   "domicile": "FC Barcelona",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2026-11-17T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_115",
+   "competition": "euroleague",
+   "journee": "Journée 12",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2026-11-17T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_114",
+   "competition": "euroleague",
+   "journee": "Journée 12",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2026-11-17T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_117",
+   "competition": "euroleague",
+   "journee": "Journée 12",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2026-11-17T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_112",
+   "competition": "euroleague",
+   "journee": "Journée 12",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2026-11-17T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_113",
+   "competition": "euroleague",
+   "journee": "Journée 12",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2026-11-17T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_111",
+   "competition": "euroleague",
+   "journee": "Journée 12",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2026-11-17T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_108",
+   "competition": "euroleague",
+   "journee": "Journée 11",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2026-11-13T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_110",
+   "competition": "euroleague",
+   "journee": "Journée 11",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2026-11-13T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_109",
+   "competition": "euroleague",
+   "journee": "Journée 11",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2026-11-13T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_106",
+   "competition": "euroleague",
+   "journee": "Journée 11",
+   "domicile": "Real Madrid",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2026-11-12T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_105",
+   "competition": "euroleague",
+   "journee": "Journée 11",
+   "domicile": "Valencia Basket",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2026-11-12T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_104",
+   "competition": "euroleague",
+   "journee": "Journée 11",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2026-11-12T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_107",
+   "competition": "euroleague",
+   "journee": "Journée 11",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2026-11-12T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_103",
+   "competition": "euroleague",
+   "journee": "Journée 11",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2026-11-12T19:05:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_102",
+   "competition": "euroleague",
+   "journee": "Journée 11",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2026-11-11T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_101",
+   "competition": "euroleague",
+   "journee": "Journée 11",
+   "domicile": "Paris Basketball",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2026-11-11T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_99",
+   "competition": "euroleague",
+   "journee": "Journée 10",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2026-11-06T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_98",
+   "competition": "euroleague",
+   "journee": "Journée 10",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2026-11-06T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_100",
+   "competition": "euroleague",
+   "journee": "Journée 10",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2026-11-06T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_97",
+   "competition": "euroleague",
+   "journee": "Journée 10",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2026-11-06T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_96",
+   "competition": "euroleague",
+   "journee": "Journée 10",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2026-11-05T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_94",
+   "competition": "euroleague",
+   "journee": "Journée 10",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2026-11-05T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_93",
+   "competition": "euroleague",
+   "journee": "Journée 10",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2026-11-05T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_92",
+   "competition": "euroleague",
+   "journee": "Journée 10",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2026-11-05T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_95",
+   "competition": "euroleague",
+   "journee": "Journée 10",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2026-11-05T17:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_91",
+   "competition": "euroleague",
+   "journee": "Journée 10",
+   "domicile": "Real Madrid",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2026-11-04T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_89",
+   "competition": "euroleague",
+   "journee": "Journée 9",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2026-10-30T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_87",
+   "competition": "euroleague",
+   "journee": "Journée 9",
+   "domicile": "FC Barcelona",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2026-10-30T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_90",
+   "competition": "euroleague",
+   "journee": "Journée 9",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2026-10-30T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_85",
+   "competition": "euroleague",
+   "journee": "Journée 9",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2026-10-30T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_86",
+   "competition": "euroleague",
+   "journee": "Journée 9",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2026-10-30T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_88",
+   "competition": "euroleague",
+   "journee": "Journée 9",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2026-10-30T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_84",
+   "competition": "euroleague",
+   "journee": "Journée 9",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2026-10-30T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_83",
+   "competition": "euroleague",
+   "journee": "Journée 9",
+   "domicile": "Real Madrid",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2026-10-29T19:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_82",
+   "competition": "euroleague",
+   "journee": "Journée 9",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2026-10-29T19:05:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_81",
+   "competition": "euroleague",
+   "journee": "Journée 9",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2026-10-29T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_80",
+   "competition": "euroleague",
+   "journee": "Journée 8",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2026-10-28T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_78",
+   "competition": "euroleague",
+   "journee": "Journée 8",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2026-10-28T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_77",
+   "competition": "euroleague",
+   "journee": "Journée 8",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2026-10-28T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_79",
+   "competition": "euroleague",
+   "journee": "Journée 8",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2026-10-28T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_73",
+   "competition": "euroleague",
+   "journee": "Journée 8",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2026-10-27T20:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_75",
+   "competition": "euroleague",
+   "journee": "Journée 8",
+   "domicile": "Valencia Basket",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2026-10-27T19:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_76",
+   "competition": "euroleague",
+   "journee": "Journée 8",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2026-10-27T19:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_74",
+   "competition": "euroleague",
+   "journee": "Journée 8",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2026-10-27T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_71",
+   "competition": "euroleague",
+   "journee": "Journée 8",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2026-10-27T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_72",
+   "competition": "euroleague",
+   "journee": "Journée 8",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2026-10-27T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_69",
+   "competition": "euroleague",
+   "journee": "Journée 7",
+   "domicile": "Paris Basketball",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2026-10-23T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_70",
+   "competition": "euroleague",
+   "journee": "Journée 7",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2026-10-23T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_68",
+   "competition": "euroleague",
+   "journee": "Journée 7",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2026-10-23T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_66",
+   "competition": "euroleague",
+   "journee": "Journée 7",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2026-10-22T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_63",
+   "competition": "euroleague",
+   "journee": "Journée 7",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2026-10-22T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_67",
+   "competition": "euroleague",
+   "journee": "Journée 7",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2026-10-22T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_62",
+   "competition": "euroleague",
+   "journee": "Journée 7",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2026-10-22T18:05:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_65",
+   "competition": "euroleague",
+   "journee": "Journée 7",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2026-10-22T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_64",
+   "competition": "euroleague",
+   "journee": "Journée 7",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2026-10-22T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_61",
+   "competition": "euroleague",
+   "journee": "Journée 7",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2026-10-21T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_59",
+   "competition": "euroleague",
+   "journee": "Journée 6",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2026-10-16T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_58",
+   "competition": "euroleague",
+   "journee": "Journée 6",
+   "domicile": "FC Barcelona",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2026-10-16T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_60",
+   "competition": "euroleague",
+   "journee": "Journée 6",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2026-10-16T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_56",
+   "competition": "euroleague",
+   "journee": "Journée 6",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2026-10-16T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_57",
+   "competition": "euroleague",
+   "journee": "Journée 6",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2026-10-16T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_55",
+   "competition": "euroleague",
+   "journee": "Journée 6",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2026-10-16T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_53",
+   "competition": "euroleague",
+   "journee": "Journée 6",
+   "domicile": "Real Madrid",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2026-10-15T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_52",
+   "competition": "euroleague",
+   "journee": "Journée 6",
+   "domicile": "Valencia Basket",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2026-10-15T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_51",
+   "competition": "euroleague",
+   "journee": "Journée 6",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2026-10-15T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_54",
+   "competition": "euroleague",
+   "journee": "Journée 6",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2026-10-15T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_50",
+   "competition": "euroleague",
+   "journee": "Journée 5",
+   "domicile": "Paris Basketball",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2026-10-14T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_49",
+   "competition": "euroleague",
+   "journee": "Journée 5",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2026-10-14T17:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_48",
+   "competition": "euroleague",
+   "journee": "Journée 5",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2026-10-14T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_45",
+   "competition": "euroleague",
+   "journee": "Journée 5",
+   "domicile": "Valencia Basket",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2026-10-13T19:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_47",
+   "competition": "euroleague",
+   "journee": "Journée 5",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Panathinaikos AKTOR Athens",
+   "debut_utc": "2026-10-13T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_44",
+   "competition": "euroleague",
+   "journee": "Journée 5",
+   "domicile": "FC Barcelona",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2026-10-13T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_43",
+   "competition": "euroleague",
+   "journee": "Journée 5",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2026-10-13T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_42",
+   "competition": "euroleague",
+   "journee": "Journée 5",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2026-10-13T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_41",
+   "competition": "euroleague",
+   "journee": "Journée 5",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2026-10-13T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_46",
+   "competition": "euroleague",
+   "journee": "Journée 5",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2026-10-13T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_39",
+   "competition": "euroleague",
+   "journee": "Journée 4",
+   "domicile": "FC Barcelona",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2026-10-09T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_38",
+   "competition": "euroleague",
+   "journee": "Journée 4",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2026-10-09T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_40",
+   "competition": "euroleague",
+   "journee": "Journée 4",
+   "domicile": "Olympiacos Piraeus",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2026-10-09T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_35",
+   "competition": "euroleague",
+   "journee": "Journée 4",
+   "domicile": "Real Madrid",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2026-10-08T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_34",
+   "competition": "euroleague",
+   "journee": "Journée 4",
+   "domicile": "Valencia Basket",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2026-10-08T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_36",
+   "competition": "euroleague",
+   "journee": "Journée 4",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Fenerbahce Tarfin Istanbul",
+   "debut_utc": "2026-10-08T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_33",
+   "competition": "euroleague",
+   "journee": "Journée 4",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2026-10-08T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_37",
+   "competition": "euroleague",
+   "journee": "Journée 4",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Crvena Zvezda Meridianbet Belgrade",
+   "debut_utc": "2026-10-08T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_32",
+   "competition": "euroleague",
+   "journee": "Journée 4",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2026-10-08T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_31",
+   "competition": "euroleague",
+   "journee": "Journée 4",
+   "domicile": "Paris Basketball",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2026-10-07T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_27",
+   "competition": "euroleague",
+   "journee": "Journée 3",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2026-10-02T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_30",
+   "competition": "euroleague",
+   "journee": "Journée 3",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2026-10-02T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_28",
+   "competition": "euroleague",
+   "journee": "Journée 3",
+   "domicile": "FC Bayern Munich",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2026-10-02T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_26",
+   "competition": "euroleague",
+   "journee": "Journée 3",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2026-10-02T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_29",
+   "competition": "euroleague",
+   "journee": "Journée 3",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Dubai Basketball",
+   "debut_utc": "2026-10-02T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_25",
+   "competition": "euroleague",
+   "journee": "Journée 3",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2026-10-02T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_24",
+   "competition": "euroleague",
+   "journee": "Journée 3",
+   "domicile": "Paris Basketball",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2026-10-01T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_23",
+   "competition": "euroleague",
+   "journee": "Journée 3",
+   "domicile": "Virtus Bologna",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2026-10-01T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_21",
+   "competition": "euroleague",
+   "journee": "Journée 3",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2026-10-01T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_22",
+   "competition": "euroleague",
+   "journee": "Journée 3",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2026-10-01T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_20",
+   "competition": "euroleague",
+   "journee": "Journée 2",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "LDLC ASVEL Villeurbanne",
+   "debut_utc": "2026-09-30T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_19",
+   "competition": "euroleague",
+   "journee": "Journée 2",
+   "domicile": "Maccabi Rapyd Tel Aviv",
+   "exterieur": "Besiktas Fuzul Istanbul",
+   "debut_utc": "2026-09-30T18:05:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_18",
+   "competition": "euroleague",
+   "journee": "Journée 2",
+   "domicile": "Paris Basketball",
+   "exterieur": "Partizan Mozzart Bet Belgrade",
+   "debut_utc": "2026-09-29T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_16",
+   "competition": "euroleague",
+   "journee": "Journée 2",
+   "domicile": "Armani Olimpia Milan",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2026-09-29T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_15",
+   "competition": "euroleague",
+   "journee": "Journée 2",
+   "domicile": "Valencia Basket",
+   "exterieur": "Kosner Baskonia Vitoria-Gasteiz",
+   "debut_utc": "2026-09-29T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_12",
+   "competition": "euroleague",
+   "journee": "Journée 2",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Hapoel IBI Tel Aviv",
+   "debut_utc": "2026-09-29T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_17",
+   "competition": "euroleague",
+   "journee": "Journée 2",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2026-09-29T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_14",
+   "competition": "euroleague",
+   "journee": "Journée 2",
+   "domicile": "Zalgiris Kaunas",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2026-09-29T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_11",
+   "competition": "euroleague",
+   "journee": "Journée 2",
+   "domicile": "Anadolu Efes Istanbul",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2026-09-29T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_13",
+   "competition": "euroleague",
+   "journee": "Journée 2",
+   "domicile": "Dubai Basketball",
+   "exterieur": "FC Barcelona",
+   "debut_utc": "2026-09-29T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_10",
+   "competition": "euroleague",
+   "journee": "Journée 1",
+   "domicile": "Partizan Mozzart Bet Belgrade",
+   "exterieur": "Armani Olimpia Milan",
+   "debut_utc": "2026-09-25T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_9",
+   "competition": "euroleague",
+   "journee": "Journée 1",
+   "domicile": "Fenerbahce Tarfin Istanbul",
+   "exterieur": "Virtus Bologna",
+   "debut_utc": "2026-09-25T17:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_8",
+   "competition": "euroleague",
+   "journee": "Journée 1",
+   "domicile": "Besiktas Fuzul Istanbul",
+   "exterieur": "Valencia Basket",
+   "debut_utc": "2026-09-25T17:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_6",
+   "competition": "euroleague",
+   "journee": "Journée 1",
+   "domicile": "LDLC ASVEL Villeurbanne",
+   "exterieur": "Maccabi Rapyd Tel Aviv",
+   "debut_utc": "2026-09-24T18:45:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_5",
+   "competition": "euroleague",
+   "journee": "Journée 1",
+   "domicile": "Kosner Baskonia Vitoria-Gasteiz",
+   "exterieur": "Olympiacos Piraeus",
+   "debut_utc": "2026-09-24T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_4",
+   "competition": "euroleague",
+   "journee": "Journée 1",
+   "domicile": "FC Barcelona",
+   "exterieur": "Anadolu Efes Istanbul",
+   "debut_utc": "2026-09-24T18:30:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_7",
+   "competition": "euroleague",
+   "journee": "Journée 1",
+   "domicile": "Panathinaikos AKTOR Athens",
+   "exterieur": "Paris Basketball",
+   "debut_utc": "2026-09-24T18:15:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_1",
+   "competition": "euroleague",
+   "journee": "Journée 1",
+   "domicile": "Crvena Zvezda Meridianbet Belgrade",
+   "exterieur": "Zalgiris Kaunas",
+   "debut_utc": "2026-09-24T18:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_3",
+   "competition": "euroleague",
+   "journee": "Journée 1",
+   "domicile": "Hapoel IBI Tel Aviv",
+   "exterieur": "FC Bayern Munich",
+   "debut_utc": "2026-09-24T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  },
+  {
+   "id": "el-E2026_2",
+   "competition": "euroleague",
+   "journee": "Journée 1",
+   "domicile": "Dubai Basketball",
+   "exterieur": "Real Madrid",
+   "debut_utc": "2026-09-24T16:00:00Z",
+   "heure_confirmee": true,
+   "statut": "termine"
+  }
+ ]
+}
