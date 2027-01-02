@@ -7,8 +7,8 @@ DTSTAMP:20270102T153500Z
 DTSTART:20270102T153500Z
 DTEND:20270102T173500Z
 SUMMARY:Stade Français Paris - Castres Olympique
-LOCATION:Canal+ Live\, Canal+ (multiplex)
-DESCRIPTION:Top 14 - Canal+ Live\, Canal+ (multiplex)
+LOCATION:Canal+ Live 3\, Canal+ (multiplex)
+DESCRIPTION:Top 14 - Canal+ Live 3\, Canal+ (multiplex)
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT30M

@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T03:51:53Z",
+ "maj": "2027-01-02T08:49:13Z",
  "meta": {},
  "donnees": [
   {
@@ -140,7 +140,7 @@
    "exterieur": "Dallas Mavericks",
    "debut_utc": "2027-01-02T01:30:00Z",
    "heure_confirmee": true,
-   "statut": "prevu"
+   "statut": "termine"
   },
   {
    "id": "nba-21718412",
@@ -150,7 +150,7 @@
    "exterieur": "Boston Celtics",
    "debut_utc": "2027-01-02T02:30:00Z",
    "heure_confirmee": true,
-   "statut": "prevu"
+   "statut": "termine"
   },
   {
    "id": "nba-21718413",

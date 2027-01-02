@@ -1,34 +1,34 @@
 {
  "version": 1,
- "genere_utc": "2027-01-02T03:51:53Z",
+ "genere_utc": "2027-01-02T08:49:13Z",
  "sources": {
   "top14": {
    "etat": "ok",
-   "donnees_du": "2027-01-02T03:51:53Z"
+   "donnees_du": "2027-01-02T08:49:13Z"
   },
   "euroleague": {
    "etat": "ok",
-   "donnees_du": "2027-01-02T03:51:53Z"
+   "donnees_du": "2027-01-02T08:49:13Z"
   },
   "nba": {
    "etat": "ok",
-   "donnees_du": "2027-01-02T03:51:53Z"
+   "donnees_du": "2027-01-02T08:49:13Z"
   },
   "volley_m": {
    "etat": "ok",
-   "donnees_du": "2027-01-02T03:51:53Z"
+   "donnees_du": "2027-01-02T08:49:13Z"
   },
   "volley_f": {
    "etat": "ok",
-   "donnees_du": "2027-01-02T03:51:53Z"
+   "donnees_du": "2027-01-02T08:49:13Z"
   },
   "affiches_lnv": {
    "etat": "ok",
-   "donnees_du": "2027-01-02T03:51:53Z"
+   "donnees_du": "2027-01-02T08:49:13Z"
   },
   "guide_tv": {
    "etat": "ok",
-   "donnees_du": "2027-01-02T03:51:53Z"
+   "donnees_du": "2027-01-02T08:49:13Z"
   }
  },
  "alertes": [],
@@ -125,7 +125,7 @@
    "debut_utc": "2027-01-01T22:00:00Z",
    "heure_confirmee": true,
    "statut": "termine",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 1",
@@ -147,7 +147,7 @@
    "debut_utc": "2027-01-02T00:30:00Z",
    "heure_confirmee": true,
    "statut": "termine",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -169,7 +169,7 @@
    "debut_utc": "2027-01-02T00:30:00Z",
    "heure_confirmee": true,
    "statut": "termine",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -191,7 +191,7 @@
    "debut_utc": "2027-01-02T01:00:00Z",
    "heure_confirmee": true,
    "statut": "termine",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -212,15 +212,15 @@
    "exterieur": "Dallas Mavericks",
    "debut_utc": "2027-01-02T01:30:00Z",
    "heure_confirmee": true,
-   "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "statut": "termine",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 1",
      "service": "bein",
-     "statut": "probable",
+     "statut": "confirmee",
      "acces": "payant",
-     "source": "guide TV, match non nommé"
+     "source": "guide TV"
     }
    ],
    "jour": "2027-01-01",
@@ -234,8 +234,8 @@
    "exterieur": "Boston Celtics",
    "debut_utc": "2027-01-02T02:30:00Z",
    "heure_confirmee": true,
-   "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "statut": "termine",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -257,7 +257,7 @@
    "debut_utc": "2027-01-02T13:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ Sport",
@@ -280,7 +280,7 @@
    "debut_utc": "2027-01-02T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ Live 4",
@@ -310,14 +310,14 @@
    "debut_utc": "2027-01-02T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
-     "chaine": "Canal+ Live",
+     "chaine": "Canal+ Live 2",
      "service": "canal",
      "statut": "confirmee",
      "acces": "payant",
-     "source": "LNR"
+     "source": "LNR + guide TV"
     },
     {
      "chaine": "Canal+ (multiplex)",
@@ -340,7 +340,7 @@
    "debut_utc": "2027-01-02T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ Sport",
@@ -370,14 +370,14 @@
    "debut_utc": "2027-01-02T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
-     "chaine": "Canal+ Live",
+     "chaine": "Canal+ Live 3",
      "service": "canal",
      "statut": "confirmee",
      "acces": "payant",
-     "source": "LNR"
+     "source": "LNR + guide TV"
     },
     {
      "chaine": "Canal+ (multiplex)",
@@ -400,7 +400,7 @@
    "debut_utc": "2027-01-02T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 3",
@@ -423,7 +423,7 @@
    "debut_utc": "2027-01-02T20:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+",
@@ -446,7 +446,7 @@
    "debut_utc": "2027-01-02T22:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -469,7 +469,7 @@
    "debut_utc": "2027-01-03T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -492,7 +492,7 @@
    "debut_utc": "2027-01-03T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -515,7 +515,7 @@
    "debut_utc": "2027-01-03T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -538,7 +538,7 @@
    "debut_utc": "2027-01-03T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -561,7 +561,7 @@
    "debut_utc": "2027-01-03T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -584,7 +584,7 @@
    "debut_utc": "2027-01-03T01:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -607,7 +607,7 @@
    "debut_utc": "2027-01-03T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -630,7 +630,7 @@
    "debut_utc": "2027-01-03T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -653,7 +653,7 @@
    "debut_utc": "2027-01-03T20:05:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+",
@@ -676,7 +676,7 @@
    "debut_utc": "2027-01-03T22:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 3",
@@ -699,7 +699,7 @@
    "debut_utc": "2027-01-03T22:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -722,7 +722,7 @@
    "debut_utc": "2027-01-03T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -745,7 +745,7 @@
    "debut_utc": "2027-01-04T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -768,7 +768,7 @@
    "debut_utc": "2027-01-04T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -791,7 +791,7 @@
    "debut_utc": "2027-01-04T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -814,7 +814,7 @@
    "debut_utc": "2027-01-04T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -837,7 +837,7 @@
    "debut_utc": "2027-01-04T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -860,7 +860,7 @@
    "debut_utc": "2027-01-05T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 1",
@@ -883,7 +883,7 @@
    "debut_utc": "2027-01-05T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -906,7 +906,7 @@
    "debut_utc": "2027-01-05T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -929,7 +929,7 @@
    "debut_utc": "2027-01-05T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -952,7 +952,7 @@
    "debut_utc": "2027-01-05T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -975,7 +975,7 @@
    "debut_utc": "2027-01-05T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -998,7 +998,7 @@
    "debut_utc": "2027-01-06T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1021,7 +1021,7 @@
    "debut_utc": "2027-01-06T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1044,7 +1044,7 @@
    "debut_utc": "2027-01-06T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1067,7 +1067,7 @@
    "debut_utc": "2027-01-06T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1090,7 +1090,7 @@
    "debut_utc": "2027-01-06T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1113,7 +1113,7 @@
    "debut_utc": "2027-01-06T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1136,7 +1136,7 @@
    "debut_utc": "2027-01-06T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 1",
@@ -1159,7 +1159,7 @@
    "debut_utc": "2027-01-06T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 2",
@@ -1182,7 +1182,7 @@
    "debut_utc": "2027-01-06T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1205,7 +1205,7 @@
    "debut_utc": "2027-01-06T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1228,7 +1228,7 @@
    "debut_utc": "2027-01-07T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1251,7 +1251,7 @@
    "debut_utc": "2027-01-07T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1274,7 +1274,7 @@
    "debut_utc": "2027-01-07T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1297,7 +1297,7 @@
    "debut_utc": "2027-01-07T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1320,7 +1320,7 @@
    "debut_utc": "2027-01-07T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 2",
@@ -1343,7 +1343,7 @@
    "debut_utc": "2027-01-07T17:20:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1366,7 +1366,7 @@
    "debut_utc": "2027-01-07T17:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1389,7 +1389,7 @@
    "debut_utc": "2027-01-07T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -1419,7 +1419,7 @@
    "debut_utc": "2027-01-07T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 3",
@@ -1442,7 +1442,7 @@
    "debut_utc": "2027-01-07T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1465,7 +1465,7 @@
    "debut_utc": "2027-01-07T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1488,7 +1488,7 @@
    "debut_utc": "2027-01-07T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1511,7 +1511,7 @@
    "debut_utc": "2027-01-08T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1534,7 +1534,7 @@
    "debut_utc": "2027-01-08T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1557,7 +1557,7 @@
    "debut_utc": "2027-01-08T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1580,7 +1580,7 @@
    "debut_utc": "2027-01-08T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1603,7 +1603,7 @@
    "debut_utc": "2027-01-08T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1626,7 +1626,7 @@
    "debut_utc": "2027-01-08T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1649,7 +1649,7 @@
    "debut_utc": "2027-01-08T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1672,7 +1672,7 @@
    "debut_utc": "2027-01-08T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1695,7 +1695,7 @@
    "debut_utc": "2027-01-08T01:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1718,7 +1718,7 @@
    "debut_utc": "2027-01-08T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1741,7 +1741,7 @@
    "debut_utc": "2027-01-08T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1764,7 +1764,7 @@
    "debut_utc": "2027-01-08T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1787,7 +1787,7 @@
    "debut_utc": "2027-01-08T16:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1810,7 +1810,7 @@
    "debut_utc": "2027-01-08T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1833,7 +1833,7 @@
    "debut_utc": "2027-01-08T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS MAX 4",
@@ -1863,7 +1863,7 @@
    "debut_utc": "2027-01-08T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -1886,7 +1886,7 @@
    "debut_utc": "2027-01-08T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -1909,7 +1909,7 @@
    "debut_utc": "2027-01-09T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 1",
@@ -1932,7 +1932,7 @@
    "debut_utc": "2027-01-09T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1955,7 +1955,7 @@
    "debut_utc": "2027-01-09T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -1978,7 +1978,7 @@
    "debut_utc": "2027-01-09T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2001,7 +2001,7 @@
    "debut_utc": "2027-01-09T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2024,7 +2024,7 @@
    "debut_utc": "2027-01-09T02:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS 1",
@@ -2047,7 +2047,7 @@
    "debut_utc": "2027-01-09T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2070,7 +2070,7 @@
    "debut_utc": "2027-01-09T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2093,7 +2093,7 @@
    "debut_utc": "2027-01-09T14:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2116,7 +2116,7 @@
    "debut_utc": "2027-01-09T17:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2139,7 +2139,7 @@
    "debut_utc": "2027-01-09T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2162,7 +2162,7 @@
    "debut_utc": "2027-01-09T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2185,7 +2185,7 @@
    "debut_utc": "2027-01-09T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2208,7 +2208,7 @@
    "debut_utc": "2027-01-09T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2231,7 +2231,7 @@
    "debut_utc": "2027-01-09T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2254,7 +2254,7 @@
    "debut_utc": "2027-01-09T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Sport en France",
@@ -2277,7 +2277,7 @@
    "debut_utc": "2027-01-09T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2300,7 +2300,7 @@
    "debut_utc": "2027-01-09T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2323,7 +2323,7 @@
    "debut_utc": "2027-01-09T22:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2346,7 +2346,7 @@
    "debut_utc": "2027-01-09T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2369,7 +2369,7 @@
    "debut_utc": "2027-01-10T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2392,7 +2392,7 @@
    "debut_utc": "2027-01-10T01:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2415,7 +2415,7 @@
    "debut_utc": "2027-01-10T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2438,7 +2438,7 @@
    "debut_utc": "2027-01-10T03:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2461,7 +2461,7 @@
    "debut_utc": "2027-01-10T20:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2484,7 +2484,7 @@
    "debut_utc": "2027-01-10T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2507,7 +2507,7 @@
    "debut_utc": "2027-01-10T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2530,7 +2530,7 @@
    "debut_utc": "2027-01-10T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2553,7 +2553,7 @@
    "debut_utc": "2027-01-10T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2576,7 +2576,7 @@
    "debut_utc": "2027-01-10T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2599,7 +2599,7 @@
    "debut_utc": "2027-01-11T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2622,7 +2622,7 @@
    "debut_utc": "2027-01-11T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2645,7 +2645,7 @@
    "debut_utc": "2027-01-12T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2668,7 +2668,7 @@
    "debut_utc": "2027-01-12T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2691,7 +2691,7 @@
    "debut_utc": "2027-01-12T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2714,7 +2714,7 @@
    "debut_utc": "2027-01-12T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2737,7 +2737,7 @@
    "debut_utc": "2027-01-12T02:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2760,7 +2760,7 @@
    "debut_utc": "2027-01-12T03:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -2783,7 +2783,7 @@
    "debut_utc": "2027-01-12T16:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -2806,7 +2806,7 @@
    "debut_utc": "2027-01-12T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -2836,7 +2836,7 @@
    "debut_utc": "2027-01-12T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2859,7 +2859,7 @@
    "debut_utc": "2027-01-12T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2882,7 +2882,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -2905,7 +2905,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -2935,7 +2935,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2958,7 +2958,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -2981,7 +2981,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -3004,7 +3004,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -3027,7 +3027,7 @@
    "debut_utc": "2027-01-12T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -3050,7 +3050,7 @@
    "debut_utc": "2027-01-12T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3073,7 +3073,7 @@
    "debut_utc": "2027-01-12T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3096,7 +3096,7 @@
    "debut_utc": "2027-01-12T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3119,7 +3119,7 @@
    "debut_utc": "2027-01-12T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3142,7 +3142,7 @@
    "debut_utc": "2027-01-13T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3165,7 +3165,7 @@
    "debut_utc": "2027-01-13T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3188,7 +3188,7 @@
    "debut_utc": "2027-01-13T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3211,7 +3211,7 @@
    "debut_utc": "2027-01-13T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3234,7 +3234,7 @@
    "debut_utc": "2027-01-13T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3257,7 +3257,7 @@
    "debut_utc": "2027-01-13T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3280,7 +3280,7 @@
    "debut_utc": "2027-01-13T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3303,7 +3303,7 @@
    "debut_utc": "2027-01-13T04:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3326,7 +3326,7 @@
    "debut_utc": "2027-01-13T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3349,7 +3349,7 @@
    "debut_utc": "2027-01-13T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3372,7 +3372,7 @@
    "debut_utc": "2027-01-14T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3395,7 +3395,7 @@
    "debut_utc": "2027-01-14T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3418,7 +3418,7 @@
    "debut_utc": "2027-01-14T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3441,7 +3441,7 @@
    "debut_utc": "2027-01-14T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3464,7 +3464,7 @@
    "debut_utc": "2027-01-14T02:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3487,7 +3487,7 @@
    "debut_utc": "2027-01-14T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3510,7 +3510,7 @@
    "debut_utc": "2027-01-14T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3533,7 +3533,7 @@
    "debut_utc": "2027-01-14T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3556,7 +3556,7 @@
    "debut_utc": "2027-01-14T18:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3579,7 +3579,7 @@
    "debut_utc": "2027-01-14T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Prime Video",
@@ -3602,7 +3602,7 @@
    "debut_utc": "2027-01-14T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3625,7 +3625,7 @@
    "debut_utc": "2027-01-14T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -3655,7 +3655,7 @@
    "debut_utc": "2027-01-14T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3678,7 +3678,7 @@
    "debut_utc": "2027-01-15T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3701,7 +3701,7 @@
    "debut_utc": "2027-01-15T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3724,7 +3724,7 @@
    "debut_utc": "2027-01-15T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3747,7 +3747,7 @@
    "debut_utc": "2027-01-15T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3770,7 +3770,7 @@
    "debut_utc": "2027-01-15T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3793,7 +3793,7 @@
    "debut_utc": "2027-01-15T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3816,7 +3816,7 @@
    "debut_utc": "2027-01-15T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3839,7 +3839,7 @@
    "debut_utc": "2027-01-15T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -3862,7 +3862,7 @@
    "debut_utc": "2027-01-15T16:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3885,7 +3885,7 @@
    "debut_utc": "2027-01-15T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3908,7 +3908,7 @@
    "debut_utc": "2027-01-15T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -3931,7 +3931,7 @@
    "debut_utc": "2027-01-15T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3954,7 +3954,7 @@
    "debut_utc": "2027-01-15T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -3977,7 +3977,7 @@
    "debut_utc": "2027-01-16T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4000,7 +4000,7 @@
    "debut_utc": "2027-01-16T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4023,7 +4023,7 @@
    "debut_utc": "2027-01-16T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4046,7 +4046,7 @@
    "debut_utc": "2027-01-16T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4069,7 +4069,7 @@
    "debut_utc": "2027-01-16T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4092,7 +4092,7 @@
    "debut_utc": "2027-01-16T01:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4115,7 +4115,7 @@
    "debut_utc": "2027-01-16T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4138,7 +4138,7 @@
    "debut_utc": "2027-01-16T03:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4161,7 +4161,7 @@
    "debut_utc": "2027-01-16T13:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -4184,7 +4184,7 @@
    "debut_utc": "2027-01-16T15:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -4207,7 +4207,7 @@
    "debut_utc": "2027-01-16T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -4230,7 +4230,7 @@
    "debut_utc": "2027-01-16T17:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4253,7 +4253,7 @@
    "debut_utc": "2027-01-16T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -4276,7 +4276,7 @@
    "debut_utc": "2027-01-16T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -4299,7 +4299,7 @@
    "debut_utc": "2027-01-16T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -4322,7 +4322,7 @@
    "debut_utc": "2027-01-16T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -4345,7 +4345,7 @@
    "debut_utc": "2027-01-16T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -4368,7 +4368,7 @@
    "debut_utc": "2027-01-16T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Sport en France",
@@ -4391,7 +4391,7 @@
    "debut_utc": "2027-01-16T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -4414,7 +4414,7 @@
    "debut_utc": "2027-01-16T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -4437,7 +4437,7 @@
    "debut_utc": "2027-01-16T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -4460,7 +4460,7 @@
    "debut_utc": "2027-01-17T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4483,7 +4483,7 @@
    "debut_utc": "2027-01-17T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4506,7 +4506,7 @@
    "debut_utc": "2027-01-17T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4529,7 +4529,7 @@
    "debut_utc": "2027-01-17T01:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4552,7 +4552,7 @@
    "debut_utc": "2027-01-17T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4575,7 +4575,7 @@
    "debut_utc": "2027-01-17T15:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Prime Video",
@@ -4598,7 +4598,7 @@
    "debut_utc": "2027-01-17T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4621,7 +4621,7 @@
    "debut_utc": "2027-01-17T20:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4644,7 +4644,7 @@
    "debut_utc": "2027-01-17T20:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4667,7 +4667,7 @@
    "debut_utc": "2027-01-17T22:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4690,7 +4690,7 @@
    "debut_utc": "2027-01-17T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4713,7 +4713,7 @@
    "debut_utc": "2027-01-18T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4736,7 +4736,7 @@
    "debut_utc": "2027-01-18T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4759,7 +4759,7 @@
    "debut_utc": "2027-01-18T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4782,7 +4782,7 @@
    "debut_utc": "2027-01-18T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4805,7 +4805,7 @@
    "debut_utc": "2027-01-18T20:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4828,7 +4828,7 @@
    "debut_utc": "2027-01-18T22:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4851,7 +4851,7 @@
    "debut_utc": "2027-01-19T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4874,7 +4874,7 @@
    "debut_utc": "2027-01-19T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4897,7 +4897,7 @@
    "debut_utc": "2027-01-19T03:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4920,7 +4920,7 @@
    "debut_utc": "2027-01-19T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV (à confirmer)",
@@ -4943,7 +4943,7 @@
    "debut_utc": "2027-01-20T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4966,7 +4966,7 @@
    "debut_utc": "2027-01-20T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -4989,7 +4989,7 @@
    "debut_utc": "2027-01-20T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5012,7 +5012,7 @@
    "debut_utc": "2027-01-20T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5035,7 +5035,7 @@
    "debut_utc": "2027-01-20T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5058,7 +5058,7 @@
    "debut_utc": "2027-01-20T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5081,7 +5081,7 @@
    "debut_utc": "2027-01-20T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5104,7 +5104,7 @@
    "debut_utc": "2027-01-21T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5127,7 +5127,7 @@
    "debut_utc": "2027-01-21T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5150,7 +5150,7 @@
    "debut_utc": "2027-01-21T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5173,7 +5173,7 @@
    "debut_utc": "2027-01-21T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5196,7 +5196,7 @@
    "debut_utc": "2027-01-21T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5219,7 +5219,7 @@
    "debut_utc": "2027-01-21T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5242,7 +5242,7 @@
    "debut_utc": "2027-01-21T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5265,7 +5265,7 @@
    "debut_utc": "2027-01-21T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5288,7 +5288,7 @@
    "debut_utc": "2027-01-21T02:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5311,7 +5311,7 @@
    "debut_utc": "2027-01-21T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5334,7 +5334,7 @@
    "debut_utc": "2027-01-21T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -5357,7 +5357,7 @@
    "debut_utc": "2027-01-21T17:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -5380,7 +5380,7 @@
    "debut_utc": "2027-01-21T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -5403,7 +5403,7 @@
    "debut_utc": "2027-01-21T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -5433,7 +5433,7 @@
    "debut_utc": "2027-01-21T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -5463,7 +5463,7 @@
    "debut_utc": "2027-01-21T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -5486,7 +5486,7 @@
    "debut_utc": "2027-01-21T19:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -5509,7 +5509,7 @@
    "debut_utc": "2027-01-22T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5532,7 +5532,7 @@
    "debut_utc": "2027-01-22T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5555,7 +5555,7 @@
    "debut_utc": "2027-01-22T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5578,7 +5578,7 @@
    "debut_utc": "2027-01-22T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5601,7 +5601,7 @@
    "debut_utc": "2027-01-22T17:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -5624,7 +5624,7 @@
    "debut_utc": "2027-01-22T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -5647,7 +5647,7 @@
    "debut_utc": "2027-01-22T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -5670,7 +5670,7 @@
    "debut_utc": "2027-01-22T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -5693,7 +5693,7 @@
    "debut_utc": "2027-01-22T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -5716,7 +5716,7 @@
    "debut_utc": "2027-01-22T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -5739,7 +5739,7 @@
    "debut_utc": "2027-01-23T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5762,7 +5762,7 @@
    "debut_utc": "2027-01-23T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5785,7 +5785,7 @@
    "debut_utc": "2027-01-23T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5808,7 +5808,7 @@
    "debut_utc": "2027-01-23T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5831,7 +5831,7 @@
    "debut_utc": "2027-01-23T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5854,7 +5854,7 @@
    "debut_utc": "2027-01-23T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5877,7 +5877,7 @@
    "debut_utc": "2027-01-23T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5900,7 +5900,7 @@
    "debut_utc": "2027-01-23T02:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5923,7 +5923,7 @@
    "debut_utc": "2027-01-23T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5946,7 +5946,7 @@
    "debut_utc": "2027-01-23T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5969,7 +5969,7 @@
    "debut_utc": "2027-01-23T03:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -5992,7 +5992,7 @@
    "debut_utc": "2027-01-23T13:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ Sport",
@@ -6015,7 +6015,7 @@
    "debut_utc": "2027-01-23T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ Sport",
@@ -6045,7 +6045,7 @@
    "debut_utc": "2027-01-23T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ Live",
@@ -6075,7 +6075,7 @@
    "debut_utc": "2027-01-23T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ Live",
@@ -6105,7 +6105,7 @@
    "debut_utc": "2027-01-23T15:35:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ Live",
@@ -6135,7 +6135,7 @@
    "debut_utc": "2027-01-23T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -6158,7 +6158,7 @@
    "debut_utc": "2027-01-23T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -6181,7 +6181,7 @@
    "debut_utc": "2027-01-23T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -6204,7 +6204,7 @@
    "debut_utc": "2027-01-23T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -6227,7 +6227,7 @@
    "debut_utc": "2027-01-23T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -6250,7 +6250,7 @@
    "debut_utc": "2027-01-23T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -6273,7 +6273,7 @@
    "debut_utc": "2027-01-23T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -6296,7 +6296,7 @@
    "debut_utc": "2027-01-23T20:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+",
@@ -6319,7 +6319,7 @@
    "debut_utc": "2027-01-23T22:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6342,7 +6342,7 @@
    "debut_utc": "2027-01-23T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6365,7 +6365,7 @@
    "debut_utc": "2027-01-24T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6388,7 +6388,7 @@
    "debut_utc": "2027-01-24T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6411,7 +6411,7 @@
    "debut_utc": "2027-01-24T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6434,7 +6434,7 @@
    "debut_utc": "2027-01-24T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6457,7 +6457,7 @@
    "debut_utc": "2027-01-24T16:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Sport en France",
@@ -6480,7 +6480,7 @@
    "debut_utc": "2027-01-24T16:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -6503,7 +6503,7 @@
    "debut_utc": "2027-01-24T20:05:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+",
@@ -6526,7 +6526,7 @@
    "debut_utc": "2027-01-24T20:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6549,7 +6549,7 @@
    "debut_utc": "2027-01-24T21:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6572,7 +6572,7 @@
    "debut_utc": "2027-01-24T21:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6595,7 +6595,7 @@
    "debut_utc": "2027-01-24T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6618,7 +6618,7 @@
    "debut_utc": "2027-01-24T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6641,7 +6641,7 @@
    "debut_utc": "2027-01-25T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6664,7 +6664,7 @@
    "debut_utc": "2027-01-25T01:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6687,7 +6687,7 @@
    "debut_utc": "2027-01-26T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6710,7 +6710,7 @@
    "debut_utc": "2027-01-26T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6733,7 +6733,7 @@
    "debut_utc": "2027-01-26T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6756,7 +6756,7 @@
    "debut_utc": "2027-01-26T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6779,7 +6779,7 @@
    "debut_utc": "2027-01-26T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6802,7 +6802,7 @@
    "debut_utc": "2027-01-26T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6825,7 +6825,7 @@
    "debut_utc": "2027-01-26T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6848,7 +6848,7 @@
    "debut_utc": "2027-01-26T02:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6871,7 +6871,7 @@
    "debut_utc": "2027-01-26T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -6901,7 +6901,7 @@
    "debut_utc": "2027-01-27T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6924,7 +6924,7 @@
    "debut_utc": "2027-01-27T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6947,7 +6947,7 @@
    "debut_utc": "2027-01-27T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6970,7 +6970,7 @@
    "debut_utc": "2027-01-27T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -6993,7 +6993,7 @@
    "debut_utc": "2027-01-27T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7016,7 +7016,7 @@
    "debut_utc": "2027-01-27T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7039,7 +7039,7 @@
    "debut_utc": "2027-01-27T04:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7062,7 +7062,7 @@
    "debut_utc": "2027-01-28T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7085,7 +7085,7 @@
    "debut_utc": "2027-01-28T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7108,7 +7108,7 @@
    "debut_utc": "2027-01-28T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7131,7 +7131,7 @@
    "debut_utc": "2027-01-28T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7154,7 +7154,7 @@
    "debut_utc": "2027-01-28T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7177,7 +7177,7 @@
    "debut_utc": "2027-01-28T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7200,7 +7200,7 @@
    "debut_utc": "2027-01-28T01:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7223,7 +7223,7 @@
    "debut_utc": "2027-01-28T02:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7246,7 +7246,7 @@
    "debut_utc": "2027-01-28T03:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7269,7 +7269,7 @@
    "debut_utc": "2027-01-28T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -7292,7 +7292,7 @@
    "debut_utc": "2027-01-28T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -7315,7 +7315,7 @@
    "debut_utc": "2027-01-28T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -7338,7 +7338,7 @@
    "debut_utc": "2027-01-28T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -7361,7 +7361,7 @@
    "debut_utc": "2027-01-28T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -7391,7 +7391,7 @@
    "debut_utc": "2027-01-29T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7414,7 +7414,7 @@
    "debut_utc": "2027-01-29T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7437,7 +7437,7 @@
    "debut_utc": "2027-01-29T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7460,7 +7460,7 @@
    "debut_utc": "2027-01-29T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7483,7 +7483,7 @@
    "debut_utc": "2027-01-29T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7506,7 +7506,7 @@
    "debut_utc": "2027-01-29T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7529,7 +7529,7 @@
    "debut_utc": "2027-01-29T02:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7552,7 +7552,7 @@
    "debut_utc": "2027-01-29T02:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7575,7 +7575,7 @@
    "debut_utc": "2027-01-29T17:45:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -7598,7 +7598,7 @@
    "debut_utc": "2027-01-29T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -7621,7 +7621,7 @@
    "debut_utc": "2027-01-29T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -7651,7 +7651,7 @@
    "debut_utc": "2027-01-29T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -7674,7 +7674,7 @@
    "debut_utc": "2027-01-29T19:15:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -7697,7 +7697,7 @@
    "debut_utc": "2027-01-29T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -7720,7 +7720,7 @@
    "debut_utc": "2027-01-29T19:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "EuroLeague TV",
@@ -7743,7 +7743,7 @@
    "debut_utc": "2027-01-30T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7766,7 +7766,7 @@
    "debut_utc": "2027-01-30T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7789,7 +7789,7 @@
    "debut_utc": "2027-01-30T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7812,7 +7812,7 @@
    "debut_utc": "2027-01-30T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7835,7 +7835,7 @@
    "debut_utc": "2027-01-30T01:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7858,7 +7858,7 @@
    "debut_utc": "2027-01-30T02:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -7881,7 +7881,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -7903,7 +7903,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -7925,7 +7925,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -7947,7 +7947,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -7969,7 +7969,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -7991,7 +7991,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -8013,7 +8013,7 @@
    "debut_utc": "2027-01-30T11:00:00Z",
    "heure_confirmee": false,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Canal+ (chaîne à confirmer)",
@@ -8035,7 +8035,7 @@
    "debut_utc": "2027-01-30T13:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -8058,7 +8058,7 @@
    "debut_utc": "2027-01-30T17:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -8081,7 +8081,7 @@
    "debut_utc": "2027-01-30T17:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8104,7 +8104,7 @@
    "debut_utc": "2027-01-30T17:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -8127,7 +8127,7 @@
    "debut_utc": "2027-01-30T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -8150,7 +8150,7 @@
    "debut_utc": "2027-01-30T18:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -8173,7 +8173,7 @@
    "debut_utc": "2027-01-30T18:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -8196,7 +8196,7 @@
    "debut_utc": "2027-01-30T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -8219,7 +8219,7 @@
    "debut_utc": "2027-01-30T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -8242,7 +8242,7 @@
    "debut_utc": "2027-01-30T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Sport en France",
@@ -8265,7 +8265,7 @@
    "debut_utc": "2027-01-30T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "beIN SPORTS (chaîne à confirmer)",
@@ -8288,7 +8288,7 @@
    "debut_utc": "2027-01-30T19:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "LNV TV",
@@ -8311,7 +8311,7 @@
    "debut_utc": "2027-01-30T20:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8334,7 +8334,7 @@
    "debut_utc": "2027-01-30T22:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8357,7 +8357,7 @@
    "debut_utc": "2027-01-31T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8380,7 +8380,7 @@
    "debut_utc": "2027-01-31T00:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8403,7 +8403,7 @@
    "debut_utc": "2027-01-31T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8426,7 +8426,7 @@
    "debut_utc": "2027-01-31T01:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8449,7 +8449,7 @@
    "debut_utc": "2027-01-31T02:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8472,7 +8472,7 @@
    "debut_utc": "2027-01-31T20:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8495,7 +8495,7 @@
    "debut_utc": "2027-01-31T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8518,7 +8518,7 @@
    "debut_utc": "2027-01-31T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8541,7 +8541,7 @@
    "debut_utc": "2027-01-31T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8564,7 +8564,7 @@
    "debut_utc": "2027-01-31T23:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8587,7 +8587,7 @@
    "debut_utc": "2027-02-01T00:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8610,7 +8610,7 @@
    "debut_utc": "2027-02-01T01:00:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
@@ -8633,7 +8633,7 @@
    "debut_utc": "2027-02-01T01:30:00Z",
    "heure_confirmee": true,
    "statut": "prevu",
-   "maj_utc": "2027-01-02T03:51:53Z",
+   "maj_utc": "2027-01-02T08:49:13Z",
    "diffusions": [
     {
      "chaine": "Diffusion à confirmer",
